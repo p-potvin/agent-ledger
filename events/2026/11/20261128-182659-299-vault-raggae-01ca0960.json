@@ -1,0 +1,46 @@
+{
+  "id": "20261128-182659-299-vault-raggae-01ca0960",
+  "createdAt": "2026-11-28T23:26:59.2998399Z",
+  "createdAtLocal": "2026-11-28 18:26",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae\\rust\\raggae-catalog  Branch: main\r\nTools used (this reply): PowerShell, Edit, Grep\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-28 18:26 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Grep"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae\\rust\\raggae-catalog",
+  "summary": "G:\\Gallery moved to G:\\Galleries\\Performers (rename, DB rewrite in gallery.db/vw-media.db/vw-scenes, 0 old paths, 40/40 streams); path commits pushed to main in ColONEL-KFC, vault-commander, vault-raggae, miniville, vision-lab, panopticam. Catalog app showed 127.0.0.1 refused: release catalog.exe had been rebuilt by plain cargo build (dev URL); rebuilt with tauri build 0.44.9. Gateway launcher mutex gotcha found and fixed by killing stale launchers. STATE/SESSIONS pushed.",
+  "commands": [],
+  "files": [
+    "runs\\move_performers.py",
+    "docs\\STATE.md",
+    "docs\\state\\SESSIONS.md"
+  ],
+  "planPath": "",
+  "contentHash": "01ca0960e5cc114b1d29b8601f2da69e753904ecb8c8015d67c2bdc38c78cbf3",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "d67ae45",
+    "hasChanges": true
+  }
+}

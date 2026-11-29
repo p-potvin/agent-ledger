@@ -1,0 +1,38 @@
+{
+  "id": "20261127-133040-026-vault-commander-vault-raggae-vaultwares-api-shar-70a4d47c",
+  "createdAt": "2026-11-27T18:30:40.0266324Z",
+  "createdAtLocal": "2026-11-27 13:30",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-commander, vault-raggae, vaultwares-api, shared-tube",
+  "kind": "code-change,commands",
+  "actor": "claude",
+  "agentHeader": "Agent: claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local + OVH SSH)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-27 13:30 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local + OVH SSH",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "vault-commander #39: committed the other session's 7 files (fixed Batch-ExtractWav -Filter array bug, Maxine ShowProgress in command table) and merged. vault-raggae #152 merged: nightly scene walk by date added (6 h overlap) + 2-day release-date pass (StashDB adds 63% of scenes >14 d after release); resume after budget, gaps recorded, --full-scenes; review threads resolved. #153 state merged. shared-tube images: rerun without gender rule, +305 performers +11 studios (revert list on OVH). vaultwares-api PR #101 (open, merge deploys): TPDB lookups go to the vault-raggae gateway; hard-coded TPDB key removed. Audit: external calls in vaultwares-api listed (TPDB, short-link providers, FileBoom, NotFans refresh/thumbnails, image URL fetch, zipper scraper, workstation lab, kiwi monitor); retries: TPDB 429 once (removed in #101), sprite tile ffmpeg 2 attempts, workstation cooldown 30 s.",
+  "commands": [],
+  "files": [],
+  "planPath": "",
+  "contentHash": "70a4d47c820540b3f69c02c4cf6a20d3bc095f67b6153349c872ce926c7a7f21",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "9b75a7e",
+    "hasChanges": true
+  }
+}

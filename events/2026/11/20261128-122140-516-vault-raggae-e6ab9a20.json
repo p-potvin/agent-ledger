@@ -1,0 +1,48 @@
+{
+  "id": "20261128-122140-516-vault-raggae-e6ab9a20",
+  "createdAt": "2026-11-28T17:21:40.5166058Z",
+  "createdAtLocal": "2026-11-28 12:21",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-music-votes\r\nTools used (this reply): PowerShell, Edit, Grep\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-28 12:21 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Grep"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Scheduled run Sat 28 Nov: amd chain found done (shrink 62.8 GB saved, cap 155,335 photos moved, 13,139 rows deleted). Read-only dry run listed 77,881 zips (135.2 GB) whose identity exists, reports\\amd-zips-20261128; NOT deleted (operator ask A26). PR #156 v0.44.9: --source music-votes sets music votes from ListenBrainz release-group listeners; live dry run 2,909,682 of 4,680,720 rows (133 s after a NOT INDEXED fix). STATE/SESSIONS updated.",
+  "commands": [
+    "python -m app.catalog.ingest --source music-votes --dry-run"
+  ],
+  "files": [
+    "app/catalog/listen_popularity.py",
+    "app/catalog/ingest.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "e6ab9a2017a16aa79c195e28ef92ce0ef4116ba1b5e61e28d12381cc010babaf",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-music-votes",
+    "head": "ada676f",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "20261128-235144-405-vault-raggae-vault-runnables-e5a2d641",
+  "createdAt": "2026-11-29T04:51:44.4052995Z",
+  "createdAtLocal": "2026-11-28 23:51",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae, vault-runnables",
+  "kind": "code-change,commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: scaffold-v0.1\r\nTools used (this reply): PowerShell, Write, Edit, AskUserQuestion, Skill\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-28 23:51 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "PowerShell",
+      "Write",
+      "Edit",
+      "AskUserQuestion",
+      "Skill"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "Celebrities: display_name column (11,547 from vw-cast), 347 folders renamed to ASCII slugs with gallery.db + Miniville notes updated (3 duplicate collisions skipped); PR vault-raggae#158 shows/searches display_name (v0.44.10). 359 crop-less identities explained (KFC reindex refused, not rerun). UI interview for vault-runnables, then v0.1.0 built: Rust job-object helper (verified tree kill), Node runner (store, supervisor, restart/crash-loop/timeout/deps, scheduler, sampler, ports, task importer, token API, SSE), Electron tray app, Vaultsqware UI; PR vault-runnables#1. Not installed (operator step).",
+  "commands": [],
+  "files": [
+    "runs\\celeb_display_names.py",
+    "vault-raggae\\app\\people.py",
+    "vault-runnables\\runner\\src",
+    "vault-runnables\\helper\\src\\main.rs",
+    "vault-runnables\\docs\\PLAN.md"
+  ],
+  "planPath": "",
+  "contentHash": "e5a2d6418538ddd3e97d84657be3d6992ae87194d0a55c3a8f47279f9d0e66a6",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "scaffold-v0.1",
+    "head": "fa29eea",
+    "hasChanges": false
+  }
+}

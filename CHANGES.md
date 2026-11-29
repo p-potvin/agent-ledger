@@ -3,6 +3,567 @@
 Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scripts/record-agent-change.ps1`.
 
 <details>
+<summary><strong>2026-11-29 02:29 - vault-runnables</strong> <code>commands,verification</code> - Disabled 5 runnables whose Windows tasks were disabled before import (inferred from last run times + STATE: OpenLibrary, Browse Indexes, PK Wallpaper Sync, TechOracle-LocalTick,...</summary>
+
+- Kind: commands,verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: local Windows 11)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-runnables  Branch: main
+  Tools used (this reply): PowerShell, Edit
+  MCP servers accessed (this reply): none
+  Time: 2026-11-29 02:29 (TZ: Eastern Standard Time)
+  ```
+- Summary: Disabled 5 runnables whose Windows tasks were disabled before import (inferred from last run times + STATE: OpenLibrary, Browse Indexes, PK Wallpaper Sync, TechOracle-LocalTick, Start tailscale). Handed 16 servers over to the runner (old task trees ended, started via runner; gateway/panel/raggae-read 200, no duplicates). Merged PR #1 (e6cceba), plan updated on main.
+- Files:
+  - `docs\PLAN.md`
+- Git: repo=vault-runnables, branch=main, head=97ee4f8
+
+</details>
+
+<details>
+<summary><strong>2026-11-29 02:22 - vault-runnables</strong> <code>code-change,commands,verification</code> - v0.2.0 on PR #1: runnables.enabled (disable holds triggers, Run now still works), row context menu (run now, stop run, restart, disable/enable, schedule, edit, move to category,...</summary>
+
+- Kind: code-change,commands,verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: local Windows 11)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-runnables  Branch: scaffold-v0.1
+  Tools used (this reply): PowerShell, Edit, Write
+  MCP servers accessed (this reply): none
+  Time: 2026-11-29 02:22 (TZ: Eastern Standard Time)
+  ```
+- Summary: v0.2.0 on PR #1: runnables.enabled (disable holds triggers, Run now still works), row context menu (run now, stop run, restart, disable/enable, schedule, edit, move to category, archive, delete), state pills, expand/collapse all, on-login triggers once per Windows session, importer -Command fix. Live: runner restarted without duplicating servers; 67 runnables recategorized (Catalog, Servers, PrivadoVPN, Stats, Agent Ledger, Tech Oracle, Media, System); Media Sync/Watch repaired, Media Watch run ok.
+- Files:
+  - `runner\src\api.ts`
+  - `runner\src\db.ts`
+  - `runner\src\main.ts`
+  - `ui\src\pages\Runnables.tsx`
+  - `docs\PLAN.md`
+- Git: repo=vault-runnables, branch=scaffold-v0.1, head=ca8bd42
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 23:51 - vault-raggae, vault-runnables</strong> <code>code-change,commands,verification</code> - Celebrities: display_name column (11,547 from vw-cast), 347 folders renamed to ASCII slugs with gallery.db + Miniville notes updated (3 duplicate collisions skipped); PR vault-r...</summary>
+
+- Kind: code-change,commands,verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: local Windows 11)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-runnables  Branch: scaffold-v0.1
+  Tools used (this reply): PowerShell, Write, Edit, AskUserQuestion, Skill
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 23:51 (TZ: Eastern Standard Time)
+  ```
+- Summary: Celebrities: display_name column (11,547 from vw-cast), 347 folders renamed to ASCII slugs with gallery.db + Miniville notes updated (3 duplicate collisions skipped); PR vault-raggae#158 shows/searches display_name (v0.44.10). 359 crop-less identities explained (KFC reindex refused, not rerun). UI interview for vault-runnables, then v0.1.0 built: Rust job-object helper (verified tree kill), Node runner (store, supervisor, restart/crash-loop/timeout/deps, scheduler, sampler, ports, task importer, token API, SSE), Electron tray app, Vaultsqware UI; PR vault-runnables#1. Not installed (operator step).
+- Files:
+  - `runs\celeb_display_names.py`
+  - `vault-raggae\app\people.py`
+  - `vault-runnables\runner\src`
+  - `vault-runnables\helper\src\main.rs`
+  - `vault-runnables\docs\PLAN.md`
+- Git: repo=vault-runnables, branch=scaffold-v0.1, head=fa29eea
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 21:35 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <code>code-change,verification</code> - Added scripts\Build-Catalog.ps1 (npm run build + tauri build + bundle check + per-user install), fixed both READMEs that said cargo build -p raggae-catalog. Rebased Panopticam l...</summary>
+
+- Kind: code-change,verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: local Windows 11)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae\rust\raggae-catalog  Branch: main
+  Tools used (this reply): PowerShell, Edit, Grep, Write
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 21:35 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added scripts\Build-Catalog.ps1 (npm run build + tauri build + bundle check + per-user install), fixed both READMEs that said cargo build -p raggae-catalog. Rebased Panopticam local main; its 5 unpushed commits moved to claude/moments-edit-v3, draft PR Prom-King/panopticam#5. Measured Celebrities gap (2,214 folders without identity rows: 716 empty, 1,498 with 1-5 photos) and sized the never-started diacritics backfill (408 identities). Explained scheduled-task Stop semantics.
+- Files:
+  - `scripts\Build-Catalog.ps1`
+  - `README.md`
+  - `rust\raggae-catalog\README.md`
+  - `docs\STATE.md`
+- Git: repo=vault-raggae, branch=main, head=f359e55
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 18:26 - vault-raggae</strong> <code>code-change,commands,verification</code> - G:\Gallery moved to G:\Galleries\Performers (rename, DB rewrite in gallery.db/vw-media.db/vw-scenes, 0 old paths, 40/40 streams); path commits pushed to main in ColONEL-KFC, vau...</summary>
+
+- Kind: code-change,commands,verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: local Windows 11)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae\rust\raggae-catalog  Branch: main
+  Tools used (this reply): PowerShell, Edit, Grep
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 18:26 (TZ: Eastern Standard Time)
+  ```
+- Summary: G:\Gallery moved to G:\Galleries\Performers (rename, DB rewrite in gallery.db/vw-media.db/vw-scenes, 0 old paths, 40/40 streams); path commits pushed to main in ColONEL-KFC, vault-commander, vault-raggae, miniville, vision-lab, panopticam. Catalog app showed 127.0.0.1 refused: release catalog.exe had been rebuilt by plain cargo build (dev URL); rebuilt with tauri build 0.44.9. Gateway launcher mutex gotcha found and fixed by killing stale launchers. STATE/SESSIONS pushed.
+- Files:
+  - `runs\move_performers.py`
+  - `docs\STATE.md`
+  - `docs\state\SESSIONS.md`
+- Git: repo=vault-raggae, branch=main, head=d67ae45
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 17:58 - vault-music</strong> <code>code-change</code> - PR #9 (fix/apple-music-1.7-playlists): Apple Music 1.7 playlist parser + persistent playlist IDs (0-&gt;374 playlists) + VaultMusic task path; task re-registered under \VaultWares\...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/desktop-app
+  Tools used (this reply): Bash, PowerShell, Edit, Write, WebSearch
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 17:58 (TZ: Eastern Standard Time)
+  ```
+- Summary: PR #9 (fix/apple-music-1.7-playlists): Apple Music 1.7 playlist parser + persistent playlist IDs (0->374 playlists) + VaultMusic task path; task re-registered under \VaultWares\. PR #10 (feat/requests-and-compression, stacked): POST /api/v1/requests (album/track/artist, auto-grab via qBit 8082, tailnet-only guard), seeders-first picker with stricter matching, AAC 128k compression of finished music torrents (qBit autorun hook enabled on 8082, category music only), scripts/compress-library.js dry run 9.21->3.80 GB. PR #11 (feat/desktop-app, stacked): Electron desktop app porting vault-explorer Music tab + vault-music views; Playwright drive clean. Researched MuQ/MuQ-MuLan/CLaMP3 vs current CLAP in vault-raggae (no code). Live service runs from checkout (now on feat/desktop-app).
+- Commands:
+  - `npm test`
+  - `service/enable-finish-hook.ps1`
+  - `node scripts/compress-library.js`
+  - `gh pr create x3`
+- Files:
+  - `src/services/apple-musicdb-parser.js`
+  - `src/services/request-service.js`
+  - `src/services/compression-service.js`
+  - `src/services/finish-service.js`
+  - `desktop/`
+- Git: repo=vault-music, branch=feat/desktop-app, head=c2bbf11
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 16:40 - vault-music</strong> <code>code-change</code> - Fixed Apple Music playlists missing from Search &amp; Download dropdown: Apple Music 1.7 (Library.musicdb format 1.7.0.156) moved playlist entries from boma 206 (ipfa, track id @28)...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: vw-music-mb-tracks
+  Tools used (this reply): Bash, PowerShell, Edit
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 16:40 (TZ: Eastern Standard Time)
+  ```
+- Summary: Fixed Apple Music playlists missing from Search & Download dropdown: Apple Music 1.7 (Library.musicdb format 1.7.0.156) moved playlist entries from boma 206 (ipfa, track id @28) to boma 218 (IPfa, 40 bytes, track id @24, field order = position). Also playlist ids were read at lpma byte 8 (non-unique, 164/383) so scan deduped to 157; now persistent id at bytes 22-29 (unique, stable across library rebuild). Live endpoint 0 -> 374 playlists after restarting root-level \VaultMusic task (service/start.ps1/stop.ps1 target \VaultWares\ path which does not exist). Tests 10/10. Uncommitted on branch vw-music-mb-tracks. Reviewed vault-explorer Music tab (vanilla JS + Electron, not React) for desktop-app port; benchmarked ffmpeg encode speed for library compression estimates (CPU-only).
+- Commands:
+  - `npm test`
+  - `Start-ScheduledTask -TaskName VaultMusic -TaskPath \`
+  - `ffmpeg encode benchmarks`
+- Files:
+  - `src/services/apple-musicdb-parser.js`
+- Git: repo=vault-music, branch=vw-music-mb-tracks, head=5b8b378
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 15:59 - vault-raggae</strong> <code>commands,verification</code> - amd gallery F:\amd\gallery moved to G:\Galleries\People: robocopy verified (2,134,306 files, 95.15 GB), DB rewrite (gallery.db, vw-media.db incl. FRN reset, transcripts, scenes)...</summary>
+
+- Kind: commands,verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: local Windows 11)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
+  Tools used (this reply): PowerShell, Edit, Monitor
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 15:59 (TZ: Eastern Standard Time)
+  ```
+- Summary: amd gallery F:\amd\gallery moved to G:\Galleries\People: robocopy verified (2,134,306 files, 95.15 GB), DB rewrite (gallery.db, vw-media.db incl. FRN reset, transcripts, scenes) with 0 old paths left, services restarted and verified; old folder renamed F:\amd\gallery.moved-20261128 pending deletion. 225,817 non-Latin music titles hidden via /v1/edit/batch (audit 6304-227166). STATE/SESSIONS pushed (0f24659).
+- Files:
+  - `runs\move_people.py`
+  - `runs\hide_nonlatin_music.py`
+  - `docs\STATE.md`
+  - `docs\state\SESSIONS.md`
+- Git: repo=vault-raggae, branch=main, head=0f24659
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 15:27 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <code>documentation</code> - Committed and pushed standardized FXV/OPH/SPN documentation in Prom-King/docs (a0a9ec9) and Prom-King/shared-tube (0a67f7a) to main; scanned vaultwares-docs (0 non-PKT tube site...</summary>
+
+- Kind: documentation
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Hydrogen
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 15:27 (TZ: Eastern Standard Time)
+  ```
+- Summary: Committed and pushed standardized FXV/OPH/SPN documentation in Prom-King/docs (a0a9ec9) and Prom-King/shared-tube (0a67f7a) to main; scanned vaultwares-docs (0 non-PKT tube site name matches).
+- Git: repo=shared-tube, branch=main, head=0a67f7a
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 15:17 - shared-tube</strong> <code>documentation</code> - Standardized Prom-King documentation (shared-tube/AGENTS.md, shared-tube/docs/*, and Prom-King/docs/*) to use SFW shorthands FXV, OPH, and SPN while preserving source-site names...</summary>
+
+- Kind: documentation
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Hydrogen
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 15:17 (TZ: Eastern Standard Time)
+  ```
+- Summary: Standardized Prom-King documentation (shared-tube/AGENTS.md, shared-tube/docs/*, and Prom-King/docs/*) to use SFW shorthands FXV, OPH, and SPN while preserving source-site names and PKT wallpaper/pivot references; scanned Github Repos for review.
+- Git: repo=shared-tube, branch=main, head=8d3770b
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 14:29 - shared-tube</strong> <code>code-change</code> - Placed Pick For Me pill immediately after the last Browse section pill and added each site&#39;s favicon to the left of the footer wordmark (shared-tube v0.3.72, 8d3770b); verified ...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 14:29 (TZ: Eastern Standard Time)
+  ```
+- Summary: Placed Pick For Me pill immediately after the last Browse section pill and added each site's favicon to the left of the footer wordmark (shared-tube v0.3.72, 8d3770b); verified 160 tests, typecheck, build, and live deployment.
+- Git: repo=shared-tube, branch=main, head=8d3770b
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 14:08 - shared-tube</strong> <code>code-change</code> - Committed and deployed shared-tube v0.3.71 (bc7dbdf) to main: wordmark-only headers, updated favicons/fonts, cleaner homepage hero, redesigned video cards with overlaid 50-char ...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 14:08 (TZ: Eastern Standard Time)
+  ```
+- Summary: Committed and deployed shared-tube v0.3.71 (bc7dbdf) to main: wordmark-only headers, updated favicons/fonts, cleaner homepage hero, redesigned video cards with overlaid 50-char titles, duration slider, sort-direction toggle, and 7-page pagination; verified live 200 responses across all three apps.
+- Git: repo=shared-tube, branch=main, head=bc7dbdf
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 14:05 - shared-tube</strong> <code>verification</code> - Verified live deployment state on greencloud-vps and vps-ovhcloud: v0.3.69/v0.3.70 and vaultwares-api e515445 are live, while Round 2 Teamwork UI changes (70 modified + 3 new fi...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 14:05 (TZ: Eastern Standard Time)
+  ```
+- Summary: Verified live deployment state on greencloud-vps and vps-ovhcloud: v0.3.69/v0.3.70 and vaultwares-api e515445 are live, while Round 2 Teamwork UI changes (70 modified + 3 new files) remain uncommitted locally per Main Branch Commit Lock.
+- Git: repo=shared-tube, branch=main, head=05a4827
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 13:47 - vault-explorer (formerly vw-comet + vault-explorer, vault-explorer + vw-comet)</strong> <code>code-change</code> - Addressed Devin Review comments on vault-cacophony PR #34: gated offline device enc_out to non-S2S CUDA RNNT via supports_offline_device_enc(), guarded D2D copy with compute_mut...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 3.1 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-explorer  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 13:47 (TZ: Eastern Standard Time)
+  ```
+- Summary: Addressed Devin Review comments on vault-cacophony PR #34: gated offline device enc_out to non-S2S CUDA RNNT via supports_offline_device_enc(), guarded D2D copy with compute_mutex(), enforced max_symbols_per_step on blank-cap forced tokens, scoped long-file OfflineRunner routing to CUDA RNNT, rebuilt build-cuda-server, verified byte-parity, and pushed to perf/nemotron-offline-decoder-speedup.
+- Git: repo=vault-explorer, branch=main, head=8ae3fc4
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 13:20 - vault-raggae</strong> <code>code-change,commands,verification</code> - Operator session Sat 28 Nov: deleted 77,881 amd zips (135.2 GB, 0 failed) and F:\amd\gallery\.dataset-imports (34 GB) on the operator&#39;s word; merged PR #156 and wrote music vote...</summary>
+
+- Kind: code-change,commands,verification
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: agent
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-state-20261128b
+  Tools used (this reply): PowerShell, Grep
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 13:20 (TZ: Eastern Standard Time)
+  ```
+- Summary: Operator session Sat 28 Nov: deleted 77,881 amd zips (135.2 GB, 0 failed) and F:\amd\gallery\.dataset-imports (34 GB) on the operator's word; merged PR #156 and wrote music votes live (2,909,682 rows, Browse checked); measured galleries for the move (F:\amd\gallery 95.2 GB / 2.13M files, G:\Gallery 16.8 GB); 133 files in 9 repos name old paths. STATE PR #157. Declined torrent/DRM-capture music downloading.
+- Commands:
+  - `python -m app.catalog.ingest --source music-votes`
+  - `gh pr merge 156 --merge`
+- Files:
+  - `docs/STATE.md`
+- Git: repo=vault-raggae, branch=vw-raggae-state-20261128b, head=0cb0920
+
+</details>
+
+<details>
+<summary><strong>2026-11-28 12:21 - vault-raggae</strong> <code>code-change,verification</code> - Scheduled run Sat 28 Nov: amd chain found done (shrink 62.8 GB saved, cap 155,335 photos moved, 13,139 rows deleted). Read-only dry run listed 77,881 zips (135.2 GB) whose ident...</summary>
+
+- Kind: code-change,verification
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: agent
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-music-votes
+  Tools used (this reply): PowerShell, Edit, Grep
+  MCP servers accessed (this reply): none
+  Time: 2026-11-28 12:21 (TZ: Eastern Standard Time)
+  ```
+- Summary: Scheduled run Sat 28 Nov: amd chain found done (shrink 62.8 GB saved, cap 155,335 photos moved, 13,139 rows deleted). Read-only dry run listed 77,881 zips (135.2 GB) whose identity exists, reports\amd-zips-20261128; NOT deleted (operator ask A26). PR #156 v0.44.9: --source music-votes sets music votes from ListenBrainz release-group listeners; live dry run 2,909,682 of 4,680,720 rows (133 s after a NOT INDEXED fix). STATE/SESSIONS updated.
+- Commands:
+  - `python -m app.catalog.ingest --source music-votes --dry-run`
+- Files:
+  - `app/catalog/listen_popularity.py`
+  - `app/catalog/ingest.py`
+  - `docs/STATE.md`
+- Git: repo=vault-raggae, branch=vw-raggae-music-votes, head=ada676f
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 22:17 - vault-explorer</strong> <code>code-change</code> - Auto-fix on PR #72 (e9780de): player generate-subtitles jobs register a session so Stop kills the job&#39;s process (STOPPED result; queued jobs don&#39;t stop each other; shutdown ends...</summary>
+
+- Kind: code-change
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-explorer  Branch: feat/ai-subtitles-unify-and-model-picker
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 22:17 (TZ: Eastern Standard Time)
+  ```
+- Summary: Auto-fix on PR #72 (e9780de): player generate-subtitles jobs register a session so Stop kills the job's process (STOPPED result; queued jobs don't stop each other; shutdown ends all); player ignores stopped/superseded results; generate_subtitles.py keeps existing subtitles beside the enhanced copy, reports the translated track, native fallback uses the picked model; tests fixed (renamed import, e2e entry point, same-language case, translated track reported). Pipeline test passes; session logic checked with Electron stubbed. 10 threads replied and resolved.
+- Git: repo=vault-explorer, branch=feat/ai-subtitles-unify-and-model-picker, head=e9780de
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 22:13 - vault-raggae, vault-explorer, vault-streaming</strong> <code>code-change,commands</code> - StashDB catch-up: scenes.added_top set to 2026-10-28, ingest --source stashdb run (exit 0): +11,737 new StashDB scenes (921,107 -&gt; 932,844), 13,914 kept by the by-date-added wal...</summary>
+
+- Kind: code-change,commands
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos  Branch: n/a
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 22:13 (TZ: Eastern Standard Time)
+  ```
+- Summary: StashDB catch-up: scenes.added_top set to 2026-10-28, ingest --source stashdb run (exit 0): +11,737 new StashDB scenes (921,107 -> 932,844), 13,914 kept by the by-date-added walk, 1,588 by the 2-day release pass, 38 performers filled, no gaps. Git cleanup: deleted 134 (vault-raggae), 8 (vault-explorer), 27 (vault-streaming) local branches already on main (5 unmerged-looking ones verified equivalent); vault-raggae pulled to main. Uncommitted code: vault-explorer version bump committed to PR #72; three stashes turned into draft PRs (vault-explorer #73, vault-streaming #38, #39). Left: vault-raggae untracked .claude/ and .env.bak (not committed).
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 22:00 - vaultwares-api, vault-raggae, shared-tube</strong> <code>code-change,commands,verification</code> - vaultwares-api #101: possessive variant (Jays POV -&gt; Jay&#39;s POV) added (e794d58), merged with admin override (bb887fa), deployed on OVH (service restarted 02:57 UTC, resolve serv...</summary>
+
+- Kind: code-change,commands,verification
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local + OVH SSH)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 22:00 (TZ: Eastern Standard Time)
+  ```
+- Summary: vaultwares-api #101: possessive variant (Jays POV -> Jay's POV) added (e794d58), merged with admin override (bb887fa), deployed on OVH (service restarted 02:57 UTC, resolve served from the catalog). Reset 64 performers' empty image marks to NULL (ids in ~/image-backfill/reset-empty-20261128.tsv). StashDB check: it added ~350/day early Oct, ~170/day late Oct (mostly old releases); since the full walk ended our nightly stored only ~50-70/day, nearly all recent releases, so late additions (~100-280/day) were being missed; the '1,565 this run' was the 14-day window re-read, not new scenes.
+- Git: repo=vault-raggae, branch=main, head=9b75a7e
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 16:10 - vaultwares-api, vault-raggae</strong> <code>code-change,verification</code> - vaultwares-api #101 (c10b7c5): catalog lookups try spelling variants (camel case, separators), backfill_tpdb.py and standalone_backfill_tpdb.py moved to the catalog (no TPDB key...</summary>
+
+- Kind: code-change,verification
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 16:10 (TZ: Eastern Standard Time)
+  ```
+- Summary: vaultwares-api #101 (c10b7c5): catalog lookups try spelling variants (camel case, separators), backfill_tpdb.py and standalone_backfill_tpdb.py moved to the catalog (no TPDB key left), version 0.1.39 / 0.2.19, 4 threads resolved; all checks green but merge blocked by the repo ruleset's update rule (needs admin bypass, not used). StashDB analysis: of 10,196 scenes StashDB added since 1 Oct, 52% released 2026 (78% also in TPDB by URL/fingerprint), 48% older (2016-2024: 1% in TPDB; before 2016: none, our TPDB copy starts 2016); StashDB holds 19.6M fingerprints vs TPDB 0.47M and all 352k pre-2016 scenes. Sources: StashDB community edits with votes; TPDB automated site scrapers.
+- Git: repo=vault-raggae, branch=main, head=9b75a7e
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 13:30 - vault-commander, vault-raggae, vaultwares-api, shared-tube</strong> <code>code-change,commands</code> - vault-commander #39: committed the other session&#39;s 7 files (fixed Batch-ExtractWav -Filter array bug, Maxine ShowProgress in command table) and merged. vault-raggae #152 merged:...</summary>
+
+- Kind: code-change,commands
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local + OVH SSH)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 13:30 (TZ: Eastern Standard Time)
+  ```
+- Summary: vault-commander #39: committed the other session's 7 files (fixed Batch-ExtractWav -Filter array bug, Maxine ShowProgress in command table) and merged. vault-raggae #152 merged: nightly scene walk by date added (6 h overlap) + 2-day release-date pass (StashDB adds 63% of scenes >14 d after release); resume after budget, gaps recorded, --full-scenes; review threads resolved. #153 state merged. shared-tube images: rerun without gender rule, +305 performers +11 studios (revert list on OVH). vaultwares-api PR #101 (open, merge deploys): TPDB lookups go to the vault-raggae gateway; hard-coded TPDB key removed. Audit: external calls in vaultwares-api listed (TPDB, short-link providers, FileBoom, NotFans refresh/thumbnails, image URL fetch, zipper scraper, workstation lab, kiwi monitor); retries: TPDB 429 once (removed in #101), sprite tile ffmpeg 2 attempts, workstation cooldown 30 s.
+- Git: repo=vault-raggae, branch=main, head=9b75a7e
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 12:36 - vault-commander</strong> <code>code-change</code> - Auto-fix on PR #39 (b522bc6): demucs-loudnorm/mix write WebM/AVI/WMV as .mp4, per-run scratch folder, partial file replaces output only on success; BetterSubtitles exits 1 on fa...</summary>
+
+- Kind: code-change
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-commander  Branch: feat/subtitles-hf-and-demucs-remux
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 12:36 (TZ: Eastern Standard Time)
+  ```
+- Summary: Auto-fix on PR #39 (b522bc6): demucs-loudnorm/mix write WebM/AVI/WMV as .mp4, per-run scratch folder, partial file replaces output only on success; BetterSubtitles exits 1 on failed files or failed requested translations, Conductor fails a job missing the requested translation; hf_translate token discovery (get_token, HF_TOKEN_PATH, HF_HOME, XDG_CACHE_HOME); removed translategemma engine falls back to hf; resident server records launch limits and restarts once without them; tests for token discovery, lock contention, restart/reuse (10 passed). Only the 9 fix files committed; another session's 7 uncommitted files left as they were. 8 threads replied and resolved.
+- Git: repo=vault-commander, branch=feat/subtitles-hf-and-demucs-remux, head=b522bc6
+
+</details>
+
+<details>
+<summary><strong>2026-11-27 12:32 - vault-raggae, ColONEL-KFC, vault-commander</strong> <code>code-change,commands</code> - Merged this session&#39;s PRs after resolving review threads: vault-raggae #148, #149, #150 (clip rule now reads each scene&#39;s current cast, 5.6 s/run, rules test works without a sto...</summary>
+
+- Kind: code-change,commands
+- Actor: claude
+- Agent Header:
+  ```text
+  Agent: claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: code
+  Permissions: bypass (network: Windows 11 local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-11-27 12:32 (TZ: Eastern Standard Time)
+  ```
+- Summary: Merged this session's PRs after resolving review threads: vault-raggae #148, #149, #150 (clip rule now reads each scene's current cast, 5.6 s/run, rules test works without a store), #151 (state); ColONEL-KFC #14 (is_tagged follows tagged_face_eligibility order, ignores shared stem sidecars, byte copies counted once when tagging skipped), #15 (retargeted to main); vault-commander #38 (reply only). vault-raggae and ColONEL-KFC checkouts on main (KFC main identical to the branch the amd chain used); vault-commander left on another session's branch. Not touched: vault-cacophony #34, vault-commander #39, vault-explorer #72, 22 Dependabot PRs.
+- Git: repo=vault-raggae, branch=main, head=3938186
+
+</details>
+
+<details>
 <summary><strong>2026-11-27 00:53 - vaultwares-api (formerly vaultwares-pipelines, vaultwares-api + shared-tube, vaultwares-webhooks, vaultwares-api)</strong> <code>code-change</code> - Fixed shared-tube preview watchdog spawn race, stale failed-queue cleanup, retry HTML-URL bug, and preview fallback URL guard (v0.3.70); pushed to main and recovered the 70 stuc...</summary>
 
 - Kind: code-change
@@ -135,7 +696,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-11-26 22:03 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <code>code-change</code> - Auto-fix review rounds: ColONEL-KFC #15 (cap: .meta.json + shared-stem tag files, holding name collisions, system folders, relative paths, direct-db note; reindex resume log tie...</summary>
+<summary><strong>2026-11-26 22:03 - vault-raggae</strong> <code>code-change</code> - Auto-fix review rounds: ColONEL-KFC #15 (cap: .meta.json + shared-stem tag files, holding name collisions, system folders, relative paths, direct-db note; reindex resume log tie...</summary>
 
 - Kind: code-change
 - Actor: claude
@@ -187,7 +748,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-11-26 20:26 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <code>code-change</code> - Teamwork UI/UX polish across shared-tube apps (R1-R4): enlarged header wordmarks without icons, updated favicons/fonts, cleaner homepage hero and Browse strip, redesigned video ...</summary>
+<summary><strong>2026-11-26 20:26 - shared-tube</strong> <code>code-change</code> - Teamwork UI/UX polish across shared-tube apps (R1-R4): enlarged header wordmarks without icons, updated favicons/fonts, cleaner homepage hero and Browse strip, redesigned video ...</summary>
 
 - Kind: code-change
 - Actor: AI Agent
@@ -429,7 +990,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-11-26 11:21 - vault-explorer (formerly vw-comet + vault-explorer, vault-explorer + vw-comet)</strong> <code>code-change</code> - Set NEMO_SPEECH_RNNT_LOOKAHEAD default to 16, rebuilt build-cuda-server with SHA-256 byte-parity verified (B8E2A6BCAF395838), and opened PRs targeting main for vault-cacophony (...</summary>
+<summary><strong>2026-11-26 11:21 - vault-explorer</strong> <code>code-change</code> - Set NEMO_SPEECH_RNNT_LOOKAHEAD default to 16, rebuilt build-cuda-server with SHA-256 byte-parity verified (B8E2A6BCAF395838), and opened PRs targeting main for vault-cacophony (...</summary>
 
 - Kind: code-change
 - Actor: AI Agent
@@ -7153,369 +7714,6 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   ```
 - Summary: Refactored capture pipeline (metadata-extractor, media-probe, page-scraper), player autoplay/hover-preview/controls, and dashboard card fields; responding on Patchright support.
 - Git: repo=vault-central, branch=main, head=2b95f50
-
-</details>
-
-<details>
-<summary><strong>2026-11-13 02:54 - vault-central</strong> <code>code-change</code> - Fix VideoPlayer staying at 00:00/00:00 and failing to play after refreshing an expired video link without reopening the modal</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-central  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-13 02:54 (TZ: Eastern Standard Time)
-  ```
-- Summary: Fix VideoPlayer staying at 00:00/00:00 and failing to play after refreshing an expired video link without reopening the modal
-- Git: repo=vault-central, branch=main, head=2b95f50
-
-</details>
-
-<details>
-<summary><strong>2026-11-13 02:41 - vault-central</strong> <code>code-change</code> - Revert Proton Pass integration, credentials/TOTP support, and CSV export</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini 3.6 Flash
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-central  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-13 02:41 (TZ: Eastern Standard Time)
-  ```
-- Summary: Revert Proton Pass integration, credentials/TOTP support, and CSV export
-- Git: repo=vault-central, branch=main, head=2b95f50
-
-</details>
-
-<details>
-<summary><strong>2026-11-13 02:20 - vault-explorer</strong> <code>code-change</code> - Addressed Greptile P1 findings on NVIDIA/NeMo-Speech.cpp PR #106: extracted shared bound_decoder_timings() helper in decoder.h and documented NEMO_SPEECH_RELPOS_MAX_Q and NEMO_S...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini 4 Hydrogen
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-explorer  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-13 02:20 (TZ: Eastern Standard Time)
-  ```
-- Summary: Addressed Greptile P1 findings on NVIDIA/NeMo-Speech.cpp PR #106: extracted shared bound_decoder_timings() helper in decoder.h and documented NEMO_SPEECH_RELPOS_MAX_Q and NEMO_SPEECH_MAX_OFFLINE_SEC in docs/development/diagnostics.md; rebuilt nemo-speech.exe and pushed commit 0ce1cb7d
-- Git: repo=vault-explorer, branch=main, head=4a90416
-
-</details>
-
-<details>
-<summary><strong>2026-11-13 02:13 - vault-explorer</strong> <code>code-change</code> - Addressed Greptile P1/P2 findings on NVIDIA/NeMo-Speech.cpp PR #106: kept full encoder frame count T during offline decoding and bounded word timestamps per segment via Decoder:...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini 4 Hydrogen
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-explorer  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-13 02:13 (TZ: Eastern Standard Time)
-  ```
-- Summary: Addressed Greptile P1/P2 findings on NVIDIA/NeMo-Speech.cpp PR #106: kept full encoder frame count T during offline decoding and bounded word timestamps per segment via Decoder::bound_timings(), and allowed negative NEMO_SPEECH_RELPOS_MAX_Q values to force fused relpos attention; rebuilt nemo-speech.exe and pushed commit 41dbc39c
-- Git: repo=vault-explorer, branch=main, head=4a90416
-
-</details>
-
-<details>
-<summary><strong>2026-11-12 09:51 - vault-raggae</strong> <code>code-change</code> - Addressed second CodeRabbit review on NVIDIA/NeMo-Speech.cpp PR #106 by clamping each offline segment&#39;s decoded frame count T_eff to its real-audio interval and next segment off...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Claude 4.6 Opus
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-12 09:51 (TZ: Eastern Standard Time)
-  ```
-- Summary: Addressed second CodeRabbit review on NVIDIA/NeMo-Speech.cpp PR #106 by clamping each offline segment's decoded frame count T_eff to its real-audio interval and next segment offset, preventing overlapping boundary timestamps
-- Git: repo=vault-raggae, branch=main, head=607686e
-
-</details>
-
-<details>
-<summary><strong>2026-11-12 09:36 - vault-raggae</strong> <code>code-change</code> - Addressed CodeRabbit review on NVIDIA/NeMo-Speech.cpp PR #106 by mapping offline segment timestamps from sample offsets (off / enc_frame_samples) instead of accumulating padded ...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Claude 4.6 Opus
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-12 09:36 (TZ: Eastern Standard Time)
-  ```
-- Summary: Addressed CodeRabbit review on NVIDIA/NeMo-Speech.cpp PR #106 by mapping offline segment timestamps from sample offsets (off / enc_frame_samples) instead of accumulating padded encoder output lengths T, rebuilt nemo-speech.exe, and pushed commit 7f102131 to PR branch
-- Git: repo=vault-raggae, branch=main, head=607686e
-
-</details>
-
-<details>
-<summary><strong>2026-11-12 09:07 - vault-raggae</strong> <code>code-change</code> - Reverted default ASR model in vault-commander (nemo_asr.py) to parakeet-tdt and opened draft PR #106 on NVIDIA/NeMo-Speech.cpp for relpos query-length gating and 90s offline VRA...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Claude 4.6 Opus
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-12 09:07 (TZ: Eastern Standard Time)
-  ```
-- Summary: Reverted default ASR model in vault-commander (nemo_asr.py) to parakeet-tdt and opened draft PR #106 on NVIDIA/NeMo-Speech.cpp for relpos query-length gating and 90s offline VRAM bounding
-- Git: repo=vault-raggae, branch=main, head=607686e
-
-</details>
-
-<details>
-<summary><strong>2026-11-12 08:55 - vault-raggae</strong> <code>commands</code> - Committed and pushed NeMo-Speech.cpp 0.3.0 upgrade + patches in vault-cacophony (f59756a8), subtitle/boosting updates in vault-commander (0b0d6b0), and Start-NemoServer.ps1 unif...</summary>
-
-- Kind: commands
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Claude 4.6 Opus
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-12 08:55 (TZ: Eastern Standard Time)
-  ```
-- Summary: Committed and pushed NeMo-Speech.cpp 0.3.0 upgrade + patches in vault-cacophony (f59756a8), subtitle/boosting updates in vault-commander (0b0d6b0), and Start-NemoServer.ps1 unified binary switch in panopticam (22c5ef7) to main
-- Git: repo=vault-raggae, branch=main, head=607686e
-
-</details>
-
-<details>
-<summary><strong>2026-11-12 02:55 - shared-tube</strong> <code>code-change</code> - Completed Prom-King shared-tube and vaultwares-api unit test fixes, media preview audit and recovery, dead upstream media record cleanup, database taxonomy/performer consistency...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Claude Sonnet 4.6
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-12 02:55 (TZ: Eastern Standard Time)
-  ```
-- Summary: Completed Prom-King shared-tube and vaultwares-api unit test fixes, media preview audit and recovery, dead upstream media record cleanup, database taxonomy/performer consistency cleanup, greencloud and OVH deployments, outbound mail policy whitelist for site admin contact, and TODO checklist update
-- Git: repo=shared-tube, branch=main, head=cb3ded4
-
-</details>
-
-<details>
-<summary><strong>2026-11-12 00:56 - vault-raggae</strong> <code>code-change</code> - Ported relpos_max_q=512 shape gate, bounded offline ASR VRAM to 90s segments (~1.6 GB VRAM, 177.5x RTFx on parakeet-tdt), applied Panopticam realtime language patch, switched Pa...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Claude 4.6 Opus
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-12 00:56 (TZ: Eastern Standard Time)
-  ```
-- Summary: Ported relpos_max_q=512 shape gate, bounded offline ASR VRAM to 90s segments (~1.6 GB VRAM, 177.5x RTFx on parakeet-tdt), applied Panopticam realtime language patch, switched Panopticam Start-NemoServer.ps1 to vault-cacophony NeMo-Speech.cpp build, and removed NeMo-Speech.cpp-upstream
-- Git: repo=vault-raggae, branch=main, head=607686e
-
-</details>
-
-<details>
-<summary><strong>2026-11-11 23:18 - shared-tube</strong> <code>code-change</code> - Implemented pooled per-timestamp HTTP range-seek sprite generation in vaultwares-api Prom-King media generator with single-pass fallback and unit tests, verified compileall/pyte...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Antigravity
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-11 23:18 (TZ: Eastern Standard Time)
-  ```
-- Summary: Implemented pooled per-timestamp HTTP range-seek sprite generation in vaultwares-api Prom-King media generator with single-pass fallback and unit tests, verified compileall/pytest/pnpm checks, deployed generator.py to OVH, verified live media and host services, and cleaned temporary scratch artifacts.
-- Git: repo=shared-tube, branch=main, head=cb3ded4
-
-</details>
-
-<details>
-<summary><strong>2026-11-11 18:08 - shared-tube</strong> <code>commands</code> - Restarted privado-vpn and privado-proxy fleet + watchdog timer on vps-ovhcloud so video stream/preview proxies on ports 18888-18898 are back online</summary>
-
-- Kind: commands
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-11 18:08 (TZ: Eastern Standard Time)
-  ```
-- Summary: Restarted privado-vpn and privado-proxy fleet + watchdog timer on vps-ovhcloud so video stream/preview proxies on ports 18888-18898 are back online
-- Git: repo=shared-tube, branch=main, head=cb3ded4
-
-</details>
-
-<details>
-<summary><strong>2026-11-11 14:10 - shared-tube</strong> <code>code-change</code> - Implemented Steps 1-4: stopped qa_runner and privado-vpn on OVH, deployed FastAPI sort=hot singleflight/SWR cache + UNION search query optimization + dedicated fetcher DB pool +...</summary>
-
-- Kind: code-change
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-11 14:10 (TZ: Eastern Standard Time)
-  ```
-- Summary: Implemented Steps 1-4: stopped qa_runner and privado-vpn on OVH, deployed FastAPI sort=hot singleflight/SWR cache + UNION search query optimization + dedicated fetcher DB pool + uvicorn/nginx keepalive/Postgres work_mem tuning, and rebuilt shared-tube SSR singleflight/SWR caches on greencloud-vps
-- Git: repo=shared-tube, branch=main, head=cb3ded4
-
-</details>
-
-<details>
-<summary><strong>2026-11-11 12:14 - shared-tube</strong> <code>verification</code> - Reviewed and improved remediation plan for OVH API/Postgres saturation and qa_runner/privado migration to clopeux-ubuntu</summary>
-
-- Kind: verification
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-11 12:14 (TZ: Eastern Standard Time)
-  ```
-- Summary: Reviewed and improved remediation plan for OVH API/Postgres saturation and qa_runner/privado migration to clopeux-ubuntu
-- Git: repo=shared-tube, branch=main, head=cb3ded4
-
-</details>
-
-<details>
-<summary><strong>2026-11-11 11:25 - shared-tube</strong> <code>verification</code> - Investigated shared-tube 504/502 outages across greencloud-vps and vps-ovhcloud, verified 100.71.101.21 logs/connectivity, and confirmed live recovery</summary>
-
-- Kind: verification
-- Actor: AI Agent
-- Agent Header:
-  ```text
-  Agent: AI Agent (role: main)
-  Model: Gemini
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-11 11:25 (TZ: Eastern Standard Time)
-  ```
-- Summary: Investigated shared-tube 504/502 outages across greencloud-vps and vps-ovhcloud, verified 100.71.101.21 logs/connectivity, and confirmed live recovery
-- Git: repo=shared-tube, branch=main, head=cb3ded4
-
-</details>
-
-<details>
-<summary><strong>2026-11-11 05:12 - vault-raggae</strong> <code>code-change,verification</code> - Scheduled run Wed 11 Nov 2026: PR #70 (v0.22.1) photo dates refreshed hourly via Media Watch, PHOTO_ROOTS default I:\, 807 new pictures dated live; PR #71 Library grid keys o/c/...</summary>
-
-- Kind: code-change,verification
-- Actor: Claude
-- Agent Header:
-  ```text
-  Agent: Claude (role: main)
-  Model: claude-opus-5-5
-  Thinking: low
-  Mode: agent
-  Permissions: bypass (network: local Windows (Clopeux-Desktop))
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-photo-refresh
-  Tools used (this reply): Bash, PowerShell, Edit, Claude_Browser
-  MCP servers accessed (this reply): none
-  Time: 2026-11-11 05:12 (TZ: Eastern Standard Time)
-  ```
-- Summary: Scheduled run Wed 11 Nov 2026: PR #70 (v0.22.1) photo dates refreshed hourly via Media Watch, PHOTO_ROOTS default I:\, 807 new pictures dated live; PR #71 Library grid keys o/c/f/+/- verified on live panel (dist rebuilt from main after). Retried 87 Panopticam identity imports that failed during a pwsh upgrade (87 added); ran KFC imports_archiver on F: (2,753 folders, 9,272 photos packed). STATE/SESSIONS/MEDIA-UI updated on #70.
-- Commands:
-  - `python -m app.photos exif --execute`
-  - `python -m face_organizer.folder_processor --existing add`
-  - `python -m face_organizer.imports_archiver --gallery F:\amd\gallery --execute`
-- Files:
-  - `app/photos.py`
-  - `app/config.py`
-  - `scripts/Register-WatchTask.ps1`
-  - `web/src/components/gridKeys.ts`
-  - `web/src/media/MediaGrid.tsx`
-  - `docs/STATE.md`
-- Git: repo=vault-raggae, branch=vw-raggae-photo-refresh, head=c812615
 
 </details>
 

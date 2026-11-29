@@ -1,0 +1,38 @@
+{
+  "id": "20261127-220038-711-vaultwares-api-vault-raggae-shared-tube-dd699ee7",
+  "createdAt": "2026-11-28T03:00:38.7118613Z",
+  "createdAtLocal": "2026-11-27 22:00",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-api, vault-raggae, shared-tube",
+  "kind": "code-change,commands,verification",
+  "actor": "claude",
+  "agentHeader": "Agent: claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local + OVH SSH)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-27 22:00 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local + OVH SSH",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "vaultwares-api #101: possessive variant (Jays POV -> Jay's POV) added (e794d58), merged with admin override (bb887fa), deployed on OVH (service restarted 02:57 UTC, resolve served from the catalog). Reset 64 performers' empty image marks to NULL (ids in ~/image-backfill/reset-empty-20261128.tsv). StashDB check: it added ~350/day early Oct, ~170/day late Oct (mostly old releases); since the full walk ended our nightly stored only ~50-70/day, nearly all recent releases, so late additions (~100-280/day) were being missed; the '1,565 this run' was the 14-day window re-read, not new scenes.",
+  "commands": [],
+  "files": [],
+  "planPath": "",
+  "contentHash": "dd699ee76e2d8a8794bcdf10cd61db5e66518e3c8df07a5b2c51dd8c3de1f2be",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "9b75a7e",
+    "hasChanges": true
+  }
+}

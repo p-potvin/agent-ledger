@@ -1,0 +1,32 @@
+{
+  "id": "20261127-221356-489-vault-raggae-vault-explorer-vault-streaming-d8dafe18",
+  "createdAt": "2026-11-28T03:13:56.4894152Z",
+  "createdAtLocal": "2026-11-27 22:13",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae, vault-explorer, vault-streaming",
+  "kind": "code-change,commands",
+  "actor": "claude",
+  "agentHeader": "Agent: claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-27 22:13 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "summary": "StashDB catch-up: scenes.added_top set to 2026-10-28, ingest --source stashdb run (exit 0): +11,737 new StashDB scenes (921,107 -> 932,844), 13,914 kept by the by-date-added walk, 1,588 by the 2-day release pass, 38 performers filled, no gaps. Git cleanup: deleted 134 (vault-raggae), 8 (vault-explorer), 27 (vault-streaming) local branches already on main (5 unmerged-looking ones verified equivalent); vault-raggae pulled to main. Uncommitted code: vault-explorer version bump committed to PR #72; three stashes turned into draft PRs (vault-explorer #73, vault-streaming #38, #39). Left: vault-raggae untracked .claude/ and .env.bak (not committed).",
+  "commands": [],
+  "files": [],
+  "planPath": "",
+  "contentHash": "d8dafe182988ebef4bfc6854e6f06d027c52d2c6753760e9f4a615c0bcf0c548",
+  "git": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "20261128-155954-960-vault-raggae-1059bbb9",
+  "createdAt": "2026-11-28T20:59:54.9605374Z",
+  "createdAtLocal": "2026-11-28 15:59",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Edit, Monitor\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-28 15:59 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Monitor"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "amd gallery F:\\amd\\gallery moved to G:\\Galleries\\People: robocopy verified (2,134,306 files, 95.15 GB), DB rewrite (gallery.db, vw-media.db incl. FRN reset, transcripts, scenes) with 0 old paths left, services restarted and verified; old folder renamed F:\\amd\\gallery.moved-20261128 pending deletion. 225,817 non-Latin music titles hidden via /v1/edit/batch (audit 6304-227166). STATE/SESSIONS pushed (0f24659).",
+  "commands": [],
+  "files": [
+    "runs\\move_people.py",
+    "runs\\hide_nonlatin_music.py",
+    "docs\\STATE.md",
+    "docs\\state\\SESSIONS.md"
+  ],
+  "planPath": "",
+  "contentHash": "1059bbb928c281d2dda546106560d0ca6f94395985e2a2a067c8d7c9bec72520",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "0f24659",
+    "hasChanges": true
+  }
+}

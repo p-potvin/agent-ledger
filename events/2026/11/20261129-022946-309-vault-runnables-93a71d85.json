@@ -1,0 +1,43 @@
+{
+  "id": "20261129-022946-309-vault-runnables-93a71d85",
+  "createdAt": "2026-11-29T07:29:46.3090918Z",
+  "createdAtLocal": "2026-11-29 02:29",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-runnables",
+  "kind": "commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: main\r\nTools used (this reply): PowerShell, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 02:29 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "Disabled 5 runnables whose Windows tasks were disabled before import (inferred from last run times + STATE: OpenLibrary, Browse Indexes, PK Wallpaper Sync, TechOracle-LocalTick, Start tailscale). Handed 16 servers over to the runner (old task trees ended, started via runner; gateway/panel/raggae-read 200, no duplicates). Merged PR #1 (e6cceba), plan updated on main.",
+  "commands": [],
+  "files": [
+    "docs\\PLAN.md"
+  ],
+  "planPath": "",
+  "contentHash": "93a71d85c8353ca0035288bff25ae5c5fdcafd40a8c97beb63ab5224775ca81d",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "main",
+    "head": "97ee4f8",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "20261127-161043-190-vaultwares-api-vault-raggae-acc090d6",
+  "createdAt": "2026-11-27T21:10:43.1904391Z",
+  "createdAtLocal": "2026-11-27 16:10",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-api, vault-raggae",
+  "kind": "code-change,verification",
+  "actor": "claude",
+  "agentHeader": "Agent: claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-27 16:10 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "vaultwares-api #101 (c10b7c5): catalog lookups try spelling variants (camel case, separators), backfill_tpdb.py and standalone_backfill_tpdb.py moved to the catalog (no TPDB key left), version 0.1.39 / 0.2.19, 4 threads resolved; all checks green but merge blocked by the repo ruleset's update rule (needs admin bypass, not used). StashDB analysis: of 10,196 scenes StashDB added since 1 Oct, 52% released 2026 (78% also in TPDB by URL/fingerprint), 48% older (2016-2024: 1% in TPDB; before 2016: none, our TPDB copy starts 2016); StashDB holds 19.6M fingerprints vs TPDB 0.47M and all 352k pre-2016 scenes. Sources: StashDB community edits with votes; TPDB automated site scrapers.",
+  "commands": [],
+  "files": [],
+  "planPath": "",
+  "contentHash": "acc090d69001fd44cd5fc06cdf5f37865d054d195d1746ffad05ebd9b6637215",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "9b75a7e",
+    "hasChanges": true
+  }
+}

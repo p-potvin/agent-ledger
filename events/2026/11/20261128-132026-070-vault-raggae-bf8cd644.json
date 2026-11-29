@@ -1,0 +1,46 @@
+{
+  "id": "20261128-132026-070-vault-raggae-bf8cd644",
+  "createdAt": "2026-11-28T18:20:26.0702090Z",
+  "createdAtLocal": "2026-11-28 13:20",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-state-20261128b\r\nTools used (this reply): PowerShell, Grep\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-28 13:20 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local",
+    "toolsUsed": [
+      "PowerShell",
+      "Grep"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Operator session Sat 28 Nov: deleted 77,881 amd zips (135.2 GB, 0 failed) and F:\\amd\\gallery\\.dataset-imports (34 GB) on the operator's word; merged PR #156 and wrote music votes live (2,909,682 rows, Browse checked); measured galleries for the move (F:\\amd\\gallery 95.2 GB / 2.13M files, G:\\Gallery 16.8 GB); 133 files in 9 repos name old paths. STATE PR #157. Declined torrent/DRM-capture music downloading.",
+  "commands": [
+    "python -m app.catalog.ingest --source music-votes",
+    "gh pr merge 156 --merge"
+  ],
+  "files": [
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "bf8cd6444353fdaa4780b1c40faa0bd3e157092aa4bbc8440e06284b4c2ed770",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-state-20261128b",
+    "head": "0cb0920",
+    "hasChanges": true
+  }
+}

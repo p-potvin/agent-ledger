@@ -1,0 +1,55 @@
+{
+  "id": "20261128-175835-589-vault-music-47dbf766",
+  "createdAt": "2026-11-28T22:58:35.5891437Z",
+  "createdAtLocal": "2026-11-28 17:58",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/desktop-app\r\nTools used (this reply): Bash, PowerShell, Edit, Write, WebSearch\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-28 17:58 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "WebSearch"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "PR #9 (fix/apple-music-1.7-playlists): Apple Music 1.7 playlist parser + persistent playlist IDs (0->374 playlists) + VaultMusic task path; task re-registered under \\VaultWares\\. PR #10 (feat/requests-and-compression, stacked): POST /api/v1/requests (album/track/artist, auto-grab via qBit 8082, tailnet-only guard), seeders-first picker with stricter matching, AAC 128k compression of finished music torrents (qBit autorun hook enabled on 8082, category music only), scripts/compress-library.js dry run 9.21->3.80 GB. PR #11 (feat/desktop-app, stacked): Electron desktop app porting vault-explorer Music tab + vault-music views; Playwright drive clean. Researched MuQ/MuQ-MuLan/CLaMP3 vs current CLAP in vault-raggae (no code). Live service runs from checkout (now on feat/desktop-app).",
+  "commands": [
+    "npm test",
+    "service/enable-finish-hook.ps1",
+    "node scripts/compress-library.js",
+    "gh pr create x3"
+  ],
+  "files": [
+    "src/services/apple-musicdb-parser.js",
+    "src/services/request-service.js",
+    "src/services/compression-service.js",
+    "src/services/finish-service.js",
+    "desktop/"
+  ],
+  "planPath": "",
+  "contentHash": "47dbf76688ed3cfc57a0df8a8e0259fbdf0f99eec79da9c7206d83039a6da123",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/desktop-app",
+    "head": "c2bbf11",
+    "hasChanges": true
+  }
+}
