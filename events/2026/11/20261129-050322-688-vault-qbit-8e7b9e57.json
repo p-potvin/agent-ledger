@@ -1,0 +1,53 @@
+{
+  "id": "20261129-050322-688-vault-qbit-8e7b9e57",
+  "createdAt": "2026-11-29T10:03:22.6881034Z",
+  "createdAtLocal": "2026-11-29 05:03",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-qbit",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/seed-then-import\r\nTools used (this reply): Bash, PowerShell, Edit, Write, Claude_Browser\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 05:03 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "Claude_Browser"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "PR #2 feat/live-enrichment v0.3.0: server/enrichment.py watcher (both instances every 3 s, fast batch then full resolve online=caa), server/search.py (Jackett per indexer by Torznab category + 8082 plugins minus jackett, merged by infohash, background enrichment, hover item endpoint), /api/stats, /api/catalog/health via gateway, /api/torrents/add; UI rewired to live data with Torrents/Search tabs, local-only posters, badges for data. Deleted one wrong torrent_resolutions row (Muse). Created gitignored .env with JACKETT_API_KEY. Server running from this session on 8092 (not yet registered in vault-runnables). Pre-existing uncommitted changes (4 files + themes submodule) left untouched.",
+  "commands": [
+    "uvicorn server.main:app --port 8092",
+    "npm run build"
+  ],
+  "files": [
+    "server/enrichment.py",
+    "server/search.py",
+    "server/main.py",
+    "web/src/App.tsx",
+    "web/src/components/SearchPanel.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "8e7b9e5750da714b71c4b7aefe089b7b235801e0d923432c91b31c0d9e957d07",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/seed-then-import",
+    "head": "94d9c6e",
+    "hasChanges": true
+  }
+}

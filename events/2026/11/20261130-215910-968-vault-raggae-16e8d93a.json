@@ -1,0 +1,56 @@
+{
+  "id": "20261130-215910-968-vault-raggae-16e8d93a",
+  "createdAt": "2026-12-01T02:59:10.9688063Z",
+  "createdAtLocal": "2026-11-30 21:59",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Edit, Write, Claude_Browser, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-30 21:59 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Write",
+      "Claude_Browser",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Operator session: A19 (download folders already served), A20 (Files Index runnable disabled, PR #168 Anything-only), A21 (TMDB posters >500 votes backfill running detached), album covers backfill 250k at 600px running detached (PR #169, ~24h). asiarivera reindexed in Performers gallery (backup kept). No music release-group duplicates left. Slow tagging traced to catalog FTS prefixes: PR #170 (22.7s -> 0.05s). vault-music desktop 0.2.0 PR #14: saved player state, Alt+A/S/D global shortcuts, taskbar buttons, keys, listening history, row art, links, artist sort by record, collapsible sidebar; verified in stubbed harness. Docs on PR #167.",
+  "commands": [
+    "app.catalog.posters --min-votes 500 --execute",
+    "app.catalog.covers --limit 250000 --execute",
+    "reindex_gallery.py --model asiarivera --execute",
+    "runnables API disable 22"
+  ],
+  "files": [
+    "app/catalog/covers.py",
+    "app/catalog/db.py",
+    "app/config.py",
+    "vault-music/desktop/main.js",
+    "vault-music/desktop/renderer/js/player.js",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "16e8d93a34fc3b7efd6ea411b9fff70bbeb859e4dd73887691b277fef524ce0c",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "c43259d",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "20261129-025100-578-vault-runnables-2adc4479",
+  "createdAt": "2026-11-29T07:51:00.5781344Z",
+  "createdAtLocal": "2026-11-29 02:51",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-runnables",
+  "kind": "code-change,commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: v0.3-logo-signals\r\nTools used (this reply): PowerShell, Edit, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 02:51 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "v0.3.0: Tube Lab pullers fixed (jobs; servers restart only on crash), servers resume after runner restart (tested scratch + live 17/17), staged helper copy, helper no-job fallback, category attention pill, logo (svg + ico tray/window) and wordmark. Live runner/app restarted on the new build; PR opened.",
+  "commands": [],
+  "files": [
+    "runner\\src\\main.ts",
+    "runner\\src\\supervisor.ts",
+    "runner\\src\\paths.ts",
+    "assets\\icon.svg",
+    "ui\\src\\components\\Logo.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "2adc44798d489f56aa4961f2e488841a6ff51ea54d797e55a921404f0808e3f2",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "v0.3-logo-signals",
+    "head": "f957863",
+    "hasChanges": false
+  }
+}

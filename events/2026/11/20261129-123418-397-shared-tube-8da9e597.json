@@ -1,0 +1,53 @@
+{
+  "id": "20261129-123418-397-shared-tube-8da9e597",
+  "createdAt": "2026-11-29T17:34:18.3974112Z",
+  "createdAtLocal": "2026-11-29 12:34",
+  "timezone": "Eastern Standard Time",
+  "project": "shared-tube",
+  "kind": "code-change,handoff,verification",
+  "actor": "Copilot",
+  "agentHeader": "Agent: Copilot (role: main)\r\nModel: Copilot\r\nThinking: medium\r\nMode: agent\r\nPermissions: autopilot (network: Windows local, OVH Tailscale, fullxxx.video API)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube  Branch: main\r\nTools used (this reply): PowerShell, SSH, Live Prom-King API, Vitest\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 12:34 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "Copilot",
+    "thinking": "medium",
+    "mode": "agent",
+    "permissions": "autopilot",
+    "network": "Windows local, OVH Tailscale, fullxxx.video API",
+    "toolsUsed": [
+      "PowerShell",
+      "SSH",
+      "Live Prom-King API",
+      "Vitest"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube",
+  "summary": "Added shared ad/promo element rejection guards to FullVideos and NotFans fetchers, added ad guard tests, added a preview-gaps reconciliation script mode, and hot-applied the fetcher guards to OVH. Disabled the two existing ad records. Reconciled 986 November external-preview candidates on OVH: 951 swapped to cache, 33 jobs queued, 35 missing clips, 33 queued, no errors. Preview worker remains active with 48 pending/5 processing. Verified 162 production tests on OVH; 22 test files passed.",
+  "commands": [
+    "ssh ubuntu@100.67.25.118 preview reconciliation",
+    "pnpm --filter @promking/shared-tube test",
+    "POST /api/promking/videos/batch/disable"
+  ],
+  "files": [
+    "shared/src/fetcher/sources/_filters.ts",
+    "shared/src/fetcher/sources/fullvideos.ts",
+    "shared/src/fetcher/sources/notfans.ts",
+    "shared/src/fetcher/fetcher.test.ts",
+    "scripts/backfill-reconcile-previews.ts"
+  ],
+  "planPath": "",
+  "contentHash": "8da9e5974cdc741fa91579223382b049ca6b03a2850ec9019e3a2cd8192f24ba",
+  "git": {
+    "repo": "shared-tube",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/shared-tube",
+    "branch": "main",
+    "head": "0a67f7a",
+    "hasChanges": true
+  }
+}

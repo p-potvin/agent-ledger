@@ -1,0 +1,38 @@
+{
+  "id": "20261129-120407-293-vault-streaming-bb067c86",
+  "createdAt": "2026-11-29T17:04:07.2936179Z",
+  "createdAtLocal": "2026-11-29 12:04",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 12:04 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Front Page runnable failures: wrapper ran node under ErrorActionPreference Stop with 2>&1 (first stderr warning = terminating error, exit 1) + 6 s gateway timeouts/breaker under Media Sync + Scenes Sync load. Fix branch fix/front-page-gateway-timeouts: Continue + exit code, 120 s non-tripping timeouts, write retries, 6-way parallel xref lookups. Live: run 99 21/21 lists 1436 s, run 102 21/21 551 s, both exit 0 under load. Also: vault-qbit registered as runnable 68 (port 8092, login, depends on gateway) + PR vault-qbit#3 (start script) and #4 (catalog connect, test, themes; embed loop left out); vaultwares-docs#40 operations/runnables page + automation policy; vault-music#13 import-downloads script; Music Drop runnable re-indexed G:\\music (ok).",
+  "commands": [],
+  "files": [],
+  "planPath": "",
+  "contentHash": "bb067c86c678cc46db79c3bca0df08551e4dedd46c67f044cb8ff2795303469d",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "34accc3",
+    "hasChanges": true
+  }
+}

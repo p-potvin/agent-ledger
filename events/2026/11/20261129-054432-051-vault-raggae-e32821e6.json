@@ -1,0 +1,46 @@
+﻿{
+    "id":  "20261129-054432-051-vault-raggae-e32821e6",
+    "createdAt":  "2026-11-29T10:44:32.0517402Z",
+    "createdAtLocal":  "2026-11-29 05:44",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae",
+    "kind":  "code-change,verification",
+    "actor":  "Claude Code",
+    "agentHeader":  "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: vault-raggae/config/media-records.yaml\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-sync-fixes\r\nTools used (this reply): panopticam/vision/worker.py\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 05:44 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "vault-raggae/config/media-records.yaml",
+                    "mode":  "code",
+                    "permissions":  "bypass",
+                    "network":  "Windows 11 local (Clopeux-Desktop)",
+                    "toolsUsed":  "panopticam/vision/worker.py",
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+    "summary":  "Panopticam wrote to a recreated F:\\amd\\gallery (vision.env + forward-slash defaults): vision.env repointed to G:/Galleries/People, worker restarted, Prom-King/panopticam#6. Media Sync failures under vault-runnables: temp-copy (.vwtmp) path collision crash + bridge backup resend (relink) + 914k G:\\Catalogs cache pictures as newcomers + single-transaction newcomer indexing; fixed in vault-raggae #160 (v0.44.11) and ColONEL-KFC #16. Checkouts on the fix branches so the 06:00 run uses them. F:\\amd\\gallery leftovers left for the operator (A27). Leftover temp gallery.db copies removed from %TEMP%.",
+    "commands":  [
+                     "vault-raggae/app/files/records/index.py"
+                 ],
+    "files":  [
+                  "vault-raggae/app/files/records/sync.py"
+              ],
+    "planPath":  "vault-raggae/client/raggae_sql.py",
+    "contentHash":  "e32821e63e23db0bed74355b33d1e2e39d8bb5f6e246afcfb82fc364853addbe",
+    "git":  {
+                "repo":  "vault-raggae",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+                "branch":  "vw-raggae-sync-fixes",
+                "head":  "3ff3d04",
+                "hasChanges":  true
+            }
+}

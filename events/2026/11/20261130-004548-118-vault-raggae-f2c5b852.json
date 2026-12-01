@@ -1,0 +1,52 @@
+{
+  "id": "20261130-004548-118-vault-raggae-f2c5b852",
+  "createdAt": "2026-11-30T05:45:48.1188805Z",
+  "createdAtLocal": "2026-11-30 00:45",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-newcomer-path-taken\r\nTools used (this reply): PowerShell, Edit, Read, Monitor\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-30 00:45 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Read",
+      "Monitor"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Scheduled run: Media Sync failed every hour after #160 (UNIQUE media.path in index_newcomers). Read-only plan: 2,250 newcomers on held paths (Celebrities photos/songs rewritten in place); 46 with no id + 11 orphan ids from crashed passes caused it. PR #165 (v0.44.12): rewritten-in-place file keeps its path's row; other file on path left in media_pending as path_taken. Checkout on branch vw-raggae-newcomer-path-taken. No checkpoint saved since 13 Nov; G: USN margin ~0.75 GB (~4 days). KFC checkout back to main. STATE/SESSIONS updated. Suite 498 passed.",
+  "commands": [
+    "python -m app.files.records.sync --json",
+    "fsutil usn queryjournal",
+    "pytest tests"
+  ],
+  "files": [
+    "app/files/records/index.py",
+    "app/files/records/sync.py",
+    "tests/test_media_sync_collisions.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "f2c5b8522d5e32b27d37d8821ba7797dd59e0c1629fdb9f39e36e663fb768870",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-newcomer-path-taken",
+    "head": "a6450cd",
+    "hasChanges": true
+  }
+}

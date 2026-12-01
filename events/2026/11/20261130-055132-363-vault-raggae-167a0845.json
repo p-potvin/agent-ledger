@@ -1,0 +1,51 @@
+{
+  "id": "20261130-055132-363-vault-raggae-167a0845",
+  "createdAt": "2026-11-30T10:51:32.3638687Z",
+  "createdAtLocal": "2026-11-30 05:51",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-sync-unblock-checkpoint\r\nTools used (this reply): PowerShell, Edit, Monitor, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-30 05:51 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Monitor",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Operator session: merged #165 (v0.44.13). Media Sync checkpoints saved on all 5 volumes for the first time since 13 Nov: raised runnable timeout to 4h for one hand pass (251,986 masters indexed), found recycled-file and no-sidecar moves blocking every checkpoint -> PR #166 (v0.44.14); 10:00Z pass saved them; timeout restored to 3000s. People gallery relink stuck on full-table NOCASE scan per move -> ColONEL-KFC PR #17 (covering index read); queue of 7,780 cleared. Listed ~46-51 GB of G: deletion candidates (nothing deleted). Checked all runnables. Checkouts on fix branches until merge.",
+  "commands": [
+    "runnables API PUT /api/runnables/24 timeout",
+    "python -m pytest tests",
+    "fsutil usn queryjournal"
+  ],
+  "files": [
+    "app/files/records/sync.py",
+    "ColONEL-KFC/relink_paths.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "167a0845e9ab3fb1f41d74dfedb6cb5de2387c25bbbd902e029b417ef5bbaf44",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-sync-unblock-checkpoint",
+    "head": "25e7113",
+    "hasChanges": true
+  }
+}

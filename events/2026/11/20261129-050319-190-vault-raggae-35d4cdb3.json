@@ -1,0 +1,50 @@
+{
+  "id": "20261129-050319-190-vault-raggae-35d4cdb3",
+  "createdAt": "2026-11-29T10:03:19.1902997Z",
+  "createdAtLocal": "2026-11-29 05:03",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/seed-then-import\r\nTools used (this reply): Bash, PowerShell, Edit, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 05:03 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "PR #159 feat/fast-batch-resolve: POST /v1/resolve/batch (up to 2000 names; db.title_lookup: index-only range scan on (category,title NOCASE), punctuation-insensitive, ranked artist/year/votes; 500 hint-less names 1.4 s vs FTS 0.2-12.6 s per name); audio-marker rule; artist/album split for music names without dash; /v1/resolve online=all|caa|none; resolve tries exact title (artist-ranked) before FTS (fixed Muse -> Nils Wogram Muse). 24 catalog tests pass. Gateway restarted twice onto the branch (vault-runnables respawns it).",
+  "commands": [
+    "pytest tests/test_catalog.py"
+  ],
+  "files": [
+    "app/catalog/db.py",
+    "app/catalog/service.py",
+    "app/main.py",
+    "tests/test_catalog.py"
+  ],
+  "planPath": "",
+  "contentHash": "35d4cdb38c8f68d35724a1b673028d5fbc5f5ac934f56727f48067ab34a1171c",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/seed-then-import",
+    "head": "94d9c6e",
+    "hasChanges": true
+  }
+}

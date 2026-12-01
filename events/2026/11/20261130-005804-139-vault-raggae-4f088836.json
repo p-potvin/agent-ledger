@@ -1,0 +1,42 @@
+﻿{
+    "id":  "20261130-005804-139-vault-raggae-4f088836",
+    "createdAt":  "2026-11-30T05:58:04.1397104Z",
+    "createdAtLocal":  "2026-11-30 00:58",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae",
+    "kind":  "code-change,verification",
+    "actor":  "Claude Code",
+    "agentHeader":  "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-30 00:58 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "code",
+                    "permissions":  "bypass",
+                    "network":  "Windows 11 local (Clopeux-Desktop)",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "summary":  "Runnables failures: Scenes Sync TPDB per_page 25 (vault-raggae main dc49f00, v0.44.12); vault-runnables v0.3.1 (main 205855d) takes the API port before any DB write so a second runner exits 3 without closing live runs or starting duplicate servers (verified against a scratch data folder); runnables.db run rows corrected (16 live runs revived, 17 phantom duplicates closed, snapshot in LOCALAPPDATA). Front Page already fixed by another session; Media Sync timeouts are #165 (other session); Panopticam Vision stopped since Sun 16:31Z asked as A28. STATE/SESSIONS on main 2465e65.",
+    "commands":  [
+                     "vault-raggae/app/scenes/ingest.py"
+                 ],
+    "files":  [
+                  "vault-raggae/app/scenes/sources.py"
+              ],
+    "planPath":  "vault-runnables/runner/src/main.ts",
+    "contentHash":  "4f0888363c0a2a703685ba6848c7d97aba7891cb888fb2e1e8d78624963f4369",
+    "git":  null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "20261129-050313-431-vault-music-cf0ea591",
+  "createdAt": "2026-11-29T10:03:13.4317827Z",
+  "createdAtLocal": "2026-11-29 05:03",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/seed-then-import\r\nTools used (this reply): Bash, PowerShell, Edit, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-29 05:03 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "PR #12 feat/seed-then-import: finished music torrents keep seeding from G:\\Music\\.downloads; audio imported (AAC 128k or copy) into G:\\Music\\<artist>\\<album>; torrent tagged vm-imported, deleted with files after share limits (DELETE_AFTER_SEEDING). Library walk skips dot folders. qBit paths sent with forward slashes (setLocation dropped backslashes). DOWNLOADS_DIR=.downloads (.env). Ran library compression: 1010 files, 7.75->3.54 GB, 0 errors, 517 s. Relocated Muse torrent to .downloads and rechecked; hook imported it (16 AAC, 485 MB saved). Service now supervised by vault-runnables; VaultMusic tasks disabled. Left for user: delete G:\\Music\\.incomplete\\John Legend - Muse (partial redownload) and empty G:\\Music.downloads (removal blocked by safety check).",
+  "commands": [
+    "node scripts/compress-library.js --apply"
+  ],
+  "files": [
+    "src/services/finish-service.js",
+    "src/services/compression-service.js",
+    "src/services/qbit-client.js"
+  ],
+  "planPath": "",
+  "contentHash": "cf0ea59113e6f54b6a74076859c547279fe1e0903939cf9afb3c377fae78728c",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/seed-then-import",
+    "head": "94d9c6e",
+    "hasChanges": true
+  }
+}

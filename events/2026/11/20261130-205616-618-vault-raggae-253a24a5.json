@@ -1,0 +1,53 @@
+{
+  "id": "20261130-205616-618-vault-raggae-253a24a5",
+  "createdAt": "2026-12-01T01:56:16.6182744Z",
+  "createdAtLocal": "2026-11-30 20:56",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Edit, Grep, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-11-30 20:56 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Grep",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Operator session: merged vault-raggae #166 and ColONEL-KFC #17 (checkouts on main). Deleted approved G: items 1-5: 51.8 GB freed (ListenBrainz dump, amd backups, recycle bin, old People/Performers relink backups); log reports\\g-cleanup-20261130.log. Measured relink no_crops: 7,744 targets gone, 1,396 already indexed, 13 need KFC indexing. ColONEL-KFC #18: case-insensitive image_path index; built live via gateway on Performers/Celebrities/People (4/48/120 s), lookups now index searches. Docs PR #167.",
+  "commands": [
+    "gh pr merge 166",
+    "gh pr merge 17",
+    "Remove-Item (approved G: list)",
+    "Clear-RecycleBin -DriveLetter G",
+    "POST /v1/sql/gallery-* CREATE INDEX"
+  ],
+  "files": [
+    "ColONEL-KFC/face_organizer/db.py",
+    "ColONEL-KFC/relink_paths.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "253a24a54c6c4649f226c9784a7ef01652f8cefc8b8a5a24c8641aeaaf21b251",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "c43259d",
+    "hasChanges": true
+  }
+}
