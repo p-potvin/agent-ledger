@@ -1,0 +1,50 @@
+{
+  "id": "20261204-010209-661-vault-music-08f13862",
+  "createdAt": "2026-12-04T06:02:09.6616477Z",
+  "createdAtLocal": "2026-12-04 01:02",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music",
+  "kind": "code-change,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: fix-express5-routes\r\nTools used (this reply): PowerShell, Bash, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 01:02 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "PowerShell",
+      "Bash",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Music server crash loop after merge: npm install brought Express 5 (package.json ^5 since a Sept dependabot bump) and path-to-regexp 8 rejected '/playlists/:id/tracks/:trackId?' and the SPA '*' route. Rewrote them as '{/:trackId}' and '/{*splat}', version 1.12.1 (web index.html comment too). PR #31 on branch fix-express5-routes. vault-runnables restarted the server on the fix; live checks ok. Catalog search via gateway 8750 times out (>90s) while the feed-resolve job runs; not changed.",
+  "commands": [
+    "npm test",
+    "gh pr create"
+  ],
+  "files": [
+    "src/routes/profiles.js",
+    "src/server.js",
+    "package.json",
+    "src/public/index.html"
+  ],
+  "planPath": "",
+  "contentHash": "08f138628beb08e085f09a30433fe34bfd4859b7e2cddde8fd911b184a3e7e0f",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "fix-express5-routes",
+    "head": "80a05bd",
+    "hasChanges": true
+  }
+}

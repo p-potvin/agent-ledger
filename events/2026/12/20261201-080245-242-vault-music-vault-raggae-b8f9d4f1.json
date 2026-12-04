@@ -1,0 +1,52 @@
+{
+  "id": "20261201-080245-242-vault-music-vault-raggae-b8f9d4f1",
+  "createdAt": "2026-12-01T13:02:45.2424966Z",
+  "createdAtLocal": "2026-12-01 08:02",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music + vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: medium\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/taste-pages\r\nTools used (this reply): Bash, Edit, PowerShell, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 08:02 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "medium",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "Edit",
+      "PowerShell",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Auto-fix review rounds. vault-raggae#178: media-root check by path (commonpath), /v1/songs/search?extras=true reads songs_extra, ffprobe timeout fails one extra only, route + timeout tests; 4 threads replied/resolved. vault-music#17: queueDownload no-cap test (stubbed qBittorrent), duration-cache reuse test (reviewer's Map-key concern was a misread: key is destructured path string), AGENTS/finish-service/reconstructor docs on spare limits, import fallback, extras conditions; priority-0 files intentionally not extras; 6 threads replied/resolved. feat/taste-pages (#18) merged with updated #17 branch.",
+  "commands": [
+    "pytest tests/test_songs_store.py tests/test_api.py",
+    "node tests/requests_compression_test.js",
+    "node tests/apple_music_reconstructor_test.js"
+  ],
+  "files": [
+    "vault-raggae/app/main.py",
+    "vault-raggae/app/music/songs.py",
+    "vault-music/AGENTS.md",
+    "vault-music/tests/apple_music_reconstructor_test.js"
+  ],
+  "planPath": "",
+  "contentHash": "b8f9d4f18e9923d4dd9334723344328e6a6cdf35a031a52ed4acedc77802fc26",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/taste-pages",
+    "head": "2c0e36d",
+    "hasChanges": true
+  }
+}

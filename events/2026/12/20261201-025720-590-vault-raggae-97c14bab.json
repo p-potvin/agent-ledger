@@ -1,0 +1,46 @@
+{
+  "id": "20261201-025720-590-vault-raggae-97c14bab",
+  "createdAt": "2026-12-01T07:57:20.5902971Z",
+  "createdAtLocal": "2026-12-01 02:57",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "documentation,plan",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): AskUserQuestion, WebSearch, PowerShell, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 02:57 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "AskUserQuestion",
+      "WebSearch",
+      "PowerShell",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Operator interview on CLaMP 3, compression, taste profiles. Decisions: CLaMP3 + MERT-v1-95M per-layer means kept, library + every finished download, resident service with 15-min idle watchdog behind a gateway route, compression unchanged, MediaPipe language on lyrics, vault-raggae owns songs/history/profiles (multiple interacting profiles), history to server on the input-tracker rollup model with wider anonymized coverage, Apple Music export import (track columns only), taste clusters + anti-taste (heavy on For You, light on Discover). Plan docs/PLAN-20261201-MUSIC-TASTE.md (PR #174 merged). vault-qbit 18 Oct leftovers dropped (patch kept).",
+  "commands": [],
+  "files": [
+    "docs/PLAN-20261201-MUSIC-TASTE.md",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "97c14baba9ee7e449ad535f3574de98639f53755ec1dea12c6114d5f3d23fbdd",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "1fa83d6",
+    "hasChanges": true
+  }
+}

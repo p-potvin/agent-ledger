@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261201-212804-670-shared-tube-af73721f",
+    "createdAt":  "2026-12-02T02:28:04.6705810Z",
+    "createdAtLocal":  "2026-12-01 21:28",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini 2.5 Pro\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube  Branch: fix/watchporn-lazy-thumbs\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 21:28 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini 2.5 Pro",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube",
+    "summary":  "Verified v0.3.74 live on greencloud; diagnosed missing tailnet UI caused by tube domains resolving to public IP 173.249.194.15 instead of tailnet 100.73.93.84 (missing Split DNS + dnsmasq entries) and noted backfill paused at 3,128 videos.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "af73721f3e302bb69ca6736a1daafd0fbb554bfbbdcd313173b205781e47ac4b",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Administrator/Desktop/Prom-King/shared-tube",
+                "branch":  "fix/watchporn-lazy-thumbs",
+                "head":  "2614e1d",
+                "hasChanges":  false
+            }
+}

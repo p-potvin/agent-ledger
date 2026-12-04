@@ -1,0 +1,58 @@
+{
+  "id": "20261201-075911-568-vault-music-vault-raggae-4e7f9257",
+  "createdAt": "2026-12-01T12:59:11.5685686Z",
+  "createdAtLocal": "2026-12-01 07:59",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music + vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: medium\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/taste-pages\r\nTools used (this reply): Bash, Edit, Write, PowerShell, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 07:59 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "medium",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "Edit",
+      "Write",
+      "PowerShell",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "vault-music#17 updated (New playlist first in submenu; file lengths by ffprobe cached in data/durations.json; no per-track size ceiling; only requested songs imported, extras sent to CLaMP 3). vault-raggae#178 songs_extra + extras on /v1/songs/ingest (0.44.23). vault-raggae#179 (0.44.24): Apple Music export imported live into vw-history.db (442,335 events, 11,665 songs, track columns only, song_facts; docs/APPLE-MUSIC-EXPORT.md), app/music/taste.py taste profiles (clusters over CLaMP 3, anti-taste genre/decade/language, versioned rows) + /v1/taste routes and For You/Discover/New Releases lists. vault-music#18 (stacked on #17, 1.6.0/desktop 0.5.0): /api/v1/taste relay, desktop views, web Listen Now sections. Gateway + VaultMusic restarts needed after merges.",
+  "commands": [
+    "python -m app.music.apple_export --execute",
+    "python -m app.music.taste build",
+    "pytest tests/test_apple_taste.py tests/test_api.py tests/test_songs_store.py",
+    "node tests/taste_relay_test.js",
+    "electron . --remote-debugging-port=9333 (CDP UI check)"
+  ],
+  "files": [
+    "vault-raggae/app/music/apple_export.py",
+    "vault-raggae/app/music/taste.py",
+    "vault-raggae/app/music/songs.py",
+    "vault-music/src/services/finish-service.js",
+    "vault-music/src/services/library-service.js",
+    "vault-music/src/routes/taste.js",
+    "vault-music/desktop/renderer/js/views.js"
+  ],
+  "planPath": "",
+  "contentHash": "4e7f92579f4ce09c3168c517bc9a6c1c73420328d8254ee0758dae68957e26c2",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/taste-pages",
+    "head": "a94d313",
+    "hasChanges": true
+  }
+}

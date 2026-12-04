@@ -1,0 +1,49 @@
+{
+  "id": "20261203-200403-578-vault-raggae-a2b64b32",
+  "createdAt": "2026-12-04T01:04:03.5785087Z",
+  "createdAtLocal": "2026-12-03 20:04",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-03 20:04 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "PR #193 (0.46.0, merged): LRCLIB feed lookups shared across network exits (feed-resolve, feed-export, tools/lyrics_remote.py, feed-import); fixed cover link test for AVIF; synced version copies. Worker copied to ovh/greencloud/panopticam; feed-resolve running. Pi 5: sleep targets masked; operator ran stay-awake.sh (power save off, wifi watchdog, hw watchdog 15s, persistent journal) - verified. Media Sync hang: a folder move on G: makes plan_moves re-check 1.22M masters, past the 3000 s timeout, so checkpoint never advances; raised runnable 24 timeout to 10800 s (backup runnable-24-before-20261203.json); follow-up chip for scoping the recheck.",
+  "commands": [
+    "python -m app.music.catalog_lyrics feed-resolve",
+    "PUT /api/runnables/24 timeout_s=10800",
+    "py-spy dump --pid 4716"
+  ],
+  "files": [
+    "app/music/catalog_lyrics.py",
+    "tools/lyrics_remote.py",
+    "tests/test_catalog_lyrics.py"
+  ],
+  "planPath": "",
+  "contentHash": "a2b64b3291e5a9c48852d5187896b15be1d94a977d0371231ac2d2a747926392",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "bbedc37",
+    "hasChanges": true
+  }
+}

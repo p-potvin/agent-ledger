@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261201-194517-731-shared-tube-b01da15b",
+    "createdAt":  "2026-12-02T00:45:17.7319055Z",
+    "createdAtLocal":  "2026-12-01 19:45",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini 4 Neon\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 19:45 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini 4 Neon",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube",
+    "summary":  "shared-tube \u0026 vaultwares-api: blended NativeVideoAd into 16:9 video grid, restored public pornstar_gender filtering on video detail \u0026 favourites, fixed audio-stripping fallback \u0026 silent-preview cache poisoning + expired stream refresh, and fixed Copilot commit b172379 regressions (btn_sponsor false positive, hardcoded Nov dates in backfill).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "b01da15bb88e0dc26c503505969ab3c730b793340dfc751cb7615b06671c73a0",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Administrator/Desktop/Prom-King/shared-tube",
+                "branch":  "main",
+                "head":  "b172379",
+                "hasChanges":  true
+            }
+}

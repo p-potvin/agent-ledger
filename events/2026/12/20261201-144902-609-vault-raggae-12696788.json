@@ -1,0 +1,45 @@
+{
+  "id": "20261201-144902-609-vault-raggae-12696788",
+  "createdAt": "2026-12-01T19:49:02.6095446Z",
+  "createdAtLocal": "2026-12-01 14:49",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "plan",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 14:49 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Dynamic pages plan (PR #182) updated with operator decisions: songs not in library + covers downloaded during the twice-daily build (track requests via vault-music), Not for me = popup by skip button + song menu, hidden only from generated content, cleared by a play; build times 05:45/17:45 accepted; open point: per-build download cap. Also fixed vault-music #20 review (precache logo-64 + favicon.ico).",
+  "commands": [],
+  "files": [
+    "docs/PLAN-20261201-DYNAMIC-PAGES.md",
+    "vault-music/src/public/sw.js"
+  ],
+  "planPath": "",
+  "contentHash": "126967886307051ae0dbd93aacad260c8ec1f193d6deb786c0ea4f08e78166e6",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "f38056e",
+    "hasChanges": true
+  }
+}

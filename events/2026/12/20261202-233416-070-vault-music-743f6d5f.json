@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261202-233416-070-vault-music-743f6d5f",
+    "createdAt":  "2026-12-03T04:34:16.0705211Z",
+    "createdAtLocal":  "2026-12-02 23:34",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "commands",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-02 23:34 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+    "summary":  "Set the VaultStreaming qBittorrent (8082, LOCALAPPDATA profile) WebUI address to 0.0.0.0 via setPreferences: answers on 127.0.0.1 and 100.71.101.21. Merged vault-music #22 (1.8.1) and #23 (desktop 0.8.0), checkout back on main, branches deleted. Restarted VaultMusic (runnable 35). The old server had failed 90 never-added requests at 04:30:34Z (before the restart) as \u0027No release received its metadata\u0027; stopped 35, backed up data/requests.json to data/requests.backup-20261203.json, set those 90 to waiting, started 35: queue re-searching, new adds land in qBittorrent with hashes.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "743f6d5fb410c589e7c701013fbcfa08b98adeeeb0fd634f2bc038dd4e0338ca",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+                "branch":  "main",
+                "head":  "7d06c58",
+                "hasChanges":  true
+            }
+}

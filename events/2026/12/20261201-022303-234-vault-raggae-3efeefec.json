@@ -1,0 +1,57 @@
+{
+  "id": "20261201-022303-234-vault-raggae-3efeefec",
+  "createdAt": "2026-12-01T07:23:03.2346783Z",
+  "createdAtLocal": "2026-12-01 02:23",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,documentation",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop) + clopeux-pi5 + clopeux-ubuntu)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Edit, Write, Claude_Browser, gh, ssh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 02:23 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop) + clopeux-pi5 + clopeux-ubuntu",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Write",
+      "Claude_Browser",
+      "gh",
+      "ssh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Operator session Tue 01 Dec: merged vault-raggae #167-#173, KFC #18, vault-music #14/#15, vaultwares-docs #41; gateway 0.44.19; vw-files.db deleted. Covers: daily step in music sync (now daily), posters after IMDb sync (#171); covers backfill split across this PC, Raspberry Pi 5 (onboarded, venv, docs) and laptop with puller. Picture vectors for covers + dual-GPU embed loop with 2060 temp guard (#172). Runnables respread over 24h (14 triggers; revert copy saved). vault-music 0.2.1 Space + foldable sidebar. Posters backfill result 9,228/11,362. Located CLaMP3 plan in 28-29 Nov session. STATE.md: Machines and GPUs + schedule sections.",
+  "commands": [
+    "runnables API PUT triggers",
+    "app.catalog.covers --shard",
+    "tools/covers_remote.py on Pi/laptop",
+    "app.picture_vectors covers --gpu gateway/2060"
+  ],
+  "files": [
+    "app/catalog/covers.py",
+    "tools/covers_remote.py",
+    "scripts/Sync-Catalog.ps1",
+    "app/picture_vectors.py",
+    "docs/STATE.md",
+    "vaultwares-docs/docs-content/operations/host-inventory.mdx"
+  ],
+  "planPath": "",
+  "contentHash": "3efeefecc3b6885147bd11c9f1993c14b9631346a30a084bdb2ac34f971d20c8",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "d8068fd",
+    "hasChanges": true
+  }
+}

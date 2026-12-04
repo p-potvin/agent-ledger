@@ -1,0 +1,54 @@
+{
+  "id": "20261202-215714-077-vault-raggae-8a2cc84e",
+  "createdAt": "2026-12-03T02:57:14.0773167Z",
+  "createdAtLocal": "2026-12-02 21:57",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,verification",
+  "actor": "claude-code-scheduled",
+  "agentHeader": "Agent: claude-code-scheduled (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-embed-cuda-fault\r\nTools used (this reply): Bash, PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-02 21:57 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Scheduled run vault-raggae-catalog-progression: found gateway /v1/embed dead since Wed 02 Dec 04:45 (CUDA AcceleratorError, 2133 errors, unlogged; Catalog Embed failed 14:15). Restarted gateway via runnables id 21, embeds 200 again; started Catalog Embed (run 467). PR #188 (branch vw-raggae-embed-cuda-fault, v0.44.35, stacked on #187): device fault logged once, shown in health, 503 without touching card, gateway exits 75 so runnable restarts it. Suite 563 passed. Pi 5 offline since power cut (A29). STATE.md + SESSIONS.md updated.",
+  "commands": [
+    "POST /api/runnables/21/restart",
+    "POST /api/runnables/14/start",
+    "pytest -q"
+  ],
+  "files": [
+    "app/embed.py",
+    "app/serve.py",
+    "app/main.py",
+    "app/playback.py",
+    "app/config.py",
+    "tests/test_embed_fault.py",
+    "docs/STATE.md"
+  ],
+  "planPath": " ",
+  "contentHash": "8a2cc84e6e5918e12b13068935a8d846f0be0f0092ff4ed09dd31ca99ea15695",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-embed-cuda-fault",
+    "head": "424d0c9",
+    "hasChanges": true
+  }
+}

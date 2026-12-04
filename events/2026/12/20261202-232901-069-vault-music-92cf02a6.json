@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261202-232901-069-vault-music-92cf02a6",
+    "createdAt":  "2026-12-03T04:29:01.0695651Z",
+    "createdAtLocal":  "2026-12-02 23:29",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: vm-requests-qbit-reachability\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-02 23:29 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+    "summary":  "PR #22 review fixes: setup script provisions the %LOCALAPPDATA% qBittorrent profile (qBittorrent 5 config layout, never overwrites), start script fails when another process holds the WebUI port, waiting requests cancellable (+test); replied and resolved 3 Copilot threads.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "92cf02a6601f3e036421d8a93ff222592a79e364eba9e9d78c7ab5ea41413ed3",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+                "branch":  "vm-requests-qbit-reachability",
+                "head":  "dea9811",
+                "hasChanges":  true
+            }
+}

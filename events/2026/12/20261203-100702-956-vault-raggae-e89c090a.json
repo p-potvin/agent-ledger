@@ -1,0 +1,53 @@
+{
+  "id": "20261203-100702-956-vault-raggae-e89c090a",
+  "createdAt": "2026-12-03T15:07:02.9563639Z",
+  "createdAtLocal": "2026-12-03 10:07",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell, Edit, WebSearch\r\nMCP servers accessed (this reply): Claude_Browser\r\nTime: 2026-12-03 10:07 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "WebSearch"
+    ],
+    "mcpServersAccessed": "Claude_Browser"
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Thu 03 Dec 2026 (3rd ask): merged raggae #190, #191 and vault-music #28, #29. 236 extras linked to their original's poster (G:\\Catalogs\\posters-missing\\extras-linked.tsv). CLaMP 3 service hidden console (empty windows) + puller ssh CREATE_NO_WINDOW. MUSIC_ROOTS = G:\\music, 71 rows outside purged, Cider recycled. Lyrics: weekly feed stores recordings (feed_recordings), fetch_feed local LRCLIB first then API; dump task 74 untriggered; catch-up replay 190241-190966 running. Covers AVIF q50: writers, readers, --convert (614k running), remote tool; 600k new covers split 6x100k on pc (runnable 75), ovh, greencloud, pi5, laptop, panopticam. vault-music #29: Add to Playlist on albums/artists/playlists, topbar hover via main-process cursor, Browse section.",
+  "commands": [
+    "python -m app.catalog.covers --convert",
+    "python -m app.catalog.music_feed --recordings-only",
+    "tools/covers_remote.py on 6 hosts"
+  ],
+  "files": [
+    "app/catalog/covers.py",
+    "app/catalog/music_feed.py",
+    "app/music/catalog_lyrics.py",
+    "app/music/songs.py",
+    "desktop/main.js"
+  ],
+  "planPath": " ",
+  "contentHash": "e89c090ad13549710b027aceabee579b6a8d4cd7caa3146cdd113f78a61bb3d2",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "e036969",
+    "hasChanges": true
+  }
+}

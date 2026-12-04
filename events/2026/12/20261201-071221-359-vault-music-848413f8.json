@@ -1,0 +1,56 @@
+{
+  "id": "20261201-071221-359-vault-music-848413f8",
+  "createdAt": "2026-12-01T12:12:21.3596963Z",
+  "createdAtLocal": "2026-12-01 07:12",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: medium\r\nMode: code\r\nPermissions: autopilot (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: feat/desktop-refresh-race-favorites\r\nTools used (this reply): Bash, Edit, PowerShell, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 07:12 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "medium",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "Edit",
+      "PowerShell",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Branch feat/desktop-refresh-race-favorites (uncommitted, staged): requests race the top 2 torrents, first to finish kept, loser deleted + skipped by finish hook (claimFinished), no-metadata releases replaced after 15 min; storage cap removed from requests/queueDownload. Desktop: live refresh via /health lastScan + playlist signature every 45 s/focus; play count bumped only when the song is left; + button removed, Add to Playlist submenu (3 recent + all), Favorites list under All Music, Song Info dialog (file, tags, sidecar, album.json/nfo, new GET /api/v1/metadata/lookup/:trackId). Duration filled from player when missing. Versions 1.5.0 / desktop 0.4.0. Tests: requests/swagger pass; library_search fails same as on main.",
+  "commands": [
+    "npm test",
+    "node tests/requests_compression_test.js",
+    "electron . --remote-debugging-port=9333 (CDP UI check)"
+  ],
+  "files": [
+    "src/services/request-service.js",
+    "src/services/finish-service.js",
+    "src/routes/metadata.js",
+    "desktop/renderer/js/tracks.js",
+    "desktop/renderer/js/app.js",
+    "desktop/renderer/js/player.js",
+    "desktop/renderer/js/util.js",
+    "desktop/main.js"
+  ],
+  "planPath": "",
+  "contentHash": "848413f8240586201d4153bb0826d674da4fe74f9c24d7e2f8d63cc5309cca2e",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "feat/desktop-refresh-race-favorites",
+    "head": "fe6db44",
+    "hasChanges": true
+  }
+}

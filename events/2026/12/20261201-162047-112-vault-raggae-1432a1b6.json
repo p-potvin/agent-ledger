@@ -1,0 +1,46 @@
+{
+  "id": "20261201-162047-112-vault-raggae-1432a1b6",
+  "createdAt": "2026-12-01T21:20:47.1123839Z",
+  "createdAtLocal": "2026-12-01 16:20",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 16:20 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Merged #184 (taste prior). PR #186 (0.44.29): operator's depth model (known = log1p(distinct songs, families incl.)/log1p(200), Discover 500; subgenres inherit 95% of family depth except regional prefixes), language fallback from title+album (library + history-only song_language; ran live: 1,083 + 10,024 placed), step 3 CLaMP3 text probe (full text form genre@10 0.68 vs audio 0.74 / random 0.24, rho 0.58; keep calibrated). 538 tests pass. Gateway restarted via runnable 21.",
+  "commands": [],
+  "files": [
+    "app/music/taste.py",
+    "app/music/language.py",
+    "tools/clamp3_text_probe.py"
+  ],
+  "planPath": "",
+  "contentHash": "1432a1b6c80e5e955beee1248d8a3dab33f3e688b821b5ac378d99a660638457",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "ffaf1c0",
+    "hasChanges": true
+  }
+}

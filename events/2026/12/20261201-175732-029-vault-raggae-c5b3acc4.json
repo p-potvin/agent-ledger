@@ -1,0 +1,51 @@
+{
+  "id": "20261201-175732-029-vault-raggae-c5b3acc4",
+  "createdAt": "2026-12-01T22:57:32.0290196Z",
+  "createdAtLocal": "2026-12-01 17:57",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, Edit, Write, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 17:57 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows local",
+    "toolsUsed": [
+      "Bash",
+      "Edit",
+      "Write",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "PR #186 (0.44.30): CLaMP 3 /embed/texts batched (256, dynamic padding, no segment loop under 128 tokens), bf16 autocast (1222 texts/s; cos to fp32 0.9999), inference lock; app/music/clamp3_text.py M4-RAG text format from mb_artists; probe reworked per operator notes and Gemini review: artist-grouped CV, other-artist genre@10, cross-artist rankdata rho, centred space, identity-anchored Procrustes/ridge, CSLS. Best no-name form: mb id_ridge_0.001+csls g10 0.590 rho 0.645.",
+  "commands": [
+    "python tools/clamp3_text_probe.py",
+    "pytest -q"
+  ],
+  "files": [
+    "app/music/clamp3_service.py",
+    "app/music/clamp3_text.py",
+    "tools/clamp3_text_probe.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "c5b3acc49d2b437e221a8e96d055b02f51eefefa5f63f5b24f992e32de6f2e72",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "ffaf1c0",
+    "hasChanges": true
+  }
+}

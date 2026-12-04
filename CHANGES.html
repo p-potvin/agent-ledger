@@ -48,7 +48,1046 @@
   <h1>Agent Ledger</h1>
   <p class="meta">Generated from <code>agent-ledger/events</code>. Open a row to see commands, files, and details.</p>
   <details>
-    <summary><strong>2026-11-30 21:59 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <span class="kind">code-change,commands,verification</span> - Operator session: A19 (download folders already served), A20 (Files Index runnable disabled, PR #168 Anything-only), A21 (TMDB posters &gt;500 votes backfill running detached), alb...</summary>
+    <summary><strong>2026-12-04 01:02 - vault-music</strong> <span class="kind">code-change,verification</span> - Music server crash loop after merge: npm install brought Express 5 (package.json ^5 since a Sept dependabot bump) and path-to-regexp 8 rejected &#39;/playlists/:id/tracks/:trackId?&#39;...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,verification</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: local Windows 11) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: fix-express5-routes Tools used (this reply): PowerShell, Bash, Write MCP servers accessed (this reply): none Time: 2026-12-04 01:02 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Music server crash loop after merge: npm install brought Express 5 (package.json ^5 since a Sept dependabot bump) and path-to-regexp 8 rejected &#39;/playlists/:id/tracks/:trackId?&#39; and the SPA &#39;*&#39; route. Rewrote them as &#39;{/:trackId}&#39; and &#39;/{*splat}&#39;, version 1.12.1 (web index.html comment too). PR #31 on branch fix-express5-routes. vault-runnables restarted the server on the fix; live checks ok. Catalog search via gateway 8750 times out (&gt;90s) while the feed-resolve job runs; not changed.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>npm test</code></li>
+        <li><code>gh pr create</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>src/routes/profiles.js</code></li>
+        <li><code>src/server.js</code></li>
+        <li><code>package.json</code></li>
+        <li><code>src/public/index.html</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=fix-express5-routes, head=80a05bd</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 22:17 - vault-runnables, vault-music</strong> <span class="kind">code-change,verification</span> - vault-runnables PR #6 (0.4.0): Ports hides OS/common listeners, maps listeners to runnables by job PIDs, command line column + modal; Scheduled greys disabled; Statistics date a...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,verification</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: local Windows PC) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: desktop-installer-search-wave Tools used (this reply): Bash, PowerShell, Write, Read MCP servers accessed (this reply): none Time: 2026-12-03 22:17 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> vault-runnables PR #6 (0.4.0): Ports hides OS/common listeners, maps listeners to runnables by job PIDs, command line column + modal; Scheduled greys disabled; Statistics date axis, instant tooltip, failures paged 30 with infinite scroll, collapsible sections. Runner not restarted (cover jobs 70/75 running). vault-music PR #30 (1.12.0 / desktop 0.12.0): NSIS installer via electron-builder with AppUserModelId + single instance, rounded icons, batch Song Info, sidebar search (library/catalog x words/meaning/hybrid, new /api/v1/search relays + test), layered spline wave meter, Song Info backdrop click fix. Verified with Playwright on Electron via a test profile and local proxy; library-search suite fails on main too.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>npm run dist</code></li>
+        <li><code>npm test</code></li>
+        <li><code>gh pr create</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>vault-runnables/runner/src/api.ts</code></li>
+        <li><code>vault-runnables/runner/src/ports.ts</code></li>
+        <li><code>vault-runnables/ui/src/pages/Statistics.tsx</code></li>
+        <li><code>vault-music/desktop/package.json</code></li>
+        <li><code>vault-music/desktop/renderer/js/search.js</code></li>
+        <li><code>vault-music/desktop/renderer/js/songinfo.js</code></li>
+        <li><code>vault-music/desktop/renderer/js/tracks.js</code></li>
+        <li><code>vault-music/src/routes/search.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=desktop-installer-search-wave, head=0fa844f</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 21:36 - vault-streaming</strong> <span class="kind">code-change</span> - Fixed Discover boot timeout (slim getList + non-breaker list timeout + generic catalog UI copy), hardened watch-history with atomic writes + staggered .bak.json + 7-day daily sn...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 21:36 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Fixed Discover boot timeout (slim getList + non-breaker list timeout + generic catalog UI copy), hardened watch-history with atomic writes + staggered .bak.json + 7-day daily snapshots + multi-process merge, and shared host history for web requests from the same tailnet device</p>
+      <p><strong>Git:</strong> repo=vault-streaming, branch=main, head=f848a4b</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 20:16 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <span class="kind">code-change,verification</span> - PR #194 (0.46.1, merged): Media Sync re-checks only masters under moved/deleted folders (moved_prefixes from rename-old/delete journal records; unplaceable folder falls back to ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,verification</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Edit MCP servers accessed (this reply): none Time: 2026-12-03 20:16 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #194 (0.46.1, merged): Media Sync re-checks only masters under moved/deleted folders (moved_prefixes from rename-old/delete journal records; unplaceable folder falls back to whole volume). Live G: journal: 54 staging folders, no full scan. Runnable 24 timeout restored to 3000 s; restarted run 568 finished ok in 6.6 min (exit 0) after 3 hourly timeouts.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>gh pr merge 194 --squash</code></li>
+        <li><code>PUT /api/runnables/24 timeout_s=3000</code></li>
+        <li><code>POST /api/runnables/24/restart</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/files/records/sync.py</code></li>
+        <li><code>tests/test_media_sync_returns.py</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=9f1d54f</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 20:04 - vault-raggae</strong> <span class="kind">code-change,commands</span> - PR #193 (0.46.0, merged): LRCLIB feed lookups shared across network exits (feed-resolve, feed-export, tools/lyrics_remote.py, feed-import); fixed cover link test for AVIF; synce...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-03 20:04 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #193 (0.46.0, merged): LRCLIB feed lookups shared across network exits (feed-resolve, feed-export, tools/lyrics_remote.py, feed-import); fixed cover link test for AVIF; synced version copies. Worker copied to ovh/greencloud/panopticam; feed-resolve running. Pi 5: sleep targets masked; operator ran stay-awake.sh (power save off, wifi watchdog, hw watchdog 15s, persistent journal) - verified. Media Sync hang: a folder move on G: makes plan_moves re-check 1.22M masters, past the 3000 s timeout, so checkpoint never advances; raised runnable 24 timeout to 10800 s (backup runnable-24-before-20261203.json); follow-up chip for scoping the recheck.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.music.catalog_lyrics feed-resolve</code></li>
+        <li><code>PUT /api/runnables/24 timeout_s=10800</code></li>
+        <li><code>py-spy dump --pid 4716</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/catalog_lyrics.py</code></li>
+        <li><code>tools/lyrics_remote.py</code></li>
+        <li><code>tests/test_catalog_lyrics.py</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=bbedc37</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 19:57 - vault-streaming</strong> <span class="kind">code-change</span> - Bumped vault-streaming to v2.16.1, committed (f848a4b) and pushed _shiftCues fix and IMDb episode-order locking to main; diagnosed watch-history non-atomic write bug and Discove...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 19:57 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Bumped vault-streaming to v2.16.1, committed (f848a4b) and pushed _shiftCues fix and IMDb episode-order locking to main; diagnosed watch-history non-atomic write bug and Discover startup circuit-breaker bug</p>
+      <p><strong>Git:</strong> repo=vault-streaming, branch=main, head=f848a4b</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 19:46 - vault-streaming</strong> <span class="kind">code-change</span> - Fixed _shiftCues live TextTrackCueList mutation bug in subtitles.js, added order_locked TTL bypass in src/tmdb.js, created scripts/apply-imdb-episode-order.py, and re-indexed Am...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 19:46 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Fixed _shiftCues live TextTrackCueList mutation bug in subtitles.js, added order_locked TTL bypass in src/tmdb.js, created scripts/apply-imdb-episode-order.py, and re-indexed American Dad! (imdb:tt0397306) to IMDb S1-S20 order in vault-raggae from local IMDb dump</p>
+      <p><strong>Git:</strong> repo=vault-streaming, branch=main, head=6fa257f</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 19:20 - vault-streaming</strong> <span class="kind">general</span> - Diagnosed vault-streaming subtitle cue scrambling bug in _shiftCues and compared American Dad! S6-S12 episode orders between local TMDB catalog and IMDb/OMDb for user validation</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> general</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 19:20 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Diagnosed vault-streaming subtitle cue scrambling bug in _shiftCues and compared American Dad! S6-S12 episode orders between local TMDB catalog and IMDb/OMDb for user validation</p>
+      <p><strong>Git:</strong> repo=vault-streaming, branch=main, head=6fa257f</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 19:06 - vault-runnables</strong> <span class="kind">commands,verification</span> - Runnables runner (8760) had died without a stop event at 10:46 local, taking the gateway and all children down. Restarted the \VaultWares\Runnables task: runner and gateway (875...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands,verification</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-03 19:06 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Runnables runner (8760) had died without a stop event at 10:46 local, taking the gateway and all children down. Restarted the \VaultWares\Runnables task: runner and gateway (8750) back, 18 servers resumed, missed schedules run. Restarted tasks 70 (covers puller) and 75 (PC 600k shard). Status: ovh/laptop/greencloud/panopticam 600k shards at 58-67k of 100k (~5-6 h left); Pi 5 offline on tailnet since ~11:00. Lyrics catch-up: replay done (726 packets), fetch at 145.6k of 1.68M feed songs.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>Start-ScheduledTask \VaultWares\Runnables</code></li>
+        <li><code>POST /api/runnables/70/start</code></li>
+        <li><code>POST /api/runnables/75/start</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=a3b4cc1</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 13:33 - vault-raggae</strong> <span class="kind">verification</span> - AVIF q50 conversion of kept covers finished: 630,155 of 630,209 converted in 3.9 h, 46.9 GB -&gt; 14.5 GB (-69%), 54 errors left as JPEG.</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> verification</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): PowerShell MCP servers accessed (this reply): none Time: 2026-12-03 13:33 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> AVIF q50 conversion of kept covers finished: 630,155 of 630,209 converted in 3.9 h, 46.9 GB -&gt; 14.5 GB (-69%), 54 errors left as JPEG.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.catalog.covers --convert</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=a3b4cc1</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 13:05 - vault-raggae</strong> <span class="kind">code-change</span> - Lyrics catch-up stopped on network errors (MetaBrainz disconnect in replay; LRCLIB read timeout after 20.8k feed songs: 18.1k known, 702 local, 99 found, 1880 missing). PR #192 ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Read MCP servers accessed (this reply): none Time: 2026-12-03 13:05 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Lyrics catch-up stopped on network errors (MetaBrainz disconnect in replay; LRCLIB read timeout after 20.8k feed songs: 18.1k known, 702 local, 99 found, 1880 missing). PR #192 (0.45.2, merged): httpx transport errors retried as 599 in Feed._http and Lrclib._get; fetch_feed stops cleanly when LRCLIB keeps refusing. Catch-up restarted (replay is idempotent, then lyrics run --limit 0).</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>gh pr merge 192 --squash</code></li>
+        <li><code>python -m app.catalog.music_feed --from 190241 --until 190966 --recordings-only</code></li>
+        <li><code>python -m app.music.catalog_lyrics run --limit 0</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/catalog/music_feed.py</code></li>
+        <li><code>app/music/lyrics.py</code></li>
+        <li><code>app/music/catalog_lyrics.py</code></li>
+        <li><code>tests/test_catalog_lyrics.py</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=a3b4cc1</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 10:07 - vault-raggae</strong> <span class="kind">code-change,commands</span> - Thu 03 Dec 2026 (3rd ask): merged raggae #190, #191 and vault-music #28, #29. 236 extras linked to their original&#39;s poster (G:\Catalogs\posters-missing\extras-linked.tsv). CLaMP...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Edit, WebSearch MCP servers accessed (this reply): Claude_Browser Time: 2026-12-03 10:07 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Thu 03 Dec 2026 (3rd ask): merged raggae #190, #191 and vault-music #28, #29. 236 extras linked to their original&#39;s poster (G:\Catalogs\posters-missing\extras-linked.tsv). CLaMP 3 service hidden console (empty windows) + puller ssh CREATE_NO_WINDOW. MUSIC_ROOTS = G:\music, 71 rows outside purged, Cider recycled. Lyrics: weekly feed stores recordings (feed_recordings), fetch_feed local LRCLIB first then API; dump task 74 untriggered; catch-up replay 190241-190966 running. Covers AVIF q50: writers, readers, --convert (614k running), remote tool; 600k new covers split 6x100k on pc (runnable 75), ovh, greencloud, pi5, laptop, panopticam. vault-music #29: Add to Playlist on albums/artists/playlists, topbar hover via main-process cursor, Browse section.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.catalog.covers --convert</code></li>
+        <li><code>python -m app.catalog.music_feed --recordings-only</code></li>
+        <li><code>tools/covers_remote.py on 6 hosts</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/catalog/covers.py</code></li>
+        <li><code>app/catalog/music_feed.py</code></li>
+        <li><code>app/music/catalog_lyrics.py</code></li>
+        <li><code>app/music/songs.py</code></li>
+        <li><code>desktop/main.js</code></li>
+      </ul>
+      <p><strong>Plan:</strong> <code></code></p>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=e036969</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 08:37 - vault-raggae</strong> <span class="kind">code-change,commands</span> - Thu 03 Dec 2026: merged raggae #189, vault-music #26/#27 (1.9.1), vault-qbit #5; restarted VaultMusic + gateway. Raggae PR #190 (0.45.0): lyrics local-first with LRCLIB API fall...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-lyrics-local-first Tools used (this reply): Bash, PowerShell, Edit, Agent MCP servers accessed (this reply): Claude_Browser Time: 2026-12-03 08:37 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Thu 03 Dec 2026: merged raggae #189, vault-music #26/#27 (1.9.1), vault-qbit #5; restarted VaultMusic + gateway. Raggae PR #190 (0.45.0): lyrics local-first with LRCLIB API fallback, synced_lyrics kept, weekly dump refresh (runnable 74 Sun 01:15), music sync + lyrics weekly Sat; song covers via cover_for + GET /v1/music/cover + meta --covers (1,031 songs got art). vault-music PR #28 (1.10.0): tagging skips linked songs, covers via gateway, Catalog tab, Song Info close/outside click, player/sidebar/card polish. Posters-missing lists (1,223 movies, 911 series). Performer/studio pictures retried (6,288 kept). Pi shard rest (38,933 covers) running on ovh/laptop/greencloud; puller has ovh. Cover compression bench: AVIF q60 -53% SSIM 0.970.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>gh pr merge</code></li>
+        <li><code>python -m app.pictures performers studios</code></li>
+        <li><code>python -m app.music.meta --covers --execute</code></li>
+        <li><code>tools/covers_remote.py on 3 hosts</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/index.py</code></li>
+        <li><code>app/music/catalog_lyrics.py</code></li>
+        <li><code>app/catalog/covers.py</code></li>
+        <li><code>src/services/metadata-service.js</code></li>
+        <li><code>desktop/renderer/style.css</code></li>
+      </ul>
+      <p><strong>Plan:</strong> <code></code></p>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=vw-raggae-lyrics-local-first, head=91f7537</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 05:37 - vault-raggae</strong> <span class="kind">code-change,commands,verification</span> - Thu 03 Dec: PR #188 review fixed + merged, gateway restarted 0.44.35. qBittorrent crash cause traced; runnable 37 now guarded server (vault-qbit#5, tested). Lyrics: LRCLIB key f...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,commands,verification</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-lrclib-key-file Tools used (this reply): Bash, PowerShell, gh MCP servers accessed (this reply): none Time: 2026-12-03 05:37 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Thu 03 Dec: PR #188 review fixed + merged, gateway restarted 0.44.35. qBittorrent crash cause traced; runnable 37 now guarded server (vault-qbit#5, tested). Lyrics: LRCLIB key file name bug fixed + dump fallback (#189), live backfill 3,691 synced. vault-music #26 (taskbar icons/star, Apple plays+favourites from Library.musicdb, shuffle dedupe, played songs in Up Next) and #27 (adopt dropped completed release, log finish errors, pipeline audit + triage plan). Image counts reported. Pi 5 unreachable on LAN.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>POST /api/runnables/21/restart</code></li>
+        <li><code>PUT /api/runnables/37</code></li>
+        <li><code>python -m app.music.index --lyrics-only</code></li>
+        <li><code>gh pr merge 188</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/embed.py</code></li>
+        <li><code>app/serve.py</code></li>
+        <li><code>scripts/Start-Gateway.ps1</code></li>
+        <li><code>app/config.py</code></li>
+        <li><code>app/music/index.py</code></li>
+        <li><code>vault-qbit/scripts/Start-QbittorrentGuarded.ps1</code></li>
+        <li><code>vault-music/desktop/renderer/js/player.js</code></li>
+        <li><code>vault-music/docs/PLAN-20261203-PIPELINE-TRIAGE.md</code></li>
+      </ul>
+      <p><strong>Plan:</strong> <code>vault-music/docs/PLAN-20261203-PIPELINE-TRIAGE.md</code></p>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=vw-raggae-lrclib-key-file, head=14033c5</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 05:02 - vault-monitor (formerly vault-monitor vaultwares-pipelines)</strong> <span class="kind">code-change</span> - Fixed GitHub private-repo commit sync in vaultwares-api (/user/repos?affiliation=owner&amp;visibility=all), backfilled missing Nov/Dec 2026 commits, and pushed vaultwares-api (48369...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-monitor  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 05:02 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Fixed GitHub private-repo commit sync in vaultwares-api (/user/repos?affiliation=owner&amp;visibility=all), backfilled missing Nov/Dec 2026 commits, and pushed vaultwares-api (48369eb) + vault-monitor v2.4.11 (f1d7314) to main</p>
+      <p><strong>Git:</strong> repo=vault-monitor, branch=main, head=f1d7314</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 04:01 - vault-monitor</strong> <span class="kind">code-change</span> - Committed/pushed Step 1 (vault-monitor v2.4.10, vaultwares-api); fixed sticky sidebar + EN/QC position; optimized ai-runs SQL (single-pass percentiles + 60s TTL cache + partial ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-monitor  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 04:01 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Committed/pushed Step 1 (vault-monitor v2.4.10, vaultwares-api); fixed sticky sidebar + EN/QC position; optimized ai-runs SQL (single-pass percentiles + 60s TTL cache + partial index); added Model Runs spaced formatting, Log scale toggle, and HF cost estimate; refreshed Identities from G:\Galleries with Pause Spin button; added 100/page infinite scroll to Ledger &amp; Search + aliased project dropdown.</p>
+      <p><strong>Git:</strong> repo=vault-monitor, branch=main, head=9f31e2a</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 03:11 - vault-monitor</strong> <span class="kind">code-change</span> - Committed/pushed previous vault-monitor (v2.4.9) and vault-commander changes; updated Work Impact project aliases, multi-project non-double-counting, tools grouping, and AI acto...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-monitor  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 03:11 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Committed/pushed previous vault-monitor (v2.4.9) and vault-commander changes; updated Work Impact project aliases, multi-project non-double-counting, tools grouping, and AI actor exclusions; fixed vaultwares-api MAX aggregation and surrounded idle_minutes; added 8 new Personal Stats KPIs.</p>
+      <p><strong>Git:</strong> repo=vault-monitor, branch=main, head=6b2e3a9</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 02:11 - vault-monitor</strong> <span class="kind">code-change</span> - Removed Uptime Kuma tab, fixed sidebar full-height/no-scrollbar/unique-icons, generated purple-bg favicons, fixed Timeline contrast/colors/fonts and updated data to 2026-12-03, ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-monitor  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 02:11 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Removed Uptime Kuma tab, fixed sidebar full-height/no-scrollbar/unique-icons, generated purple-bg favicons, fixed Timeline contrast/colors/fonts and updated data to 2026-12-03, fixed Personal Stats accounted coverage + idle minutes, and expanded Collect-AiHistory.ps1 + runnable #42.</p>
+      <p><strong>Git:</strong> repo=vault-monitor, branch=main, head=04fa043</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 00:11 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <span class="kind">code-change</span> - Committed and pushed shared-tube (v0.3.76, 24dcff7) with required video:player_loc in Video Sitemaps and Python-zipper (c2d69f8) guarding content scripts against non-HTML docume...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 00:11 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Committed and pushed shared-tube (v0.3.76, 24dcff7) with required video:player_loc in Video Sitemaps and Python-zipper (c2d69f8) guarding content scripts against non-HTML documents; verified live on sexyprn.lol.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=24dcff7</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 00:08 - shared-tube</strong> <span class="kind">code-change</span> - Added required video:player_loc tag to shared-tube Video Sitemaps (with Vitest coverage) and guarded Python-zipper extension content scripts against injecting DOM UI into non-HT...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 00:08 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Added required video:player_loc tag to shared-tube Video Sitemaps (with Vitest coverage) and guarded Python-zipper extension content scripts against injecting DOM UI into non-HTML documents such as XML sitemaps.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=3427180</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-03 00:04 - shared-tube</strong> <span class="kind">verification</span> - Diagnosed sexyprn.lol sitemap.xml screenshots: identified Firefox zipper-dl-btn extension injecting CSS/SVG into raw XML view, confirmed greencloud block_bad_bots.conf does not ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> verification</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-03 00:04 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Diagnosed sexyprn.lol sitemap.xml screenshots: identified Firefox zipper-dl-btn extension injecting CSS/SVG into raw XML view, confirmed greencloud block_bad_bots.conf does not block Googlebot, and confirmed GSC has not yet fetched sexyprn.lol sitemap plus missing required video:player_loc tag in Video Sitemaps.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=3427180</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 23:50 - vault-music</strong> <span class="kind">code-change</span> - vault-music 1.8.3 (PR #25 merged): the request poll adopts track torrents never trimmed (added stopped by 1.8.1, or a restart cut the file-list wait): started when stopped witho...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 23:50 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> vault-music 1.8.3 (PR #25 merged): the request poll adopts track torrents never trimmed (added stopped by 1.8.1, or a restart cut the file-list wait): started when stopped without metadata, then trimmed and started. Test added; AGENTS.md updated. VaultMusic (runnable 35) restarted; the two stuck Appeal to Reason torrents are downloading.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=cbf6bda</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 23:36 - vault-music</strong> <span class="kind">code-change</span> - Diagnosed torrents sitting stopped: track requests were added stopped for file selection, and a stopped magnet never fetches metadata in qBittorrent 5 (stoppedDL, size -1), so t...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: vm-requests-metadata-stop Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 23:36 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Diagnosed torrents sitting stopped: track requests were added stopped for file selection, and a stopped magnet never fetches metadata in qBittorrent 5 (stoppedDL, size -1), so the service waited 2 min then started the whole album. PR #24 (1.8.2): add with stopCondition=MetadataReceived, trim then start, late file lists trimmed by the poll; tests pass.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=vm-requests-metadata-stop, head=c846f5f</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 23:34 - vault-music</strong> <span class="kind">commands</span> - Set the VaultStreaming qBittorrent (8082, LOCALAPPDATA profile) WebUI address to 0.0.0.0 via setPreferences: answers on 127.0.0.1 and 100.71.101.21. Merged vault-music #22 (1.8....</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 23:34 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Set the VaultStreaming qBittorrent (8082, LOCALAPPDATA profile) WebUI address to 0.0.0.0 via setPreferences: answers on 127.0.0.1 and 100.71.101.21. Merged vault-music #22 (1.8.1) and #23 (desktop 0.8.0), checkout back on main, branches deleted. Restarted VaultMusic (runnable 35). The old server had failed 90 never-added requests at 04:30:34Z (before the restart) as &#39;No release received its metadata&#39;; stopped 35, backed up data/requests.json to data/requests.backup-20261203.json, set those 90 to waiting, started 35: queue re-searching, new adds land in qBittorrent with hashes.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=7d06c58</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 23:29 - vault-music</strong> <span class="kind">code-change</span> - PR #22 review fixes: setup script provisions the %LOCALAPPDATA% qBittorrent profile (qBittorrent 5 config layout, never overwrites), start script fails when another process hold...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: vm-requests-qbit-reachability Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 23:29 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #22 review fixes: setup script provisions the %LOCALAPPDATA% qBittorrent profile (qBittorrent 5 config layout, never overwrites), start script fails when another process holds the WebUI port, waiting requests cancellable (+test); replied and resolved 3 Copilot threads.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=vm-requests-qbit-reachability, head=dea9811</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 23:26 - vault-music</strong> <span class="kind">code-change</span> - Merged vault-raggae #187. Diagnosed vault-music requests stuck downloading: VaultMusic&#39;s start-qbittorrent.ps1 launched a stale %APPDATA% qBittorrent profile that took 8082 at l...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: vm-desktop-lyrics-meter Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 23:26 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged vault-raggae #187. Diagnosed vault-music requests stuck downloading: VaultMusic&#39;s start-qbittorrent.ps1 launched a stale %APPDATA% qBittorrent profile that took 8082 at login, the real %LOCALAPPDATA% instance (runnable 37, 124 music torrents) failed to bind; 357 adds failed with fetch failed and stayed downloading. Restarted runnable 37 (WebUI now on 100.71.101.21:8082 only, 127.0.0.1 refused). PR vault-music #22 (1.8.1): waiting status + re-search when qBittorrent answers, start script targets the real profile. PR #23 (desktop 0.8.0): song length in Song Info header, playing-row dB level meter, lyrics sidebar with synced LRCLIB lyrics.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=vm-desktop-lyrics-meter, head=5651645</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 21:57 - vault-raggae</strong> <span class="kind">code-change,verification</span> - Scheduled run vault-raggae-catalog-progression: found gateway /v1/embed dead since Wed 02 Dec 04:45 (CUDA AcceleratorError, 2133 errors, unlogged; Catalog Embed failed 14:15). R...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,verification</p>
+      <p><strong>Actor:</strong> claude-code-scheduled</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code-scheduled (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-embed-cuda-fault Tools used (this reply): Bash, PowerShell, gh MCP servers accessed (this reply): none Time: 2026-12-02 21:57 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Scheduled run vault-raggae-catalog-progression: found gateway /v1/embed dead since Wed 02 Dec 04:45 (CUDA AcceleratorError, 2133 errors, unlogged; Catalog Embed failed 14:15). Restarted gateway via runnables id 21, embeds 200 again; started Catalog Embed (run 467). PR #188 (branch vw-raggae-embed-cuda-fault, v0.44.35, stacked on #187): device fault logged once, shown in health, 503 without touching card, gateway exits 75 so runnable restarts it. Suite 563 passed. Pi 5 offline since power cut (A29). STATE.md + SESSIONS.md updated.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>POST /api/runnables/21/restart</code></li>
+        <li><code>POST /api/runnables/14/start</code></li>
+        <li><code>pytest -q</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/embed.py</code></li>
+        <li><code>app/serve.py</code></li>
+        <li><code>app/main.py</code></li>
+        <li><code>app/playback.py</code></li>
+        <li><code>app/config.py</code></li>
+        <li><code>tests/test_embed_fault.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Plan:</strong> <code></code></p>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=vw-raggae-embed-cuda-fault, head=424d0c9</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 04:49 - shared-tube</strong> <span class="kind">verification</span> - Inspected sexyprn.lol sitemap index, all 8 child sitemaps, public DNS/TLS, and greencloud nginx config/logs; all returned 200 OK valid XML; flagged missing required video:player...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> verification</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 04:49 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Inspected sexyprn.lol sitemap index, all 8 child sitemaps, public DNS/TLS, and greencloud nginx config/logs; all returned 200 OK valid XML; flagged missing required video:player_loc in Video Sitemap schema.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=3427180</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 03:35 - shared-tube</strong> <span class="kind">code-change</span> - Committed and pushed vaultwares-api (v0.1.42, ca09ae3) and shared-tube (v0.3.75, 3427180) to main; verified live deploys on vps-ovhcloud and greencloud (sitemap index, first-par...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 03:35 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Committed and pushed vaultwares-api (v0.1.42, ca09ae3) and shared-tube (v0.3.75, 3427180) to main; verified live deploys on vps-ovhcloud and greencloud (sitemap index, first-party /api/thumb/video, /api/avatar/pornstar, zero dns-prefetch or external URL leaks, non-blocking age notice).</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=3427180</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 03:24 - shared-tube</strong> <span class="kind">code-change</span> - Implemented full SEO/Video Indexing overhaul across vaultwares-api and shared-tube (FXV/OPH/SPN): removed dns-prefetch and external thumbnail/performer image leaks via first-par...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: fix/watchporn-lazy-thumbs Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 03:24 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Implemented full SEO/Video Indexing overhaul across vaultwares-api and shared-tube (FXV/OPH/SPN): removed dns-prefetch and external thumbnail/performer image leaks via first-party /api/thumb/video/[slug].jpg and /api/avatar/pornstar/[slug], replaced blocking AgeGate with non-blocking bottom bar, added cross-domain canonicals (id % 3), VideoObject JSON-LD, paginated Video Sitemaps without doorway search URLs, 404s for missing pages, and backfilled 54k+ video descriptions/dates + 15.6k performer bios + 3.2k studio bios from local catalog.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=fix/watchporn-lazy-thumbs, head=2614e1d</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 03:11 - vault-raggae</strong> <span class="kind">code-change</span> - PR #187 review fixes: early budget return before catalog vector lookups (catalog_items, catalog_near, feeling_adventurous), SQLite progress handler interrupts any statement past...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 03:11 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #187 review fixes: early budget return before catalog vector lookups (catalog_items, catalog_near, feeling_adventurous), SQLite progress handler interrupts any statement past the builder budget in the language lookup, complete empty language lookups cached; new test; replied to and resolved 3 Copilot threads.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 02:51 - vault-raggae</strong> <span class="kind">code-change</span> - Taste Pages Build run 385 timeout diagnosed: first build after power cut, cold G: disk, Language Picks 1463 s (63 warm), Deep Cuts 283 s, Discover killed at 3600 s. PR #187 (0.4...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: claude-opus-5-5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 02:51 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Taste Pages Build run 385 timeout diagnosed: first build after power cut, cold G: disk, Language Picks 1463 s (63 warm), Deep Cuts 283 s, Discover killed at 3600 s. PR #187 (0.44.34): builder budget 180 s, page budget 840 s, lyrics-language lookups cached a week per language, page timings in the run log; 557 tests pass. Covers after outage: PC shard 0/5 finished (100k), greencloud and panopticam shards finished before the outage, laptop shard running, puller (70) bringing home the backlog, Pi 5 offline on the tailnet since the outage.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-02 02:29 - shared-tube</strong> <span class="kind">verification</span> - Audited OPH HTML source, git history around Jul 31 2026, live promking DB metadata coverage, and SEO/video indexing regressions; drafted phased remediation plan.</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> verification</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 4.6 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: fix/watchporn-lazy-thumbs Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-02 02:29 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Audited OPH HTML source, git history around Jul 31 2026, live promking DB metadata coverage, and SEO/video indexing regressions; drafted phased remediation plan.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=fix/watchporn-lazy-thumbs, head=2614e1d</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 21:30 - shared-tube</strong> <span class="kind">commands</span> - Added tailnet split-DNS host records for Prom-King shared-tube domains to greencloud dnsmasq and restarted dnsmasq.</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 2.5 Pro Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: fix/watchporn-lazy-thumbs Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 21:30 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Added tailnet split-DNS host records for Prom-King shared-tube domains to greencloud dnsmasq and restarted dnsmasq.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=fix/watchporn-lazy-thumbs, head=2614e1d</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 21:28 - shared-tube</strong> <span class="kind">verification</span> - Verified v0.3.74 live on greencloud; diagnosed missing tailnet UI caused by tube domains resolving to public IP 173.249.194.15 instead of tailnet 100.73.93.84 (missing Split DNS...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> verification</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 2.5 Pro Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: fix/watchporn-lazy-thumbs Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 21:28 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Verified v0.3.74 live on greencloud; diagnosed missing tailnet UI caused by tube domains resolving to public IP 173.249.194.15 instead of tailnet 100.73.93.84 (missing Split DNS + dnsmasq entries) and noted backfill paused at 3,128 videos.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=fix/watchporn-lazy-thumbs, head=2614e1d</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:53 - shared-tube</strong> <span class="kind">commands</span> - Committed &amp; pushed vaultwares-api (3c3f16f) and shared-tube (2614e1d) to main, updated greencloud nginx tailnet ACLs, applied migration 0016 on promking Postgres, verified /ai/s...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 2.5 Pro Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 20:53 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Committed &amp; pushed vaultwares-api (3c3f16f) and shared-tube (2614e1d) to main, updated greencloud nginx tailnet ACLs, applied migration 0016 on promking Postgres, verified /ai/status and semantic search, and started full video embedding backfill (PID 55200).</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=2614e1d</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:45 - vault-raggae</strong> <span class="kind">commands</span> - Ran runnable 73 Taste Pages Build (run 341, 266 s): builds 4/5/6 stored (For You 8, Discover 8, New Releases 5 sections), covers fetched from CAA, 150 track requests queued in v...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 20:45 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Ran runnable 73 Taste Pages Build (run 341, 266 s): builds 4/5/6 stored (For You 8, Discover 8, New Releases 5 sections), covers fetched from CAA, 150 track requests queued in vault-music (source taste-pages, 1 downloading). View route verified (5 x 8).</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>POST runner /api/runnables/73/start</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:37 - shared-tube</strong> <span class="kind">code-change</span> - Implemented tailnet-only semantic search, ColONEL-KFC facial recognition, and personalized taste profiles across vault-raggae, vaultwares-api, and shared-tube (uncommitted per m...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 2.5 Pro Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 20:37 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Implemented tailnet-only semantic search, ColONEL-KFC facial recognition, and personalized taste profiles across vault-raggae, vaultwares-api, and shared-tube (uncommitted per main-branch lock).</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=a634de4</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:37 - vault-raggae</strong> <span class="kind">commands</span> - Merged vault-raggae #186 (0.44.33: depth curve, CLaMP 3 batched bf16 text vectors, text_vectors map, dynamic pages steps 4-5) into main; restarted gateway runnable 21 (run 339);...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 20:37 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged vault-raggae #186 (0.44.33: depth curve, CLaMP 3 batched bf16 text vectors, text_vectors map, dynamic pages steps 4-5) into main; restarted gateway runnable 21 (run 339); new routes answer (pages-build idle, pages/for_you 404 until the first build). Runnable 73 Taste Pages Build first fires 05:45.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>gh pr merge 186 --merge</code></li>
+        <li><code>POST runner /api/runnables/21/restart</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>scripts/Build-TastePages.ps1</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:36 - vault-raggae</strong> <span class="kind">code-change</span> - PR #186 (0.44.33): dynamic pages step 5 - taste_sections/taste_views/taste_requests storage, routes (pages, view, rebuild, build status), build-all with covers and up to 150 vau...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 20:36 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #186 (0.44.33): dynamic pages step 5 - taste_sections/taste_views/taste_requests storage, routes (pages, view, rebuild, build status), build-all with covers and up to 150 vault-music requests (failed ones swapped out), scripts/Build-TastePages.ps1; registered runnable 73 &#39;Taste Pages Build&#39; (05:45/17:45, needs #186 merged). Apple export re-run: no new events (ends Aug 2026, already imported since Mar 2018), 969 songs relinked. Dev rows cleaned. 555 tests pass.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.music.apple_export --execute</code></li>
+        <li><code>python -m app.music.sections build-all --profile dev --no-requests --no-covers</code></li>
+        <li><code>POST runner /api/runnables</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/sections.py</code></li>
+        <li><code>app/main.py</code></li>
+        <li><code>scripts/Build-TastePages.ps1</code></li>
+        <li><code>tests/test_sections.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:13 - shared-tube</strong> <span class="kind">documentation</span> - Audited vault-raggae, ColONEL-KFC, vault-streaming, vaultwares-api, and shared-tube; drafted tailnet-only implementation plan for semantic search, facial recognition, and taste ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> documentation</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 2.5 Pro Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 20:13 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Audited vault-raggae, ColONEL-KFC, vault-streaming, vaultwares-api, and shared-tube; drafted tailnet-only implementation plan for semantic search, facial recognition, and taste profiles.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=a634de4</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 20:01 - shared-tube</strong> <span class="kind">commands</span> - Committed and pushed vaultwares-api (ff75883, v0.1.40/v0.2.20) and shared-tube (a634de4, v0.3.73) to main, verified OVH deploy, and queued 880 missing/muted 30d video previews f...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 20:01 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Committed and pushed vaultwares-api (ff75883, v0.1.40/v0.2.20) and shared-tube (a634de4, v0.3.73) to main, verified OVH deploy, and queued 880 missing/muted 30d video previews for audio regeneration.</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=a634de4</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 19:45 - shared-tube</strong> <span class="kind">code-change</span> - shared-tube &amp; vaultwares-api: blended NativeVideoAd into 16:9 video grid, restored public pornstar_gender filtering on video detail &amp; favourites, fixed audio-stripping fallback ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> AI Agent</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Neon Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 19:45 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> shared-tube &amp; vaultwares-api: blended NativeVideoAd into 16:9 video grid, restored public pornstar_gender filtering on video detail &amp; favourites, fixed audio-stripping fallback &amp; silent-preview cache poisoning + expired stream refresh, and fixed Copilot commit b172379 regressions (btn_sponsor false positive, hardcoded Nov dates in backfill).</p>
+      <p><strong>Git:</strong> repo=shared-tube, branch=main, head=b172379</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 18:53 - vault-raggae</strong> <span class="kind">code-change</span> - PR #186 (0.44.32): dynamic pages step 4. app/music/sections.py: catalog index (609k releases &gt;=50 votes, cached), candidate generators (centred-space vector neighbours for libra...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 18:53 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #186 (0.44.32): dynamic pages step 4. app/music/sections.py: catalog index (609k releases &gt;=50 votes, cached), candidate generators (centred-space vector neighbours for library/extras/catalog text vectors with CSLS, catalog by genre/decade/artist/lyrics language, release windows, genre co-occurrence), every For You / Discover / New Releases section builder, page selection (variety, anchors, song once per page) and the 5x8 weighted draw; CLI build/view. Tests 549 pass. Probe re-run unchanged (library tagging 1/4 done). Dev profile used and removed.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.music.sections build for_you --profile dev</code></li>
+        <li><code>pytest -q</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/sections.py</code></li>
+        <li><code>tests/test_sections.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+        <li><code>docs/PLAN-20261201-DYNAMIC-PAGES.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 18:32 - vault-raggae</strong> <span class="kind">code-change</span> - PR #186 (0.44.31): depth curve 1-exp(-songs/k) k=67/167; probe round 3 (audio_nbr@20, cluster@1/MRR, artist/title ablation: artist name carries signal, artist-balanced fits, cat...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 18:32 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #186 (0.44.31): depth curve 1-exp(-songs/k) k=67/167; probe round 3 (audio_nbr@20, cluster@1/MRR, artist/title ablation: artist name carries signal, artist-balanced fits, catalog no-name text uniqueness 11.5%); app/music/text_vectors.py (cached text vectors in G:\Catalogs\vw-text-vectors.db, identity-anchored map v1 fitted on library, hubness scalars vs 14,626-text catalog bank); tools/neutral_reference.py wrote Desktop\neutral-reference.csv (1,635 tracks: top-25 genre x decade + fr/es/ru/ko/ja). 544 tests pass.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.music.text_vectors fit</code></li>
+        <li><code>python -m app.music.text_vectors bank</code></li>
+        <li><code>python tools/neutral_reference.py</code></li>
+        <li><code>pytest -q</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/taste.py</code></li>
+        <li><code>app/music/text_vectors.py</code></li>
+        <li><code>tools/clamp3_text_probe.py</code></li>
+        <li><code>tools/neutral_reference.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 17:57 - vault-raggae</strong> <span class="kind">code-change</span> - PR #186 (0.44.30): CLaMP 3 /embed/texts batched (256, dynamic padding, no segment loop under 128 tokens), bf16 autocast (1222 texts/s; cos to fp32 0.9999), inference lock; app/m...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, Edit, Write, Read MCP servers accessed (this reply): none Time: 2026-12-01 17:57 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR #186 (0.44.30): CLaMP 3 /embed/texts batched (256, dynamic padding, no segment loop under 128 tokens), bf16 autocast (1222 texts/s; cos to fp32 0.9999), inference lock; app/music/clamp3_text.py M4-RAG text format from mb_artists; probe reworked per operator notes and Gemini review: artist-grouped CV, other-artist genre@10, cross-artist rankdata rho, centred space, identity-anchored Procrustes/ridge, CSLS. Best no-name form: mb id_ridge_0.001+csls g10 0.590 rho 0.645.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python tools/clamp3_text_probe.py</code></li>
+        <li><code>pytest -q</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/clamp3_service.py</code></li>
+        <li><code>app/music/clamp3_text.py</code></li>
+        <li><code>tools/clamp3_text_probe.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 16:20 - vault-raggae</strong> <span class="kind">code-change</span> - Merged #184 (taste prior). PR #186 (0.44.29): operator&#39;s depth model (known = log1p(distinct songs, families incl.)/log1p(200), Discover 500; subgenres inherit 95% of family dep...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell, gh MCP servers accessed (this reply): none Time: 2026-12-01 16:20 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged #184 (taste prior). PR #186 (0.44.29): operator&#39;s depth model (known = log1p(distinct songs, families incl.)/log1p(200), Discover 500; subgenres inherit 95% of family depth except regional prefixes), language fallback from title+album (library + history-only song_language; ran live: 1,083 + 10,024 placed), step 3 CLaMP3 text probe (full text form genre@10 0.68 vs audio 0.74 / random 0.24, rho 0.58; keep calibrated). 538 tests pass. Gateway restarted via runnable 21.</p>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/taste.py</code></li>
+        <li><code>app/music/language.py</code></li>
+        <li><code>tools/clamp3_text_probe.py</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 15:53 - vault-raggae</strong> <span class="kind">code-change</span> - Merged vault-raggae #183 + vault-music #21 (fixed their review comments: MBID-only marks, web queue race, artist-card group, missing-song toggle, play reset, row favourites; mer...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell, gh MCP servers accessed (this reply): none Time: 2026-12-01 15:53 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged vault-raggae #183 + vault-music #21 (fixed their review comments: MBID-only marks, web queue race, artist-card group, missing-song toggle, play reset, row favourites; merge conflict with #20), deployed via runnables 21/35, restarted desktop. Step 2 PR #184 (0.44.28): taste_prior (catalog genre/decade shares, LRCLIB lyrics languages for 6.08M texts via new language --catalog, runnable 71 one-off + weekly Taste Prior runnable 72), anti-taste unknown x (1-known), known = log1p(raw plays)/log1p(300) per operator (classical 551 plays -&gt; known), compound/sub-genre rules, comfort_axes, sound blend, taste anti CLI. 537 tests pass.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.music.language --catalog</code></li>
+        <li><code>python -m app.music.taste_prior build</code></li>
+        <li><code>pytest -q</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/music/taste_prior.py</code></li>
+        <li><code>app/music/taste.py</code></li>
+        <li><code>app/music/language.py</code></li>
+        <li><code>scripts/Build-TastePrior.ps1</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=ffaf1c0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 15:07 - vault-raggae</strong> <span class="kind">code-change</span> - Merged plan PR #182. Dynamic pages step 1 (negatives): vault-raggae #183 (0.44.27) history kinds not_for_me/_clear/removed + target column, skips count only in generated content...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell, Claude_Browser, gh MCP servers accessed (this reply): none Time: 2026-12-01 15:07 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged plan PR #182. Dynamic pages step 1 (negatives): vault-raggae #183 (0.44.27) history kinds not_for_me/_clear/removed + target column, skips count only in generated content, removals -1, rejections() lifted by later play, filters pages, GET /v1/history/not-for-me; 532 tests pass. vault-music #21 (1.8.0/desktop 0.7.0): Not for me in song/album/artist/release menus, discreet rate-limited skip prompt + settings toggle, web app sends history (verified in browser vs throwaway server 8799 with dummy gateway), relay route + swagger + AGENTS.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>pytest -q</code></li>
+        <li><code>npm test</code></li>
+        <li><code>browser test on :8799</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/history.py</code></li>
+        <li><code>app/music/taste.py</code></li>
+        <li><code>app/main.py</code></li>
+        <li><code>vault-music/desktop/renderer/js/notforme.js</code></li>
+        <li><code>vault-music/src/public/app.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=f38056e</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 14:54 - vault-raggae</strong> <span class="kind">plan</span> - Dynamic pages plan (PR #182): 150 requests per build; Not for me on song/album/artist via right-click menu, cleared by a play; skip prompt made discreet (text link, generated co...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> plan</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 14:54 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Dynamic pages plan (PR #182): 150 requests per build; Not for me on song/album/artist via right-click menu, cleared by a play; skip prompt made discreet (text link, generated content only, max once per 30 min, off for a week after 3 dismissals, setting to disable). No open points left.</p>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>docs/PLAN-20261201-DYNAMIC-PAGES.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=f38056e</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 14:49 - vault-raggae</strong> <span class="kind">plan</span> - Dynamic pages plan (PR #182) updated with operator decisions: songs not in library + covers downloaded during the twice-daily build (track requests via vault-music), Not for me ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> plan</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): Bash, PowerShell, gh MCP servers accessed (this reply): none Time: 2026-12-01 14:49 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Dynamic pages plan (PR #182) updated with operator decisions: songs not in library + covers downloaded during the twice-daily build (track requests via vault-music), Not for me = popup by skip button + song menu, hidden only from generated content, cleared by a play; build times 05:45/17:45 accepted; open point: per-build download cap. Also fixed vault-music #20 review (precache logo-64 + favicon.ico).</p>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>docs/PLAN-20261201-DYNAMIC-PAGES.md</code></li>
+        <li><code>vault-music/src/public/sw.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=f38056e</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 14:37 - vault-music</strong> <span class="kind">code-change</span> - Merged vault-raggae #180/#181 (version conflict resolved) and vault-music #19 (admin bypass); restarted gateway + VaultMusic via vault-runnables (ids 21, 35) after a manual star...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/app-logo Tools used (this reply): Bash, PowerShell, AskUserQuestion, gh MCP servers accessed (this reply): none Time: 2026-12-01 14:37 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged vault-raggae #180/#181 (version conflict resolved) and vault-music #19 (admin bypass); restarted gateway + VaultMusic via vault-runnables (ids 21, 35) after a manual start; restarted the desktop app. Launched the next 500k album covers on 5 machines (PC runnable 69, Pi, laptop, greencloud, greencloud-panopticam; puller runnable 70), fixed the puller&#39;s pgrep self-match. New app logo PR vault-music #20 (icons from vault-music-logo.png, 1.7.1 / desktop 0.6.1). Dynamic pages interview done; plan + STATE in vault-raggae PR #182.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>gh pr merge 180/181/19</code></li>
+        <li><code>runner API /api/runnables/{21,69,70}/start</code></li>
+        <li><code>covers_remote.py on 4 hosts</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>vault-raggae/docs/PLAN-20261201-DYNAMIC-PAGES.md</code></li>
+        <li><code>vault-raggae/docs/STATE.md</code></li>
+        <li><code>vault-music/src/public/index.html</code></li>
+        <li><code>%LOCALAPPDATA%/VaultWares/raggae/runs/pull_remote_covers_2m.py</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/app-logo, head=52a7b01</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 12:02 - vault-music + vault-raggae</strong> <span class="kind">code-change</span> - Merged vault-raggae #178/#179 and vault-music #17/#18 (vault-music via admin bypass: ruleset needs CodeQL, not set up; operator chose). vault-raggae #180 (one songs store, songs...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: medium Mode: code Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/desktop-ui-notes Tools used (this reply): Bash, Edit, Write, PowerShell, Read, AskUserQuestion MCP servers accessed (this reply): none Time: 2026-12-01 12:02 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Merged vault-raggae #178/#179 and vault-music #17/#18 (vault-music via admin bypass: ruleset needs CodeQL, not set up; operator chose). vault-raggae #180 (one songs store, songs_extra migrated, in_library) and #181 (lyrics by vw_id, tags refresh route). vault-music #19 (1.7.0/desktop 0.6.0): frameless window with top player + visualizer behind it, Manrope/SUSE Mono + vaultsqware icons, multi-select + batch menu, queue (Play Next/Later + panel), pins, Recent Playlists, card text overlays, Song Info tabs with tag writes (PUT /api/v1/tracks/:id/tags, ffmpeg stream copy, mtime kept) and per-song playback options in sidecar, album pickers (Apple missing albums, whole artist). Review round on #19 fixed (unique temp names, cleared tags, AGENTS paths; unshift order explained). Next: interview for dynamic pages plan.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>gh pr merge --admin (17, 18)</code></li>
+        <li><code>node tests/tag_editor_test.js</code></li>
+        <li><code>pytest tests/test_songs_store.py tests/test_apple_taste.py tests/test_music_track_edits.py</code></li>
+        <li><code>electron CDP checks against test server :8799</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>vault-music/desktop/renderer/js/player.js</code></li>
+        <li><code>vault-music/desktop/renderer/js/songinfo.js</code></li>
+        <li><code>vault-music/desktop/renderer/js/queue.js</code></li>
+        <li><code>vault-music/src/services/tag-editor.js</code></li>
+        <li><code>vault-raggae/app/music/songs.py</code></li>
+        <li><code>vault-raggae/app/music/meta.py</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/desktop-ui-notes, head=ea01f6e</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 08:05 - vault-music</strong> <span class="kind">code-change</span> - Auto-fix review of vault-music#17: queueSongVectors comment now says the daily backfill covers library files only and a failed extras post is not retried (cleanup deletes them u...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/taste-pages Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 08:05 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Auto-fix review of vault-music#17: queueSongVectors comment now says the daily backfill covers library files only and a failed extras post is not retried (cleanup deletes them unembedded). Pushed, replied; feat/taste-pages (#18) merged with it.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>node tests/requests_compression_test.js</code></li>
+        <li><code>node tests/taste_relay_test.js</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>src/services/finish-service.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/taste-pages, head=3b4db2b</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 08:04 - vault-music</strong> <span class="kind">code-change</span> - Auto-fix review of vault-music#18: For You/Discover keep ranked order with missing songs in place (spec.all), New Releases &#39;In the library&#39; needs exact normalized artist match, ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: medium Mode: code Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/taste-pages Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-01 08:04 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Auto-fix review of vault-music#18: For You/Discover keep ranked order with missing songs in place (spec.all), New Releases &#39;In the library&#39; needs exact normalized artist match, cover fallback local -&gt; Cover Art Archive -&gt; generated, web Listen Now taste section shown only after all three lists load and hidden on error. Verified in a test Electron instance; 4 threads replied/resolved.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>node tests/taste_relay_test.js</code></li>
+        <li><code>electron . --remote-debugging-port=9333 (CDP check)</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>desktop/renderer/js/tracks.js</code></li>
+        <li><code>desktop/renderer/js/views.js</code></li>
+        <li><code>src/public/app.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/taste-pages, head=28259e7</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 08:02 - vault-music + vault-raggae</strong> <span class="kind">code-change</span> - Auto-fix review rounds. vault-raggae#178: media-root check by path (commonpath), /v1/songs/search?extras=true reads songs_extra, ffprobe timeout fails one extra only, route + ti...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: medium Mode: code Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/taste-pages Tools used (this reply): Bash, Edit, PowerShell, Read MCP servers accessed (this reply): none Time: 2026-12-01 08:02 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Auto-fix review rounds. vault-raggae#178: media-root check by path (commonpath), /v1/songs/search?extras=true reads songs_extra, ffprobe timeout fails one extra only, route + timeout tests; 4 threads replied/resolved. vault-music#17: queueDownload no-cap test (stubbed qBittorrent), duration-cache reuse test (reviewer&#39;s Map-key concern was a misread: key is destructured path string), AGENTS/finish-service/reconstructor docs on spare limits, import fallback, extras conditions; priority-0 files intentionally not extras; 6 threads replied/resolved. feat/taste-pages (#18) merged with updated #17 branch.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>pytest tests/test_songs_store.py tests/test_api.py</code></li>
+        <li><code>node tests/requests_compression_test.js</code></li>
+        <li><code>node tests/apple_music_reconstructor_test.js</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>vault-raggae/app/main.py</code></li>
+        <li><code>vault-raggae/app/music/songs.py</code></li>
+        <li><code>vault-music/AGENTS.md</code></li>
+        <li><code>vault-music/tests/apple_music_reconstructor_test.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/taste-pages, head=2c0e36d</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 07:59 - vault-music + vault-raggae</strong> <span class="kind">code-change</span> - vault-music#17 updated (New playlist first in submenu; file lengths by ffprobe cached in data/durations.json; no per-track size ceiling; only requested songs imported, extras se...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: medium Mode: code Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/taste-pages Tools used (this reply): Bash, Edit, Write, PowerShell, Read MCP servers accessed (this reply): none Time: 2026-12-01 07:59 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> vault-music#17 updated (New playlist first in submenu; file lengths by ffprobe cached in data/durations.json; no per-track size ceiling; only requested songs imported, extras sent to CLaMP 3). vault-raggae#178 songs_extra + extras on /v1/songs/ingest (0.44.23). vault-raggae#179 (0.44.24): Apple Music export imported live into vw-history.db (442,335 events, 11,665 songs, track columns only, song_facts; docs/APPLE-MUSIC-EXPORT.md), app/music/taste.py taste profiles (clusters over CLaMP 3, anti-taste genre/decade/language, versioned rows) + /v1/taste routes and For You/Discover/New Releases lists. vault-music#18 (stacked on #17, 1.6.0/desktop 0.5.0): /api/v1/taste relay, desktop views, web Listen Now sections. Gateway + VaultMusic restarts needed after merges.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.music.apple_export --execute</code></li>
+        <li><code>python -m app.music.taste build</code></li>
+        <li><code>pytest tests/test_apple_taste.py tests/test_api.py tests/test_songs_store.py</code></li>
+        <li><code>node tests/taste_relay_test.js</code></li>
+        <li><code>electron . --remote-debugging-port=9333 (CDP UI check)</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>vault-raggae/app/music/apple_export.py</code></li>
+        <li><code>vault-raggae/app/music/taste.py</code></li>
+        <li><code>vault-raggae/app/music/songs.py</code></li>
+        <li><code>vault-music/src/services/finish-service.js</code></li>
+        <li><code>vault-music/src/services/library-service.js</code></li>
+        <li><code>vault-music/src/routes/taste.js</code></li>
+        <li><code>vault-music/desktop/renderer/js/views.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/taste-pages, head=a94d313</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 07:12 - vault-music</strong> <span class="kind">code-change</span> - Branch feat/desktop-refresh-race-favorites (uncommitted, staged): requests race the top 2 torrents, first to finish kept, loser deleted + skipped by finish hook (claimFinished),...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: medium Mode: code Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: feat/desktop-refresh-race-favorites Tools used (this reply): Bash, Edit, PowerShell, Read MCP servers accessed (this reply): none Time: 2026-12-01 07:12 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Branch feat/desktop-refresh-race-favorites (uncommitted, staged): requests race the top 2 torrents, first to finish kept, loser deleted + skipped by finish hook (claimFinished), no-metadata releases replaced after 15 min; storage cap removed from requests/queueDownload. Desktop: live refresh via /health lastScan + playlist signature every 45 s/focus; play count bumped only when the song is left; + button removed, Add to Playlist submenu (3 recent + all), Favorites list under All Music, Song Info dialog (file, tags, sidecar, album.json/nfo, new GET /api/v1/metadata/lookup/:trackId). Duration filled from player when missing. Versions 1.5.0 / desktop 0.4.0. Tests: requests/swagger pass; library_search fails same as on main.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>npm test</code></li>
+        <li><code>node tests/requests_compression_test.js</code></li>
+        <li><code>electron . --remote-debugging-port=9333 (CDP UI check)</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>src/services/request-service.js</code></li>
+        <li><code>src/services/finish-service.js</code></li>
+        <li><code>src/routes/metadata.js</code></li>
+        <li><code>desktop/renderer/js/tracks.js</code></li>
+        <li><code>desktop/renderer/js/app.js</code></li>
+        <li><code>desktop/renderer/js/player.js</code></li>
+        <li><code>desktop/renderer/js/util.js</code></li>
+        <li><code>desktop/main.js</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-music, branch=feat/desktop-refresh-race-favorites, head=fe6db44</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 04:57 - vault-raggae</strong> <span class="kind">code-change,commands</span> - Executed PLAN-20261201-MUSIC-TASTE steps 1-5: Pi sudo narrowed (apt/systemctl/journalctl NOPASSWD, /srv/vaultwares); CLaMP3 service with 15-min idle watchdog + songs store + gat...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local + clopeux-pi5) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-01 04:57 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Executed PLAN-20261201-MUSIC-TASTE steps 1-5: Pi sudo narrowed (apt/systemctl/journalctl NOPASSWD, /srv/vaultwares); CLaMP3 service with 15-min idle watchdog + songs store + gateway routes (#175), library backfill running; MediaPipe language from lyrics + daily Music Drop steps (#176); history store/routes (#177); vault-music song-vector hook + history relay + desktop 0.3.0 history queue (#16). Steps 6-8 (Apple import, taste profiles, pages) not started; usage limit reached.</p>
+      <p><strong>Git:</strong> repo=vault-music, branch=main, head=fe6db44</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 02:57 - vault-raggae</strong> <span class="kind">documentation,plan</span> - Operator interview on CLaMP 3, compression, taste profiles. Decisions: CLaMP3 + MERT-v1-95M per-layer means kept, library + every finished download, resident service with 15-min...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> documentation,plan</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): AskUserQuestion, WebSearch, PowerShell, Write MCP servers accessed (this reply): none Time: 2026-12-01 02:57 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Operator interview on CLaMP 3, compression, taste profiles. Decisions: CLaMP3 + MERT-v1-95M per-layer means kept, library + every finished download, resident service with 15-min idle watchdog behind a gateway route, compression unchanged, MediaPipe language on lyrics, vault-raggae owns songs/history/profiles (multiple interacting profiles), history to server on the input-tracker rollup model with wider anonymized coverage, Apple Music export import (track columns only), taste clusters + anti-taste (heavy on For You, light on Discover). Plan docs/PLAN-20261201-MUSIC-TASTE.md (PR #174 merged). vault-qbit 18 Oct leftovers dropped (patch kept).</p>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>docs/PLAN-20261201-MUSIC-TASTE.md</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=1fa83d6</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-01 02:23 - vault-raggae</strong> <span class="kind">code-change,commands,documentation</span> - Operator session Tue 01 Dec: merged vault-raggae #167-#173, KFC #18, vault-music #14/#15, vaultwares-docs #41; gateway 0.44.19; vw-files.db deleted. Covers: daily step in music ...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change,commands,documentation</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop) + clopeux-pi5 + clopeux-ubuntu) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): PowerShell, Edit, Write, Claude_Browser, gh, ssh MCP servers accessed (this reply): none Time: 2026-12-01 02:23 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Operator session Tue 01 Dec: merged vault-raggae #167-#173, KFC #18, vault-music #14/#15, vaultwares-docs #41; gateway 0.44.19; vw-files.db deleted. Covers: daily step in music sync (now daily), posters after IMDb sync (#171); covers backfill split across this PC, Raspberry Pi 5 (onboarded, venv, docs) and laptop with puller. Picture vectors for covers + dual-GPU embed loop with 2060 temp guard (#172). Runnables respread over 24h (14 triggers; revert copy saved). vault-music 0.2.1 Space + foldable sidebar. Posters backfill result 9,228/11,362. Located CLaMP3 plan in 28-29 Nov session. STATE.md: Machines and GPUs + schedule sections.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>runnables API PUT triggers</code></li>
+        <li><code>app.catalog.covers --shard</code></li>
+        <li><code>tools/covers_remote.py on Pi/laptop</code></li>
+        <li><code>app.picture_vectors covers --gpu gateway/2060</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/catalog/covers.py</code></li>
+        <li><code>tools/covers_remote.py</code></li>
+        <li><code>scripts/Sync-Catalog.ps1</code></li>
+        <li><code>app/picture_vectors.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+        <li><code>vaultwares-docs/docs-content/operations/host-inventory.mdx</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=d8068fd</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-11-30 21:59 - vault-raggae</strong> <span class="kind">code-change,commands,verification</span> - Operator session: A19 (download folders already served), A20 (Files Index runnable disabled, PR #168 Anything-only), A21 (TMDB posters &gt;500 votes backfill running detached), alb...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change,commands,verification</p>
       <p><strong>Actor:</strong> claude-code</p>
@@ -166,7 +1205,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-11-29 15:19 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <span class="kind">general</span> - Queued all 220 audited videos through existing preview worker and preserved old preview fallbacks using the API; verified 15 generated and 205 pending/processing; six generated ...</summary>
+    <summary><strong>2026-11-29 15:19 - shared-tube</strong> <span class="kind">general</span> - Queued all 220 audited videos through existing preview worker and preserved old preview fallbacks using the API; verified 15 generated and 205 pending/processing; six generated ...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> general</p>
       <p><strong>Actor:</strong> copilot</p>
@@ -4698,647 +5737,6 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-11-18 14:15 - vault-raggae</strong> <span class="kind">verification</span> - Wed, 18 Nov 2026 14:20: live end-to-end playback Moments verified. GoT S01E01 (stream:imdb:tt0944947:s01e01, 720p RD via Comet, 61 min): done in 1,278 s at the old 3x throttle; ...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 14:15 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 14:20: live end-to-end playback Moments verified. GoT S01E01 (stream:imdb:tt0944947:s01e01, 720p RD via Comet, 61 min): done in 1,278 s at the old 3x throttle; 370 windows, 501 cues, en (tag), 7/7 segments, coverage 1.0, transcript saved by the gateway writer. Searches through the gateway: transcripts &#39;winter is coming&#39; -&gt; 44:37 and 11:45 lines; moments all-mode ranks the 11:40 window first; look &#39;a man riding a horse in the snow&#39; -&gt; rank 1 at 1 min; look &#39;a direwolf pup&#39; -&gt; rank 1 at 18 min (litter dialogue); sound &#39;wolves howling&#39; not in top 60. Also: PR #88 state docs added per AGENTS.md (Devin comment), thread resolved.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>GET /v1/moments/stream/&lt;key&gt;</code></li>
-        <li><code>GET /v1/transcripts/search</code></li>
-        <li><code>GET /v1/moments/search</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docs/STATE.md</code></li>
-        <li><code>docs/state/SESSIONS.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=main, head=f9b99f5</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 13:58 - vault-raggae</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 14:00: gateway restarted on merged main (0.25.0, back in 12 s); backfill rode through (one 30 s pause, nothing lost, 10,506 done). Comet: 0 of 71 entries carry ...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): Bash, Edit, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 13:58 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 14:00: gateway restarted on merged main (0.25.0, back in 12 s); backfill rode through (one 30 s pause, nothing lost, 10,506 done). Comet: 0 of 71 entries carry the cached marker (Comet log: RD 1/132 cached, AD 0, user RTN filter kept 23) - Comet availability limitation after RD removed instantAvailability, not an app parsing bug; uncached RD entries still resolve. Live: GoT S01E01 720p (584 MB, 61 min, en+hi) queued as stream:imdb:tt0944947:s01e01, reading at 3x. Measured unthrottled: 10-min video in 44 s incl. model load (~20x once loaded). PR p-potvin/vault-raggae#88: RAGGAE_STREAM_READRATE default 0 (operator: no throttle), version 0.25.1.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>scripts/Restart-Gateway.ps1</code></li>
-        <li><code>node live_moments2.cjs</code></li>
-        <li><code>python -m app.moments.stream (speed test)</code></li>
-        <li><code>gh pr create</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>app/moments/stream.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=main, head=f9b99f5</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 13:48 - vault-raggae</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 14:40: addressed 4 Devin findings on p-potvin/vault-raggae#87 in 30a5a6c: partial reads (ffmpeg fail, &lt;95% coverage, untranscribed segment) are state &#39;partial&#39; ...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-playback-moments Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 13:48 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 14:40: addressed 4 Devin findings on p-potvin/vault-raggae#87 in 30a5a6c: partial reads (ffmpeg fail, &lt;95% coverage, untranscribed segment) are state &#39;partial&#39; and re-queued; job file names = readable key + sha1; transcript saved by the gateway via Stores.with_writer(&#39;transcripts&#39;) from the job&#39;s .transcript.json (job no longer opens the store); timeout kills the job tree (taskkill /T) and failures stop ffmpeg + remove the work dir. Live: full read done (coverage 1.0), 200 s-claimed read partial (0.4). pytest 347 passed. Replied and resolved all 4 threads.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>pytest tests</code></li>
-        <li><code>python -m app.moments.stream --job (temp stores)</code></li>
-        <li><code>gh api replies + resolveReviewThread</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>app/moments/stream.py</code></li>
-        <li><code>app/main.py</code></li>
-        <li><code>tests/test_moments_stream.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-playback-moments, head=5c0e60d</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 13:40 - vault-streaming</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 13:40: playback Moments. PR p-potvin/vault-raggae#87: app/moments/stream.py (one ffmpeg read at 3x realtime -&gt; CLAP 48k audio, SigLIP 1 fps frames, 10-min 16k W...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-playback-moments Tools used (this reply): Bash, Edit, Write, PowerShell, AskUserQuestion MCP servers accessed (this reply): none Time: 2026-11-18 13:40 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 13:40: playback Moments. PR p-potvin/vault-raggae#87: app/moments/stream.py (one ffmpeg read at 3x realtime -&gt; CLAP 48k audio, SigLIP 1 fps frames, 10-min 16k WAV -&gt; nemo-speech Nemotron transcript; key stream:&lt;catalog id&gt;[:sNNeNN]; language = reported track lang else Nemotron majority), POST/GET /v1/moments/stream loopback queue (one job, own process), RAGGAE_MOMENTS_CUDA_DEVICE; one version from pyproject.toml (tools/sync_version.py, test_version; tauri.conf version removed; 0.25.0). Live test on 70 s French HTTP stream with temp stores: 8 windows, 20 cues (tag) and und-&gt;fr detected. pytest 345 passed. PR p-potvin/vault-streaming#18: src/ipc/moments.ipc.js + player hand-over after 120 s watched; one version from package.json (scripts/sync-version.js, tests/test_version.js; 2.4.0). Gateway NOT restarted on new branch (needs approval). Backfill run 3 still running: 8,056 done.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>python -m app.moments.stream --job (temp stores)</code></li>
-        <li><code>pytest tests</code></li>
-        <li><code>gh pr create x2</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>vault-raggae/app/moments/stream.py</code></li>
-        <li><code>vault-raggae/app/main.py</code></li>
-        <li><code>vault-raggae/tools/sync_version.py</code></li>
-        <li><code>src/ipc/moments.ipc.js</code></li>
-        <li><code>js/player/player.js</code></li>
-        <li><code>scripts/sync-version.js</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-playback-moments, head=5c0e60d</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 13:14 - vault-streaming</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 13:15: (1) PR vault-streaming#16: backfill 429 policy = Retry-After, 5-min cooldown after 3 consecutive, stop on 4th; episode cap 500 (top 3000 series = 145,844...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-av1-trailers-backfill Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 13:14 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 13:15: (1) PR vault-streaming#16: backfill 429 policy = Retry-After, 5-min cooldown after 3 consecutive, stop on 4th; episode cap 500 (top 3000 series = 145,844 eps); ingest 60 s timeout without breaker trip + 1 retry. Full backfill RUNNING detached (pid 29028, restarted 13:12 after 3,956 done; logs %LOCALAPPDATA%\VaultWares\vault-streaming\backfill.run2.log); watcher pid 22516 runs vault-raggae &#39;python -m app.pictures catalog&#39; when it ends (approved). (2) PR vault-streaming#17 standalone audio language fix: tag &gt; title &gt; Nemotron detection (nemo-speech 127.0.0.1:8793 verbose_json language; verified fr/ru/en); drop qc code (translations.fr.js). (3) PR vault-raggae#86 (stacked on #85): Moments SigLIP 10 frames/window, motion on 4 frames, MODEL x10 =&gt; next indexer run redoes 2,331 videos (not run).</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>node scripts/backfill-catalog.js --execute</code></li>
-        <li><code>python -m app.pictures catalog (queued)</code></li>
-        <li><code>gh pr create x2</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>scripts/backfill-catalog.js</code></li>
-        <li><code>src/raggae.js</code></li>
-        <li><code>src/ipc/audio-tracks.ipc.js</code></li>
-        <li><code>js/player/player.js</code></li>
-        <li><code>js/translations.fr.js</code></li>
-        <li><code>vault-raggae/app/moments/index.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-av1-trailers-backfill, head=2f7ba79</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 12:37 - vault-streaming</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 11:15: addressed 4 Devin findings on p-potvin/vault-streaming#16 in 2a18cd3: French backfill blob keyed fr-FR (renderer key; verified French film/series/season ...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-av1-trailers-backfill Tools used (this reply): Bash, Edit, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 12:37 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 11:15: addressed 4 Devin findings on p-potvin/vault-streaming#16 in 2a18cd3: French backfill blob keyed fr-FR (renderer key; verified French film/series/season served from catalog with 0 TMDB requests); failed browse page aborts candidate listing; failed extra-season request leaves series not-done; done file only records gateway-acknowledged titles. Re-ran 6-title sample (6 TMDB requests). Replied to and resolved all 4 threads. Full backfill still not started.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>node scripts/backfill-catalog.js --execute --limit 3</code></li>
-        <li><code>git push</code></li>
-        <li><code>gh api replies + resolveReviewThread</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>scripts/backfill-catalog.js</code></li>
-        <li><code>src/raggae.js</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-av1-trailers-backfill, head=2a18cd3</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 12:33 - vault-streaming</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 10:45: PR p-potvin/vault-streaming#16 (v2.2.0): trailers 720p AV1 (verified in app Electron: hw decode, 5/483 dropped); scripts/backfill-catalog.js (films &gt;=600...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-av1-trailers-backfill Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 12:33 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 10:45: PR p-potvin/vault-streaming#16 (v2.2.0): trailers 720p AV1 (verified in app Electron: hw decode, 5/483 dropped); scripts/backfill-catalog.js (films &gt;=600 votes 72,530; series &gt;=1000 13,599; episodes for top 3000 series &lt;=250 eps = 122,728 eps; /find + 1 details request with videos,translations,keywords,certs,15 seasons appended; en-US+fr-CA blobs, poster w780; 10/s, cap 200k). Live sample 6 titles / 7 TMDB requests OK. Full run NOT started (needs approval: ~171,630 requests, ~4.8 h). Found vault-raggae already has posters.py (#80, A21) and Moments (SigLIP look + CLAP sound + ASR said per 10 s window) = the playback embedding target. Counted: 636 popular series &gt;250 episodes (soaps up to 15,508).</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>node scripts/backfill-catalog.js --dry-run</code></li>
-        <li><code>node scripts/backfill-catalog.js --execute --limit 3</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>scripts/backfill-catalog.js</code></li>
-        <li><code>src/trailers.js</code></li>
-        <li><code>src/tmdb.js</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-av1-trailers-backfill, head=61f93e7</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 11:37 - qa-automation (formerly Prom-King/qa-automation)</strong> <span class="kind">commands</span> - Located PowerShell scheduled tasks starting Portable-Tor-Proxy-Rotator, stopped running tor.exe (PID 4224), and disabled \VaultWares\Skyvern-Browser.</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> commands</p>
-      <p><strong>Actor:</strong> AI Agent</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: AI Agent (role: main) Model: Gemini 4 Hydrogen Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Prom-King\qa-automation  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-11-18 11:37 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Located PowerShell scheduled tasks starting Portable-Tor-Proxy-Rotator, stopped running tor.exe (PID 4224), and disabled \VaultWares\Skyvern-Browser.</p>
-      <p><strong>Git:</strong> repo=qa-automation, branch=main, head=2148730</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 08:36 - vaultwares-studio (formerly usd-playground)</strong> <span class="kind">verification</span> - Option A full run (HF job 6afd8a9be5cad0e4dc3e6bad, l4x1, vw-studio-gs image: COLMAP 4.2.1 SfM bundle + gsplat 1.5.3 splatfacto, 1600 frames at 1536x864, 64k it) completed: 7486...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): Bash, PowerShell, Read MCP servers accessed (this reply): none Time: 2026-11-18 08:36 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Option A full run (HF job 6afd8a9be5cad0e4dc3e6bad, l4x1, vw-studio-gs image: COLMAP 4.2.1 SfM bundle + gsplat 1.5.3 splatfacto, 1600 frames at 1536x864, 64k it) completed: 7486 s, ~1.66 USD, 1.98M gaussians, peak cgroup 15.3/30 GB (model predicted 22.2 GB, conservative). Recovered to cloud.ply/.splat/USD with artifact-store dedupe (large files &#39;present&#39;, not re-downloaded). Far-field tail restored vs DA3 thorough3 (p99/p50 radius 6.7 vs 3.3). Default viewer framing lands inside the cloud.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>tools/recover_remote_recon.py --job colmap-merged1600-train-20261118-0623</code></li>
-        <li><code>tools/viewport_screenshot.py reconstruction/cloud.splat</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>jobs/colmap-merged1600-train-20261118-0623/reconstruction/cloud.splat</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 08:26 - vault-streaming</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026 09:00: addressed 9 review findings on p-potvin/vault-streaming#15 (8 Devin, 1 CodeRabbit) in commit 4244aac: Discover genre ids mapped to IMDb genres; provider/...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-catalog-trailers-deepbrid Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 08:26 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 09:00: addressed 9 review findings on p-potvin/vault-streaming#15 (8 Devin, 1 CodeRabbit) in commit 4244aac: Discover genre ids mapped to IMDb genres; provider/origin with no stored list returns empty; newest-first drops unreleased; front-page ingest loads .env first and keeps stored list when an ingest batch fails; trailers ask KinoCheck after resolving TMDB id for IMDb-only titles and no longer negative-cache outages; Deepbrid picks the requested episode from season packs or fails; README Deepbrid key path. Tests: 13 read-through tests + raggae integration pass. Replied to and resolved all 9 threads.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>node tests/test_catalog_read_through.js</code></li>
-        <li><code>git push</code></li>
-        <li><code>gh api replies + resolveReviewThread</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>src/tmdb.js</code></li>
-        <li><code>src/trailers.js</code></li>
-        <li><code>src/deepbrid/client.js</code></li>
-        <li><code>scripts/ingest-front-page.js</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-catalog-trailers-deepbrid, head=4244aac</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 08:21 - vault-streaming</strong> <span class="kind">general</span> - Wed, 18 Nov 2026 07:00: opened PRs p-potvin/vault-streaming#15 and p-potvin/vault-raggae#85 (versions 2.1.0 / 0.23.0); resolved raggae#85 merge conflict in docs/state/SESSIONS.m...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> general</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-catalog-trailers-deepbrid Tools used (this reply): Bash, PowerShell, Agent MCP servers accessed (this reply): none Time: 2026-11-18 08:21 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 07:00: opened PRs p-potvin/vault-streaming#15 and p-potvin/vault-raggae#85 (versions 2.1.0 / 0.23.0); resolved raggae#85 merge conflict in docs/state/SESSIONS.md (kept both entries; rebuilt file after a truncating sed). Measured: catalog has posters for only 350 movies / 329 series (all from the front-page ingest), 0 local; 54,514 movies and 13,599 series with &gt;=1000 votes; title.episode has 10.04M episodes, 1.28M in popular series (139,518 without season number). Trailer sizes for a 33 s trailer (video only, H.264): 360p 1.21 MiB, 480p 2.29, 720p 4.37, 1080p 8.51; AV1 1080p 3.11. Deepbrid vault GET /api/v1/vault: premium, full access, 1 TiB, remote add + upload enabled. No Gemini/Devin comments yet (only CodeRabbit).</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>gh pr create</code></li>
-        <li><code>git merge origin/main</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docs/state/SESSIONS.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-catalog-trailers-deepbrid, head=06852fb</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 06:33 - vault-streaming</strong> <span class="kind">verification</span> - Wed, 18 Nov 2026 06:40: operator approved. Real-Debrid downloader no longer requires the proxy tunnel (optional now), Deepbrid same. Restarted vault-raggae gateway on uncommitte...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-catalog-trailers-deepbrid Tools used (this reply): Bash, PowerShell, Claude_Browser MCP servers accessed (this reply): none Time: 2026-11-18 06:33 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026 06:40: operator approved. Real-Debrid downloader no longer requires the proxy tunnel (optional now), Deepbrid same. Restarted vault-raggae gateway on uncommitted branch vw-codex-streaming-read-through. Live check: movie 603 / tv 1396 / season 1 filled from TMDB once then served from catalog with 0 outside requests; trailer FVI84Dfx2-I downloaded to G:\VaultStreaming\trailers (fixed yt-dlp format: was 360p via forced android client, now 1080p H.264+AAC). Front-page ingest: 21 lists, 686 TMDB requests, 188 s; Prime US fixed (provider 119-&gt;9), rerun 115 requests. Registered scheduled task \VaultWares\Vault Streaming Front Page (06:30/18:30, next Wed 18 Nov 18:30). Fixed: slow filtered browse (14 s) timed out and tripped the raggae circuit breaker; now 30 s timeout, no trip, 10 min cache. Web routes verified over HTTP on port 8799 (discover, trending, search, /trailers range 206, traversal 404). Nothing committed.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>scripts/Restart-Gateway.ps1</code></li>
-        <li><code>node scripts/ingest-front-page.js</code></li>
-        <li><code>scripts/Register-FrontPageTask.ps1</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>src/realdebrid/proxy-handlers.js</code></li>
-        <li><code>src/raggae.js</code></li>
-        <li><code>src/trailers.js</code></li>
-        <li><code>src/front-page-keys.js</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-catalog-trailers-deepbrid, head=5af4b51</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 06:25 - vault-streaming</strong> <span class="kind">code-change</span> - Wed, 18 Nov 2026: vault-streaming branch vw-codex-catalog-trailers-deepbrid + vault-raggae branch vw-codex-streaming-read-through (uncommitted). Metadata read-through: details/s...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: vw-codex-catalog-trailers-deepbrid Tools used (this reply): Bash, Edit, Write, PowerShell MCP servers accessed (this reply): none Time: 2026-11-18 06:25 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Wed, 18 Nov 2026: vault-streaming branch vw-codex-catalog-trailers-deepbrid + vault-raggae branch vw-codex-streaming-read-through (uncommitted). Metadata read-through: details/seasons served from the vault-raggae catalog, TMDB asked once on a miss and ingested (raw_enrichment.tmdb per language). Discover/trending read catalog lists filled by scripts/ingest-front-page.js (scheduled task script written, NOT registered/run; needs approval: &lt;=1500 TMDB req/run). Raggae: raw_enrichment ingest, catalog_xref + /v1/catalog/xref, catalog_lists + /v1/catalog/lists (gateway not restarted). Trailers: src/trailers.js downloads once with yt-dlp to G:\VaultStreaming\trailers, key cached in index.json + catalog; replaces file-host uploader. Deepbrid fallback after Real-Debrid (downloader + stream), direct when no tunnel per operator. Tests: node tests/test_catalog_read_through.js (10 pass), tests/test_raggae_integration.js pass, raggae pytest catalog tests pass.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>node tests/test_catalog_read_through.js</code></li>
-        <li><code>node tests/test_raggae_integration.js</code></li>
-        <li><code>pytest tests (vault-raggae)</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>src/tmdb.js</code></li>
-        <li><code>src/trailers.js</code></li>
-        <li><code>src/deepbrid/client.js</code></li>
-        <li><code>scripts/ingest-front-page.js</code></li>
-        <li><code>vault-raggae/app/catalog/db.py</code></li>
-        <li><code>vault-raggae/app/main.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-streaming, branch=vw-codex-catalog-trailers-deepbrid, head=5af4b51</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-18 06:23 - vaultwares-studio</strong> <span class="kind">verification</span> - vw-studio-gs rebuilt on official colmap/colmap:20260929.8468 (COLMAP 4.2.1 CUDA) + uv Python 3.10, torch 2.4.1+cu124, prebuilt gsplat 1.5.3+pt24cu124, nerfstudio main (COLMAP4 f...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local + HF Jobs) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): Bash, PowerShell, Edit MCP servers accessed (this reply): none Time: 2026-11-18 06:23 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> vw-studio-gs rebuilt on official colmap/colmap:20260929.8468 (COLMAP 4.2.1 CUDA) + uv Python 3.10, torch 2.4.1+cu124, prebuilt gsplat 1.5.3+pt24cu124, nerfstudio main (COLMAP4 flag patch, fpsample==0.3.3 pin, pil_to_numpy replaced with np.array after Pillow private-API TypeError on first paid attempt). Original from-source build hit HF&#39;s ~30 min Space build timeout. L4 unavailable twice (cancelled unbilled); attempt 3 failed in 55 s on the Pillow bug. 600-iteration smoke test passed on l4x1 (228 s, ~.05): resize to 1536x864 OK, 22.8 ms/iter, cgroup 10.9/30 GB while caching, export 508,793 gaussians. Full Option A (64k iters, cull 0.005) launched. train_colmap_bundle.py gained --scheduling-timeout.</p>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docker/gs/Dockerfile</code></li>
-        <li><code>tools/train_colmap_bundle.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 13:41 - vaultwares-studio</strong> <span class="kind">code-change</span> - 19 Sep COLMAP camera: OPENCV 1920x1080, f 888.6 (94.4 deg HFOV = iPhone 11 0.5x ultra-wide, video; in-camera lens correction leaves k1 0.011 k2 -0.012). nerfstudio undistort ROI...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local + HF) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): Bash, PowerShell, Edit, Write MCP servers accessed (this reply): none Time: 2026-11-17 13:41 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> 19 Sep COLMAP camera: OPENCV 1920x1080, f 888.6 (94.4 deg HFOV = iPhone 11 0.5x ultra-wide, video; in-camera lens correction leaves k1 0.011 k2 -0.012). nerfstudio undistort ROI would be 1919x1079. Added recon_entrypoint --train-size WxH (prepare_training_size: undistort via getOptimalNewCameraMatrix alpha 0, crop ROI, INTER_AREA resize, rewrite transforms as PINHOLE), 3 geometry tests (projected dots within 1 px). Chose 1536x864: 0.8x, 96x54 gsplat 16px tiles, 4 MiB pinned/frame. train_colmap_bundle.py: --train-size default 1536x864, ships worker.zip overlay (recon_entrypoint + heartbeat wrapper, which now watches /tmp/recon/train too). Option A dry run: 1600 frames 1536x864 on l4x1 predicted 22.2/30 GB. Not submitted.</p>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docker/worker/recon_entrypoint.py</code></li>
-        <li><code>tools/train_colmap_bundle.py</code></li>
-        <li><code>tools/run_train_only_with_retention.py</code></li>
-        <li><code>tests/test_train_size.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 13:33 - vaultwares-studio</strong> <span class="kind">code-change</span> - Replaced the training memory gate&#39;s 1/3-of-RAM uint8 rule with a measured model in tools/prepare_zerogpu_training.py: nerfstudio pins the CPU image cache and torch&#39;s CachingHost...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local + HF) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): Bash, PowerShell, Edit MCP servers accessed (this reply): none Time: 2026-11-17 13:33 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Replaced the training memory gate&#39;s 1/3-of-RAM uint8 rule with a measured model in tools/prepare_zerogpu_training.py: nerfstudio pins the CPU image cache and torch&#39;s CachingHostAllocator rounds blocks to powers of two (verified in torch 2.1.2 and 2.7.1), so 1080p frames cost 8 MiB + 0.29x raw fragmentation = 10.2 MB (matches thorough3 heartbeat: +20.4 GB for 2000 frames). Fixed overhead 13.65 GB fitted between 1600-survived and 2000-OOM on l4x1. Findings: at 1080p the old 33% sat exactly at the edge; at &lt;=1536x864 frames fit 4 MiB blocks (~2770 frames on l4x1); old rule was too loose at 1600x900. Option A (1600f 1080p l4x1) predicts 100% of RAM. 5 new tests (13 in file). LichtFeld build restarted at normal priority after a stalled vcpkg download. Suite 364 pass / 3 pre-existing.</p>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>tools/prepare_zerogpu_training.py</code></li>
-        <li><code>tests/test_training_memory_guard.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 13:22 - vaultwares-studio</strong> <span class="kind">code-change</span> - New worker image docker/gs/Dockerfile (Space clopeux/vw-studio-gs, building): CUDA 12.6/Ubuntu 24.04, COLMAP 4.2.1 (CUDA, Caspar GPU BA, global_mapper), torch 2.7.1+cu126, gspla...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local + HF Spaces) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): Bash, PowerShell, Write, Edit MCP servers accessed (this reply): none Time: 2026-11-17 13:22 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> New worker image docker/gs/Dockerfile (Space clopeux/vw-studio-gs, building): CUDA 12.6/Ubuntu 24.04, COLMAP 4.2.1 (CUDA, Caspar GPU BA, global_mapper), torch 2.7.1+cu126, gsplat 1.5.3, nerfstudio main (MCMC + bilateral grid, colmap_utils patched for COLMAP 4 flags), DA3. recon_entrypoint run() now rewrites 5 renamed COLMAP 4 flags and drops the legacy vocab tree path (empty = COLMAP picks current tree); 4 tests. push_da3_space.py supports vw-studio-gs. New tools/train_colmap_bundle.py (dry-run default) trains a COLMAP SfM bundle straight from the Hub. ZeroGPU judged too tight for 64k iters. LichtFeld Studio v0.5.4.2 building from source on D: (own vcpkg + caches + temp on D:, low priority; prebuilt binaries are paid). Suite 360 pass / 3 pre-existing. No paid job submitted.</p>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docker/gs/Dockerfile</code></li>
-        <li><code>docker/worker/recon_entrypoint.py</code></li>
-        <li><code>tools/train_colmap_bundle.py</code></li>
-        <li><code>tools/push_da3_space.py</code></li>
-        <li><code>tests/test_colmap4_flags.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 12:56 - vaultwares-studio</strong> <span class="kind">plan</span> - Researched Gaussian splatting landscape (Nov 2026) vs current pipeline; wrote docs/gs-options-20261117.md. Key findings: COLMAP 4.x global mapper (GLOMAP) + Caspar GPU BA target...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> plan</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): WebSearch, WebFetch, Write MCP servers accessed (this reply): none Time: 2026-11-17 12:56 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Researched Gaussian splatting landscape (Nov 2026) vs current pipeline; wrote docs/gs-options-20261117.md. Key findings: COLMAP 4.x global mapper (GLOMAP) + Caspar GPU BA target our 548-min mapper; gsplat 1.5.3 MCMC + bilateral grid not reachable via splatfacto on our torch2.1/gsplat1.4 image; LichtFeld Studio is a free local Windows option; feed-forward (VGGT-Omega, AnySplat, DA3) good for drafts, same far-field weakness; TripoSplat is single-image object generation, not video scenes. Recommended: run splatfacto as-is on 19 Sep COLMAP bundle (cull 0.005, ~64k iters) first, then MCMC trainer on same bundle, COLMAP 4.x for next capture. No job submitted.</p>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docs/gs-options-20261117.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 12:50 - vaultwares-studio</strong> <span class="kind">code-change</span> - New jobs root: repo/jobs junction to D:\vaultwares-studio-jobs\jobs; data/jobs kept as legacy root via pipeline.job_roots()/find_job_dir(); tools de-hardcoded. New artifact_stor...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: bypass (network: Windows 11 local) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-studio  Branch: main Tools used (this reply): Bash, Edit, PowerShell, Claude_Browser MCP servers accessed (this reply): none Time: 2026-11-17 12:50 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> New jobs root: repo/jobs junction to D:\vaultwares-studio-jobs\jobs; data/jobs kept as legacy root via pipeline.job_roots()/find_job_dir(); tools de-hardcoded. New artifact_store.py: sha256 content-addressed store (jobs/_store, hard links); HF downloader and recover_remote_recon skip bytes already local (2.8 GB skipped on two real jobs). Worker wrapper no longer echoes frames.zip/training_input.zip into out/ (~1.5 GB per run). Viewer: server now URL-decodes paths (dropped files with spaces/accents 404&#39;d), scene param escaped, viewport_screenshot job/ prefix fixed. Default camera prompt empty with EN/QC hint. Suite 356 pass, 3 pre-existing data-dependent failures. Nothing committed. GS research not started.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>pytest -q</code></li>
-        <li><code>New-Item -ItemType Junction jobs</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>vaultwares_studio/artifact_store.py</code></li>
-        <li><code>vaultwares_studio/pipeline.py</code></li>
-        <li><code>vaultwares_studio/runners/hf_jobs.py</code></li>
-        <li><code>gui/viewport.py</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-studio, branch=main, head=613e13c</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 05:23 - vaultwares-api</strong> <span class="kind">code-change,verification</span> - Infra: automated the TLS certificate refresh on the API host (daily, host-local scripts, restricted access, checks and rollback); tested a no-change run and a stale-certificate ...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change,verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local + SSH to infra hosts) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-docs  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-11-17 05:23 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Infra: automated the TLS certificate refresh on the API host (daily, host-local scripts, restricted access, checks and rollback); tested a no-change run and a stale-certificate replacement. Made one unpublished ledger entry generic. Details in the private docs (vaultwares-docs#39) and host runbooks.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>systemctl start (cert refresh service)</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>vaultwares-docs/docs-content/operations/services-inventory.mdx</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-docs, branch=main, head=20cc2c5</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-17 05:07 - vaultwares-api</strong> <span class="kind">code-change,commands,verification</span> - agent-ledger: alias resolver caches a failed fetch for 10 min, opt-out VW_AGENT_LEDGER_ALIAS_FETCH=0 (cec2541f). Infra: renewed an expired TLS certificate on the API host and na...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change,commands,verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local + SSH to infra hosts) CWD: C:\Users\Administrator\Desktop\Github Repos\vaultwares-docs  Branch: main Tools used (this reply): Bash, PowerShell, Edit MCP servers accessed (this reply): none Time: 2026-11-17 05:07 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> agent-ledger: alias resolver caches a failed fetch for 10 min, opt-out VW_AGENT_LEDGER_ALIAS_FETCH=0 (cec2541f). Infra: renewed an expired TLS certificate on the API host and narrowed the API&#39;s listening address; uploaded 7 ledger events that had not synced. Details in the private docs.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>record-agent-change.ps1</code></li>
-        <li><code>ledger batch upload (7 events)</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>agent-ledger/scripts/resolve-project-alias.ps1</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vaultwares-docs, branch=main, head=23ba934</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-16 05:22 - vault-raggae</strong> <span class="kind">general,verification</span> - Ledger audit (operator ask) plus the no-op replies: PR #84 bot comments (CodeRabbit skipped by path filters, Devin no issues; nothing changed) and the ledger script&#39;s alias-look...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> general,verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\agent-ledger\scripts  Branch: main Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-11-16 05:22 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Ledger audit (operator ask) plus the no-op replies: PR #84 bot comments (CodeRabbit skipped by path filters, Devin no issues; nothing changed) and the ledger script&#39;s alias-lookup retry burst (agent-ledger, not changed). Checked today&#39;s 3 vault-raggae events (00:25, 04:20, 04:39): fields and kinds valid; 2 missing entries backfilled (post-reboot check, this one). API sync failed for all: api.vaultwares.ca TLS certificate expired (SEC_E_CERT_EXPIRED); FastAPI is loopback-only on vps-ovhcloud, so no other route. Entries are local only; after the cert is renewed run scripts\backfill-agent-ledger-to-api.py (idempotent).</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>curl https://api.vaultwares.ca/health</code></li>
-        <li><code>record-agent-change.ps1 (VW_AGENT_LEDGER_API_SYNC=0)</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>agent-ledger/events/2026/11/20261116-*.json</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=agent-ledger, branch=main, head=1919db01</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-16 05:20 - vault-raggae</strong> <span class="kind">verification</span> - Backfilled entry for the post-reboot check, Mon 16 Nov 2026 04:31-04:36 (not recorded at the time). Boot 04:28: System 6.4k handles, pools 1.1/1.6 GB, 17 GB free (leak cleared)....</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\agent-ledger\scripts  Branch: main Tools used (this reply): Bash, PowerShell, Edit MCP servers accessed (this reply): none Time: 2026-11-16 05:20 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Backfilled entry for the post-reboot check, Mon 16 Nov 2026 04:31-04:36 (not recorded at the time). Boot 04:28: System 6.4k handles, pools 1.1/1.6 GB, 17 GB free (leak cleared). Waited for at-logon tasks: raggae-read 200, gateway /health 200 (embedder loading), panel 200 loopback + tailnet at v0.22.2. Committed the handle baseline note to vw-raggae-state-20261116-land after #83 had merged (stranded; carried to main by #84).</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>Invoke-WebRequest /health (8750, 8754, 8752)</code></li>
-        <li><code>(Get-Process -Id 4).HandleCount</code></li>
-        <li><code>git commit/push docs</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docs/STATE.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=agent-ledger, branch=main, head=1919db01</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-16 04:39 - vault-raggae</strong> <span class="kind">code-change,commands</span> - Operator follow-up after reboot: pulled main (15 behind), uv sync, panel built v0.22.3, gateway restarted (all 200). Ran #81 performer_merge --execute (12,825 merges). Installed...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change,commands</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Edit, Write MCP servers accessed (this reply): none Time: 2026-11-16 04:39 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Operator follow-up after reboot: pulled main (15 behind), uv sync, panel built v0.22.3, gateway restarted (all 200). Ran #81 performer_merge --execute (12,825 merges). Installed Sysinternals Handle (operator approved; cannot see System kernel handles here). Added scripts/Probe-KernelLeak.ps1 (pool tags + System handles to CSV), baseline 04:38. PR #84 with notes.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>git pull</code></li>
-        <li><code>npm run build</code></li>
-        <li><code>Restart-Gateway.ps1</code></li>
-        <li><code>python -m app.scenes.performer_merge --execute</code></li>
-        <li><code>handle64 -p System</code></li>
-        <li><code>Probe-KernelLeak.ps1</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>scripts/Probe-KernelLeak.ps1</code></li>
-        <li><code>docs/STATE.md</code></li>
-        <li><code>docs/state/SESSIONS.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=4932dc8</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-16 04:20 - vault-raggae</strong> <span class="kind">general,verification</span> - Scheduled run Mon 16 Nov: gateway hung again; root cause is a kernel File-handle leak (System pid 4 holds 16.2M handles / 16.6M File objects, nonpaged pool 25.7 GB, paged 14.8 G...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> general,verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Edit, Write MCP servers accessed (this reply): none Time: 2026-11-16 04:20 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Scheduled run Mon 16 Nov: gateway hung again; root cause is a kernel File-handle leak (System pid 4 holds 16.2M handles / 16.6M File objects, nonpaged pool 25.7 GB, paged 14.8 GB, ~1 GB RAM free). py-spy installed (operator allowed): event loop stuck in Thread.start(). Restart-Gateway failed (old process half-terminated holding 8750); operator rebooting after session. web/dist rebuilt from main (v0.22.2). Found docs PRs #79/#82 merged into stacked branches, not main; PR #83 lands them plus today&#39;s notes and ask A23.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>uv tool install py-spy</code></li>
-        <li><code>py-spy dump --pid 27164</code></li>
-        <li><code>scripts\Restart-Gateway.ps1</code></li>
-        <li><code>npm run build</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>docs/STATE.md</code></li>
-        <li><code>docs/state/SESSIONS.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=6a7011f</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-16 00:25 - vault-raggae</strong> <span class="kind">code-change,verification</span> - Scheduled run vault-raggae-catalog-progression (Mon 16 Nov 2026). Health checked (gateway, raggae-read OK; Sun embed + scenes exit 0). Satellite upgrade: p-potvin/vault-music#8 ...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change,verification</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: medium Mode: agent Permissions: bypass (network: local Windows 11 (Clopeux-Desktop)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): PowerShell, Edit, Read, Grep MCP servers accessed (this reply): none Time: 2026-11-16 00:25 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Scheduled run vault-raggae-catalog-progression (Mon 16 Nov 2026). Health checked (gateway, raggae-read OK; Sun embed + scenes exit 0). Satellite upgrade: p-potvin/vault-music#8 - MusicBrainz lookups via vault-raggae now return album, track/disc number, release, release group, dates, artist MBID from the rebuilt music reference (album-first pass + ranked exact-title candidates). npm test 10/10; 15-file sample 13 found, 11/11 track numbers agree. Docs PR p-potvin/vault-raggae#82 (STATE/SESSIONS/SATELLITES, stacked on #79). Checkout back on main.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>npm test</code></li>
-        <li><code>RAGGAE_LIVE=1 node tests/musicbrainz_raggae_test.js</code></li>
-        <li><code>gh pr create</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>vault-music/src/musicbrainz/local-db.js</code></li>
-        <li><code>vault-music/tests/musicbrainz_raggae_test.js</code></li>
-        <li><code>vault-raggae/docs/STATE.md</code></li>
-        <li><code>vault-raggae/docs/state/SATELLITES.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=607686e</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-15 18:11 - vault-raggae</strong> <span class="kind">code-change</span> - Scheduled run (3rd, Sun 15 Nov): PR #81 v0.22.3 app.scenes.performer_merge - TPDB performers merged into StashDB via entity_flags (tiers scene / name, placeholder-aware birth da...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> claude-code</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (CLOPEUX-DESKTOP)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Write, Edit MCP servers accessed (this reply): none Time: 2026-11-15 18:11 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Scheduled run (3rd, Sun 15 Nov): PR #81 v0.22.3 app.scenes.performer_merge - TPDB performers merged into StashDB via entity_flags (tiers scene / name, placeholder-aware birth dates, --undo). Live dry run 12,821 pairs, 1,978 conflicts; not executed (after merge). Docs PR #79 updated: STATE, SESSIONS, SATELLITES (vault-streaming#14 gap closed), new ask A22 (gateway file-name search vs tailnet contract). Tests 333 passed.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>python -m app.scenes.performer_merge</code></li>
-        <li><code>pytest -q</code></li>
-        <li><code>gh pr create</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>app/scenes/performer_merge.py</code></li>
-        <li><code>tests/test_performer_merge.py</code></li>
-        <li><code>docs/STATE.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=607686e</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-15 12:22 - vault-raggae</strong> <span class="kind">code-change</span> - Scheduled run (vault-raggae-catalog-progression, 2nd of Sun 15 Nov): health check OK; new app/catalog/posters.py TMDB poster backfill (dry run offline: 68,096 IMDb movie/tv titl...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change</p>
-      <p><strong>Actor:</strong> tests/test_catalog_posters.py</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: tests/test_catalog_posters.py (role: main) Model: claude-opus-5-5 Thinking: docs/STATE.md Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-11-15 12:22 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Scheduled run (vault-raggae-catalog-progression, 2nd of Sun 15 Nov): health check OK; new app/catalog/posters.py TMDB poster backfill (dry run offline: 68,096 IMDb movie/tv titles &gt;=1000 votes without poster), writes fill-only via /v1/catalog/ingest; tests added, pytest 336 passed; PR #80 (v0.22.2). Live TMDB batch not run, operator ask A21 added; STATE/SESSIONS updated on docs PR #79.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>python -m app.catalog.posters</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>app/catalog/posters.py</code></li>
-      </ul>
-      <p><strong>Plan:</strong> <code>pytest -q</code></p>
-      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=607686e</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-15 09:03 - vault-cacophony</strong> <span class="kind">verification</span> - Sun, 15 Nov 2026 09:03. With user approval rebuilt CrispASR (cmake --build build --target bin/crispasr.exe, Ninja/MSVC 18/CUDA 13.3); previous binaries kept in CrispASR/build/bi...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> verification</p>
-      <p><strong>Actor:</strong> AI Agent</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: AI Agent (role: main) Model: claude-fable-5-2 Thinking: low Mode: code Permissions: ask (network: Windows 11 Enterprise, local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-cacophony  Branch: vw-codex-clause-stream-csm-dia Tools used (this reply): Bash, PowerShell, Write, Edit MCP servers accessed (this reply): none Time: 2026-11-15 09:03 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Sun, 15 Nov 2026 09:03. With user approval rebuilt CrispASR (cmake --build build --target bin/crispasr.exe, Ninja/MSVC 18/CUDA 13.3); previous binaries kept in CrispASR/build/bin.bak-20261115. The rebuild was based on my wrong diagnosis: Dia&#39;s 200-step (2.15 s) cap is in current source (src/dia_tts.cpp, temp CPU-testing limit) and is raised by env CRISPASR_DIA_MAX_STEPS, not by rebuilding. With the cap raised Dia never ended the utterance, only the first clause was intelligible to Parakeet (25 s audio for a 21-word line; same for a plain two-clause line), at about 5 steps/s (12 min per sentence). Conclusion: Dia unusable through this CrispASR port; TtsEngine leaves the cap alone and raises on truncated output. New binary re-checked with Kokoro, CSM and Parakeet round trips: all correct. 69 tests pass (live HF test deselected). Docs and HANDOFF updated. Branch vw-codex-clause-stream-csm-dia, uncommitted.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>cmake --build build -j 16 --target bin/crispasr.exe</code></li>
-        <li><code>CRISPASR_DIA_MAX_STEPS=600 crispasr.exe --backend dia --tts ...</code></li>
-        <li><code>pytest tests/test_speech_markup.py tests/test_cacophony_pipeline.py tests/test_clause_stream.py -k &#39;not live&#39;</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>scripts/cacophony/tts_engine.py</code></li>
-        <li><code>docs/voice-prosody.md</code></li>
-        <li><code>HANDOFF.md</code></li>
-        <li><code>CrispASR/build/bin/crispasr.exe</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-cacophony, branch=vw-codex-clause-stream-csm-dia, head=cb2fbc9b</p>
-    </div>
-  </details>
-  <details>
-    <summary><strong>2026-11-15 08:47 - vault-raggae</strong> <span class="kind">code-change,verification</span> - Scheduled run Sun 15 Nov: nightly embed + scenes sync OK. Gateway (8750/8752) hung ~08:14-08:43 (no CPU, trimmed WS, low RAM); restarted via scripts\Restart-Gateway.ps1, healthy...</summary>
-    <div class="entry-body">
-      <p><strong>Kind:</strong> code-change,verification</p>
-      <p><strong>Actor:</strong> claude-code-scheduled</p>
-      <p><strong>Agent Header:</strong></p>
-      <pre><code>Agent: claude-code-scheduled (role: main) Model: claude-opus-5-5 Thinking: low Mode: agent Permissions: bypass (network: Windows 11 local (CLOPEUX-DESKTOP)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Claude_Browser, gh MCP servers accessed (this reply): none Time: 2026-11-15 08:47 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Scheduled run Sun 15 Nov: nightly embed + scenes sync OK. Gateway (8750/8752) hung ~08:14-08:43 (no CPU, trimmed WS, low RAM); restarted via scripts\Restart-Gateway.ps1, healthy. PR #78 Library folder tree (MEDIA-UI backlog 3), verified in browser pane vs live panel, Devin keyboard finding fixed. PR #79 docs (stacked on #77): STATE/SESSIONS, operator asks A19 (/v1/img 403 for watch-folder pictures) and A20 (Python Files Index follower running again). Checkout left on main.</p>
-      <p><strong>Commands:</strong></p>
-      <ul>
-        <li><code>scripts\Restart-Gateway.ps1</code></li>
-        <li><code>npx tsc --noEmit</code></li>
-        <li><code>gh pr create (#78, #79)</code></li>
-      </ul>
-      <p><strong>Files:</strong></p>
-      <ul>
-        <li><code>web/src/media/FolderTree.tsx</code></li>
-        <li><code>web/src/pages/Library.tsx</code></li>
-        <li><code>web/src/app.css</code></li>
-        <li><code>docs/STATE.md</code></li>
-        <li><code>docs/state/SESSIONS.md</code></li>
-        <li><code>docs/state/MEDIA-UI.md</code></li>
-      </ul>
-      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=607686e</p>
-    </div>
-  </details>
-  <details>
     <summary><strong>2026-06-02 00:06 - General Tasks</strong> <span class="kind">general</span> - Midnight project file sync: processed DAILY_RECAP 2026-05-30/31, updated vault-explorer/TASKS.md (Gemini PR note), agent-ledger/TODO.md (3 dashboard tasks), verified all project...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> general</p>
@@ -5361,7 +5759,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-06-01 18:10 - python-zipper</strong> <span class="kind">code-change</span> - Fixed playwright 5000ms timeouts on rip.linkvertise.lol by updating telethon_link_resolver.py&#39;s bypass mechanism to use the TRW API end-point securely without headful DOM parsin...</summary>
+    <summary><strong>2026-06-01 18:10 - python-scripts</strong> <span class="kind">code-change</span> - Fixed playwright 5000ms timeouts on rip.linkvertise.lol by updating telethon_link_resolver.py&#39;s bypass mechanism to use the TRW API end-point securely without headful DOM parsin...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> GitHub Copilot</p>
@@ -5376,7 +5774,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-06-01 17:57 - python-zipper</strong> <span class="kind">code-change</span> - Created TRW API linkvertise bypass in trw_bypass_pipeline.py. Bypasses URLs via trw.lat, filters size/type, extracts RD links via extension context, and merges non-mega urls to ...</summary>
+    <summary><strong>2026-06-01 17:57 - python-scripts</strong> <span class="kind">code-change</span> - Created TRW API linkvertise bypass in trw_bypass_pipeline.py. Bypasses URLs via trw.lat, filters size/type, extracts RD links via extension context, and merges non-mega urls to ...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> Github Copilot</p>
@@ -7546,7 +7944,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 15:44 - qa-automation</strong> <span class="kind">verification</span> - Implemented own-domain stealth crawl runner (Node/Playwright) that generates rotating IPoasis proxies per domain session (via proxy-chain anonymization), crawls same-domain link...</summary>
+    <summary><strong>2026-05-26 15:44 - qa-automation (formerly Prom-King/qa-automation)</strong> <span class="kind">verification</span> - Implemented own-domain stealth crawl runner (Node/Playwright) that generates rotating IPoasis proxies per domain session (via proxy-chain anonymization), crawls same-domain link...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> verification</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8186,7 +8584,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 02:33 - python-zipper</strong> <span class="kind">code-change</span> - Fixed Telegram session re-login issue by using absolute __file__ paths for .session. Added strict pre-parser to only capture linkvertise.com URLs and mutate them to .lol prior t...</summary>
+    <summary><strong>2026-05-26 02:33 - python-scripts</strong> <span class="kind">code-change</span> - Fixed Telegram session re-login issue by using absolute __file__ paths for .session. Added strict pre-parser to only capture linkvertise.com URLs and mutate them to .lol prior t...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8234,7 +8632,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 02:13 - python-zipper</strong> <span class="kind">code-change</span> - Added Playwright async integration to telethon_link_resolver.py to automatically bypass linkvertise limits by mutating to .lol and clicking #cta-button to scrape specifically fo...</summary>
+    <summary><strong>2026-05-26 02:13 - python-scripts</strong> <span class="kind">code-change</span> - Added Playwright async integration to telethon_link_resolver.py to automatically bypass linkvertise limits by mutating to .lol and clicking #cta-button to scrape specifically fo...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8254,7 +8652,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 02:06 - python-zipper</strong> <span class="kind">code-change</span> - Moved all Telegram-related scripts (telegram_link_resolver.py, telethon_link_resolver.py, session files, output logs) into a new /telegram/ directory and updated Windows Task Sc...</summary>
+    <summary><strong>2026-05-26 02:06 - python-scripts</strong> <span class="kind">code-change</span> - Moved all Telegram-related scripts (telegram_link_resolver.py, telethon_link_resolver.py, session files, output logs) into a new /telegram/ directory and updated Windows Task Sc...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8274,7 +8672,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 02:00 - python-zipper</strong> <span class="kind">code-change</span> - Changed target CHANNEL_NAME in telethon_link_resolver.py to &#39;@ThePlugLeaks&#39;</summary>
+    <summary><strong>2026-05-26 02:00 - python-scripts</strong> <span class="kind">code-change</span> - Changed target CHANNEL_NAME in telethon_link_resolver.py to &#39;@ThePlugLeaks&#39;</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8289,7 +8687,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 01:59 - python-zipper</strong> <span class="kind">code-change</span> - Added await client.get_dialogs() in telethon_link_resolver.py to populate the entity cache so bare integer User IDs can be correctly resolved by Telethon.</summary>
+    <summary><strong>2026-05-26 01:59 - python-scripts</strong> <span class="kind">code-change</span> - Added await client.get_dialogs() in telethon_link_resolver.py to populate the entity cache so bare integer User IDs can be correctly resolved by Telethon.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8304,7 +8702,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 01:53 - python-zipper</strong> <span class="kind">code-change</span> - Changed target CHANNEL_NAME in telethon_link_resolver.py from @PlugLeaks to integer User ID 8082432203 based on user request.</summary>
+    <summary><strong>2026-05-26 01:53 - python-scripts</strong> <span class="kind">code-change</span> - Changed target CHANNEL_NAME in telethon_link_resolver.py from @PlugLeaks to integer User ID 8082432203 based on user request.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8319,7 +8717,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 01:50 - python-zipper</strong> <span class="kind">general</span> - Instructed user to run telethon_link_resolver script to complete initial interactive authentication.</summary>
+    <summary><strong>2026-05-26 01:50 - python-scripts</strong> <span class="kind">general</span> - Instructed user to run telethon_link_resolver script to complete initial interactive authentication.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> general</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8334,7 +8732,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 01:47 - python-zipper</strong> <span class="kind">general</span> - Provided detailed step-by-step instructions on how to locate Telegram API ID and Hash.</summary>
+    <summary><strong>2026-05-26 01:47 - python-scripts</strong> <span class="kind">general</span> - Provided detailed step-by-step instructions on how to locate Telegram API ID and Hash.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> general</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8345,7 +8743,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 01:42 - python-zipper</strong> <span class="kind">code-change</span> - Created telethon_link_resolver.py. Added Telethon library into .venv to scrape live messages via Telegram API directly instead of needing manual exports.</summary>
+    <summary><strong>2026-05-26 01:42 - python-scripts</strong> <span class="kind">code-change</span> - Created telethon_link_resolver.py. Added Telethon library into .venv to scrape live messages via Telegram API directly instead of needing manual exports.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8364,7 +8762,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 01:23 - python-zipper</strong> <span class="kind">code-change</span> - Created telegram_link_resolver.py to parse Telegram export result.json, resolve URL redirects via requests, and generated a PowerShell script to schedule the task daily.</summary>
+    <summary><strong>2026-05-26 01:23 - python-scripts</strong> <span class="kind">code-change</span> - Created telegram_link_resolver.py to parse Telegram export result.json, resolve URL redirects via requests, and generated a PowerShell script to schedule the task daily.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8384,7 +8782,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 00:28 - python-zipper</strong> <span class="kind">code-change</span> - Rewrote input_to_midi.py to implement a 20-loop generative transition engine mapping mouse Y to pitch and typing APM to tempo/arpeggiation, making keystrokes a melodic bonus.</summary>
+    <summary><strong>2026-05-26 00:28 - python-scripts</strong> <span class="kind">code-change</span> - Rewrote input_to_midi.py to implement a 20-loop generative transition engine mapping mouse Y to pitch and typing APM to tempo/arpeggiation, making keystrokes a melodic bonus.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8421,7 +8819,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-26 00:05 - python-zipper</strong> <span class="kind">code-change</span> - Installed dependencies in .venv, added benchmark code to track Ollama response time, and ran script in background.</summary>
+    <summary><strong>2026-05-26 00:05 - python-scripts</strong> <span class="kind">code-change</span> - Installed dependencies in .venv, added benchmark code to track Ollama response time, and ran script in background.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -8516,7 +8914,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-25 22:45 - python-zipper</strong> <span class="kind">code-change</span> - Added Ollama gemma4 integration to dynamically adjust MIDI scales based on typing and clicking speed in input_to_midi.py</summary>
+    <summary><strong>2026-05-25 22:45 - python-scripts</strong> <span class="kind">code-change</span> - Added Ollama gemma4 integration to dynamically adjust MIDI scales based on typing and clicking speed in input_to_midi.py</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -16992,7 +17390,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-05-12 07:21 - vaultwares-studio</strong> <span class="kind">code-change</span> - Reverted COLMAP to v3.9.1 with CUDA support and modified pipeline.py to prioritize COLMAP.bat so SiftExtraction.use_gpu runs correctly again.</summary>
+    <summary><strong>2026-05-12 07:21 - vaultwares-studio (formerly usd-playground)</strong> <span class="kind">code-change</span> - Reverted COLMAP to v3.9.1 with CUDA support and modified pipeline.py to prioritize COLMAP.bat so SiftExtraction.use_gpu runs correctly again.</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> GitHub Copilot</p>

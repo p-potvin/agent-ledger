@@ -1,0 +1,54 @@
+{
+  "id": "20261203-083700-153-vault-raggae-55264600",
+  "createdAt": "2026-12-03T13:37:00.1536908Z",
+  "createdAtLocal": "2026-12-03 08:37",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-lyrics-local-first\r\nTools used (this reply): Bash, PowerShell, Edit, Agent\r\nMCP servers accessed (this reply): Claude_Browser\r\nTime: 2026-12-03 08:37 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Agent"
+    ],
+    "mcpServersAccessed": "Claude_Browser"
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Thu 03 Dec 2026: merged raggae #189, vault-music #26/#27 (1.9.1), vault-qbit #5; restarted VaultMusic + gateway. Raggae PR #190 (0.45.0): lyrics local-first with LRCLIB API fallback, synced_lyrics kept, weekly dump refresh (runnable 74 Sun 01:15), music sync + lyrics weekly Sat; song covers via cover_for + GET /v1/music/cover + meta --covers (1,031 songs got art). vault-music PR #28 (1.10.0): tagging skips linked songs, covers via gateway, Catalog tab, Song Info close/outside click, player/sidebar/card polish. Posters-missing lists (1,223 movies, 911 series). Performer/studio pictures retried (6,288 kept). Pi shard rest (38,933 covers) running on ovh/laptop/greencloud; puller has ovh. Cover compression bench: AVIF q60 -53% SSIM 0.970.",
+  "commands": [
+    "gh pr merge",
+    "python -m app.pictures performers studios",
+    "python -m app.music.meta --covers --execute",
+    "tools/covers_remote.py on 3 hosts"
+  ],
+  "files": [
+    "app/music/index.py",
+    "app/music/catalog_lyrics.py",
+    "app/catalog/covers.py",
+    "src/services/metadata-service.js",
+    "desktop/renderer/style.css"
+  ],
+  "planPath": " ",
+  "contentHash": "55264600c5427e042a47e57077c4296d29773a6f3d9254d33e2e655ae88e27c6",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-lyrics-local-first",
+    "head": "91f7537",
+    "hasChanges": true
+  }
+}

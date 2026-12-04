@@ -1,0 +1,53 @@
+{
+  "id": "20261201-150738-206-vault-raggae-ce0f6807",
+  "createdAt": "2026-12-01T20:07:38.2065950Z",
+  "createdAtLocal": "2026-12-01 15:07",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, PowerShell, Claude_Browser, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 15:07 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Claude_Browser",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Merged plan PR #182. Dynamic pages step 1 (negatives): vault-raggae #183 (0.44.27) history kinds not_for_me/_clear/removed + target column, skips count only in generated content, removals -1, rejections() lifted by later play, filters pages, GET /v1/history/not-for-me; 532 tests pass. vault-music #21 (1.8.0/desktop 0.7.0): Not for me in song/album/artist/release menus, discreet rate-limited skip prompt + settings toggle, web app sends history (verified in browser vs throwaway server 8799 with dummy gateway), relay route + swagger + AGENTS.",
+  "commands": [
+    "pytest -q",
+    "npm test",
+    "browser test on :8799"
+  ],
+  "files": [
+    "app/history.py",
+    "app/music/taste.py",
+    "app/main.py",
+    "vault-music/desktop/renderer/js/notforme.js",
+    "vault-music/src/public/app.js"
+  ],
+  "planPath": "",
+  "contentHash": "ce0f680728d4138683e2233491f5825574adcf760277b996d63e1cd9f5b0f434",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "f38056e",
+    "hasChanges": true
+  }
+}

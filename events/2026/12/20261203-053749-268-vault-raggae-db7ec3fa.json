@@ -1,0 +1,56 @@
+{
+  "id": "20261203-053749-268-vault-raggae-db7ec3fa",
+  "createdAt": "2026-12-03T10:37:49.2683190Z",
+  "createdAtLocal": "2026-12-03 05:37",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-lrclib-key-file\r\nTools used (this reply): Bash, PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-03 05:37 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Thu 03 Dec: PR #188 review fixed + merged, gateway restarted 0.44.35. qBittorrent crash cause traced; runnable 37 now guarded server (vault-qbit#5, tested). Lyrics: LRCLIB key file name bug fixed + dump fallback (#189), live backfill 3,691 synced. vault-music #26 (taskbar icons/star, Apple plays+favourites from Library.musicdb, shuffle dedupe, played songs in Up Next) and #27 (adopt dropped completed release, log finish errors, pipeline audit + triage plan). Image counts reported. Pi 5 unreachable on LAN.",
+  "commands": [
+    "POST /api/runnables/21/restart",
+    "PUT /api/runnables/37",
+    "python -m app.music.index --lyrics-only",
+    "gh pr merge 188"
+  ],
+  "files": [
+    "app/embed.py",
+    "app/serve.py",
+    "scripts/Start-Gateway.ps1",
+    "app/config.py",
+    "app/music/index.py",
+    "vault-qbit/scripts/Start-QbittorrentGuarded.ps1",
+    "vault-music/desktop/renderer/js/player.js",
+    "vault-music/docs/PLAN-20261203-PIPELINE-TRIAGE.md"
+  ],
+  "planPath": "vault-music/docs/PLAN-20261203-PIPELINE-TRIAGE.md",
+  "contentHash": "db7ec3fa51eaacdda28dc4f1b49c49941f8674b2a8a55c161027c02b2782fbf9",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-lrclib-key-file",
+    "head": "14033c5",
+    "hasChanges": true
+  }
+}

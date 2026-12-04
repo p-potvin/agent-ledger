@@ -1,0 +1,51 @@
+{
+  "id": "20261201-155346-714-vault-raggae-a487cdbd",
+  "createdAt": "2026-12-01T20:53:46.7144753Z",
+  "createdAtLocal": "2026-12-01 15:53",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-01 15:53 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Merged vault-raggae #183 + vault-music #21 (fixed their review comments: MBID-only marks, web queue race, artist-card group, missing-song toggle, play reset, row favourites; merge conflict with #20), deployed via runnables 21/35, restarted desktop. Step 2 PR #184 (0.44.28): taste_prior (catalog genre/decade shares, LRCLIB lyrics languages for 6.08M texts via new language --catalog, runnable 71 one-off + weekly Taste Prior runnable 72), anti-taste unknown x (1-known), known = log1p(raw plays)/log1p(300) per operator (classical 551 plays -> known), compound/sub-genre rules, comfort_axes, sound blend, taste anti CLI. 537 tests pass.",
+  "commands": [
+    "python -m app.music.language --catalog",
+    "python -m app.music.taste_prior build",
+    "pytest -q"
+  ],
+  "files": [
+    "app/music/taste_prior.py",
+    "app/music/taste.py",
+    "app/music/language.py",
+    "scripts/Build-TastePrior.ps1"
+  ],
+  "planPath": "",
+  "contentHash": "a487cdbdac81266405f2aa3ef5678d49750bfe8717f465b9de4416d99eb80b9e",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "ffaf1c0",
+    "hasChanges": true
+  }
+}

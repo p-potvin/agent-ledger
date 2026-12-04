@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261202-233605-162-vault-music-349129ce",
+    "createdAt":  "2026-12-03T04:36:05.1624022Z",
+    "createdAtLocal":  "2026-12-02 23:36",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: vm-requests-metadata-stop\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-02 23:36 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+    "summary":  "Diagnosed torrents sitting stopped: track requests were added stopped for file selection, and a stopped magnet never fetches metadata in qBittorrent 5 (stoppedDL, size -1), so the service waited 2 min then started the whole album. PR #24 (1.8.2): add with stopCondition=MetadataReceived, trim then start, late file lists trimmed by the poll; tests pass.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "349129ce19015770b32c22c389828022fc2281812c58c9faf8b4e7790c23035d",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+                "branch":  "vm-requests-metadata-stop",
+                "head":  "c846f5f",
+                "hasChanges":  true
+            }
+}

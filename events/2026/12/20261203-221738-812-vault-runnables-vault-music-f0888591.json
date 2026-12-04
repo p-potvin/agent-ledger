@@ -1,0 +1,56 @@
+{
+  "id": "20261203-221738-812-vault-runnables-vault-music-f0888591",
+  "createdAt": "2026-12-04T03:17:38.8123286Z",
+  "createdAtLocal": "2026-12-03 22:17",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-runnables, vault-music",
+  "kind": "code-change,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows PC)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: desktop-installer-search-wave\r\nTools used (this reply): Bash, PowerShell, Write, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-03 22:17 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows PC",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "vault-runnables PR #6 (0.4.0): Ports hides OS/common listeners, maps listeners to runnables by job PIDs, command line column + modal; Scheduled greys disabled; Statistics date axis, instant tooltip, failures paged 30 with infinite scroll, collapsible sections. Runner not restarted (cover jobs 70/75 running). vault-music PR #30 (1.12.0 / desktop 0.12.0): NSIS installer via electron-builder with AppUserModelId + single instance, rounded icons, batch Song Info, sidebar search (library/catalog x words/meaning/hybrid, new /api/v1/search relays + test), layered spline wave meter, Song Info backdrop click fix. Verified with Playwright on Electron via a test profile and local proxy; library-search suite fails on main too.",
+  "commands": [
+    "npm run dist",
+    "npm test",
+    "gh pr create"
+  ],
+  "files": [
+    "vault-runnables/runner/src/api.ts",
+    "vault-runnables/runner/src/ports.ts",
+    "vault-runnables/ui/src/pages/Statistics.tsx",
+    "vault-music/desktop/package.json",
+    "vault-music/desktop/renderer/js/search.js",
+    "vault-music/desktop/renderer/js/songinfo.js",
+    "vault-music/desktop/renderer/js/tracks.js",
+    "vault-music/src/routes/search.js"
+  ],
+  "planPath": "",
+  "contentHash": "f0888591c8d32581e8896e5847426f94b3a4419b324b7bf853e0cf817a490ddf",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "desktop-installer-search-wave",
+    "head": "0fa844f",
+    "hasChanges": true
+  }
+}
