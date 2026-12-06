@@ -139,9 +139,8 @@ def main() -> int:
         if not batch:
             return
         if args.dry_run:
+            # never touch the checkpoint here: a dry run marking events done made the next real run skip them
             print(f"  [dry] would POST {len(batch)} events ({batch_paths[0]} .. {batch_paths[-1]})")
-            for rel in batch_paths:
-                done.add(rel)
             batch.clear()
             batch_paths.clear()
             return
@@ -182,7 +181,8 @@ def main() -> int:
         if len(batch) >= args.batch_size:
             flush()
     flush()
-    _save_checkpoint(done)
+    if not args.dry_run:
+        _save_checkpoint(done)
 
     print(
         f"\nDone. received={totals['received']} inserted={totals['inserted']}"

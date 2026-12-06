@@ -163,13 +163,15 @@ function Publish-AgentLedgerEventToApi {
     if ($apiKey) { $headers['x-api-key'] = $apiKey }
 
     try {
+        # Windows PowerShell 5.1 sends a string body as ISO-8859-1: any non-ASCII character (an em dash, "§")
+        # then reaches the API as invalid UTF-8 and the event is refused with 400. Send UTF-8 bytes.
         $body = $Event | ConvertTo-Json -Depth 20 -Compress
         Invoke-RestMethod `
             -Method Post `
             -Uri "$apiBase/api/ledger/agent/events" `
             -Headers $headers `
-            -ContentType 'application/json' `
-            -Body $body `
+            -ContentType 'application/json; charset=utf-8' `
+            -Body ([System.Text.Encoding]::UTF8.GetBytes($body)) `
             -TimeoutSec 8 `
             -ErrorAction Stop | Out-Null
     }

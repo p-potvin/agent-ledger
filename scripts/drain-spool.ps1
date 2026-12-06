@@ -68,13 +68,14 @@ foreach ($file in $files) {
         $totalBatches++
         try {
             $headers = @{
-                "Content-Type" = "application/json"
+                "Content-Type" = "application/json; charset=utf-8"
                 "User-Agent"   = "agent-ledger-spool-drain/1"
             }
             if ($apiKey) { $headers["x-api-key"] = $apiKey }
 
             $response = Invoke-RestMethod -Uri "$apiUrl/api/telemetry/input/batches" `
-                -Method Post -Body $body -Headers $headers -ContentType "application/json" `
+                -Method Post -Body ([System.Text.Encoding]::UTF8.GetBytes($body)) -Headers $headers `
+                -ContentType "application/json; charset=utf-8" `
                 -TimeoutSec 10 -ErrorAction Stop
             $fileSent++
             $totalSent++
