@@ -1,0 +1,44 @@
+{
+  "id": "20260808-163351-356-vaultwares-identity-manager-a3548495",
+  "createdAt": "2026-08-08T20:33:51.3568656Z",
+  "createdAtLocal": "2026-08-08 16:33",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "handoff",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 16:33 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "summary": "Icons: replaced placeholder art with the real VaultWares mark from vault-warden/assets. Root cause of the grey iOS Home Screen tile was alpha in apple-touch-icon (not a 404 as first diagnosed); all icons now 24bpp opaque. Added build-icons.ps1 rendering apple-touch/PWA any+maskable/favicon.ico/extension 16-48-128 from committed 1024px masters. Fixed manifest declaring an unpadded icon as maskable, and added the missing /favicon.ico. PR #10 open+approved but BLOCKED: protect-main ruleset requires signed commits and ours are unsigned. Also added /v1/whoami to vault-warden (merged, deployed) for iOS Password AutoFill association. Created the signed GitHub push webhook on vault-warden (hook 662665467, ping 200 OK). FINDING: vw-backup.sh rsyncs a live postgres-data directory with no pg_dump - the vault DB backup is likely not restorable.",
+  "commands": [
+    "gh pr create --base main (PR #10)",
+    "pwsh public/icons/build-icons.ps1",
+    "npm run build:pwa",
+    "/var/www/deploy-scripts/deploy-vault-warden.sh",
+    "gh api repos/p-potvin/vault-warden/hooks --method POST"
+  ],
+  "files": [
+    "public/icons/build-icons.ps1",
+    "public/icons/source/vault-warden.png",
+    "src/mobile/index.html",
+    "public/pwa/manifest.webmanifest",
+    "vault_warden/app.py"
+  ],
+  "planPath": "",
+  "contentHash": "a3548495549467caa48b3a9e46973056b413c497c1f85b3488581161b6829e60",
+  "git": null
+}

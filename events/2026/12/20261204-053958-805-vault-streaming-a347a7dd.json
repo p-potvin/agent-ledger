@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-053958-805-vault-streaming-a347a7dd",
+    "createdAt":  "2026-12-04T10:39:58.8054951Z",
+    "createdAtLocal":  "2026-12-04 05:39",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-streaming  Branch: fix/castlabs-electron-mirror\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 05:39 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-streaming",
+    "summary":  "PC: vault-central reset to origin/main. Conductor resident-model audit (upscale caches models until governor eviction; asr unload stops the shared nemo-speech server). Laptop builds: installed rustup + Windows 11 SDK 10.0.26100 (Build Tools lacked it); built vault-raggae anything/catalog/raggae-files/raggae-read (release), vault-explorer and vault-streaming unpacked (pnpm), vault-music. PRs: vault-music#32 (Express 5 route syntax, server crashed at startup), vault-streaming#43 (castlabs mirror vv404).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "a347a7dd2e9af3be1012bf38a50a52ae7777b22ca6acd190b561f629301cb80c",
+    "git":  {
+                "repo":  "vault-streaming",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-streaming",
+                "branch":  "fix/castlabs-electron-mirror",
+                "head":  "57675a9",
+                "hasChanges":  false
+            }
+}

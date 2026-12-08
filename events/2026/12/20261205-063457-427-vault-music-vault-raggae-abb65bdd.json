@@ -1,0 +1,50 @@
+{
+  "id": "20261205-063457-427-vault-music-vault-raggae-abb65bdd",
+  "createdAt": "2026-12-05T11:34:57.4273887Z",
+  "createdAtLocal": "2026-12-05 06:34",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music + vault-raggae",
+  "kind": "code-change,plan,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, PowerShell, Write, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-05 06:34 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "Reranker default off (vault-raggae #203, 0.50.1, merged; gateway restarted, rerank=False by default). Investigation for the operator's vault-music list: qBittorrent 141 torrents (68 complete sitting, 44 stalledDL, 21 metaDL, 8 forcedDL), .downloads 523 entries, .incomplete 40 (3.2 GB); extras deleted by request-service.splitFiles; no audio vocals detection (sung from synced lyrics, instrumental only from LRCLIB) -> proposal: CLAP zero-shot on stored windows; case matching not in norm()/FTS, needs a trace. Plan written: vault-music docs/PLAN-20261205-CATALOG-MATCHING.md, PR #35 (7 phases + suggestions on the Gemini search-syntax plan). Local LRCLIB share done (3,090/90,382 found); remote shares ~30-35 h left.",
+  "commands": [
+    "gh pr merge 203",
+    "GET /api/v1/downloads/queue",
+    "gh pr create vault-music#35"
+  ],
+  "files": [
+    "docs/PLAN-20261205-CATALOG-MATCHING.md",
+    "app/config.py"
+  ],
+  "planPath": "",
+  "contentHash": "abb65bdd10d97a890e2cbdb1987b850b9cc89afa114310eba2a9f6d94262570a",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "f10d530",
+    "hasChanges": false
+  }
+}

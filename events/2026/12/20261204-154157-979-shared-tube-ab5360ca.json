@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-154157-979-shared-tube-ab5360ca",
+    "createdAt":  "2026-12-04T20:41:57.9790254Z",
+    "createdAtLocal":  "2026-12-04 15:41",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 15:41 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "vaultwares-api (uncommitted, branch promking-embedding-coverage): fetcher now matches every imported video to the scene catalog (was only when a term bucket was empty); removed shadowing second fetch_tpdb_tags (took first hit unscored); new scored matcher (title + performer/studio/duration evidence, ties refused, no not-found cache); scene terms only fill empty buckets; duplicate imports (scene already on another active video) logged and counted; batch merge now moves vault_raggae_scenes links to the primary. tests/test_promking_scene_match.py added; 24 tests pass on PC. Checked TPDB: key shared across all VPN exits (429s are per key); keyless requests get a Cloudflare 403. Preview pipeline audited: everything since Oct cached, queue empty; noted no retry backoff, worker stdout discarded, hard-coded DB password fallback in watchdog.ts.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "ab5360ca1d78d3d0b2e93690af92afa703dd880bd9111958a1b67291e4be71f2",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "24dcff7",
+                "hasChanges":  true
+            }
+}

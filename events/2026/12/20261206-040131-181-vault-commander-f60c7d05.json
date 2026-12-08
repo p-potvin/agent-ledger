@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-040131-181-vault-commander-f60c7d05",
+    "createdAt":  "2026-12-06T09:01:31.1818683Z",
+    "createdAtLocal":  "2026-12-06 04:01",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-commander",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini 4 Neon (Medium)\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-commander  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 04:01 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini 4 Neon (Medium)",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-commander",
+    "summary":  "Diagnosed better-subtitles / nemo-speech.exe startup failure: Data error (cyclic redundancy check) caused by bad blocks on D: (Disk 0, WDC WDS100T2G0A-00JH30) while reading parakeet-tdt-0.6b-v3.q8_0.gguf via AppData\\Local\\NeMoSpeech junction; not a code regression.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "f60c7d055c5016bbf4c8d5dcefbccd1dd5b47d9fd741b8e3fa7981ce0a167e4e",
+    "git":  {
+                "repo":  "vault-commander",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-commander",
+                "branch":  "main",
+                "head":  "d31b298",
+                "hasChanges":  false
+            }
+}

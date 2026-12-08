@@ -1,0 +1,56 @@
+{
+  "id": "20260807-152214-249-vault-tv-a500bcd2",
+  "createdAt": "2026-08-07T19:22:14.2490588Z",
+  "createdAtLocal": "2026-08-07 15:22",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "handoff",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: fix/tv-navigation-and-cam-filtering\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 15:22 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Branch fix/tv-navigation-and-cam-filtering has 3 unpushed commits and a clean working tree; NOT pushed, no PR yet, and the full suite has not been re-run since the other agent's commit. Commits: 75dff75 (mine) fixes three defects found testing on the onn 4K box. (1) TvKeyboard called preventDefault on every arrow key including ones that moved nothing, so at column 0 Shell.handleContentLeft saw an already-handled key and the nav rail was unreachable; search was a dead end. Now the keyboard only consumes keys it uses. (2) MainActivity.onKeyDown mapped KEYCODE_BACK to Escape then always fell through to super.onKeyDown, which finishes the Activity, so every in-app back press closed the app. Activity now consumes BACK while the web app reports somewhere to go, via VaultBridge.setBackConsumed; App reports a poppable route and Shell reports focus in the content zone, host sees the union; flag defaults false so behaviour degrades to the old path. (3) cometClient selected with ranked.find(streamUrl), so the best playable candidate won regardless of score and a cached cam played; added isRejectedForAutoPlay as a hard gate at selection, raised the bad-release penalty to vault-streaming's -100000 unplayable tier (at -10000 it was exactly cancelled by the +10000 cache bonus), and widened the regex to glued spellings HQCAM/CAMHD/HDCAMRIP that bare \\\\bcam\\\\b cannot match. Rejected sources are not removed: NoAcceptableSourceError carries them and DetailsScreen offers a picker, choosing one re-resolves with an explicit sourceId that bypasses the gate. Regex widening diverges from vault-streaming BAD_RELEASE_RE and should be ported back. Then 0fb5bf2 committed my in-progress App back fallback: device testing showed BACK consumed",
+  "commands": [
+    "git log --oneline origin/main..HEAD",
+    "pnpm typecheck",
+    "pnpm test",
+    "pwsh -File scripts/build-android.ps1 -Configuration debug",
+    "adb -s 10.0.0.176:5555 install -r app-debug.apk",
+    "adb shell input keyevent 4"
+  ],
+  "files": [
+    "src/components/TvKeyboard.tsx",
+    "src/components/Shell.tsx",
+    "src/app/App.tsx",
+    "src/app/nativeBack.ts",
+    "android/app/src/main/java/app/vaultwares/tv/MainActivity.kt",
+    "android/app/src/main/java/app/vaultwares/tv/bridge/VaultBridge.kt",
+    "src/streaming/ranking.ts",
+    "src/api/cometClient.ts",
+    "src/api/playbackErrors.ts",
+    "src/features/details/DetailsScreen.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "a500bcd26560cf8c6f374b2739f984058e90335770e472c62af2f4cbecf7072e",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "fix/tv-navigation-and-cam-filtering",
+    "head": "d7bb9ae",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "20260808-193940-186-vault-tv-da6c7dc5",
+  "createdAt": "2026-08-08T23:39:40.1860864Z",
+  "createdAtLocal": "2026-08-08 19:39",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-scroll-viewport\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 19:39 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Fixed the Real-Debrid 'provider not available' error properly, by porting vault-streaming's pre-playback size probe. Cause: RD retired instantAvailability, so a provider can report a torrent as cached, Comet returns a url, and hitting that url serves a few-MB placeholder clip. It is a valid video that decodes fine and raises no player error, so only its length exposes it. My earlier runtime guard caught it but only after it started playing, meaning the user still watched the advert before the swap. Now the resolved stream is size-probed before being committed to, and a placeholder-sized result walks to the next ranked source, so nothing plays until a source proves it is the feature. Critical implementation details taken from vault-streaming src/realdebrid/stream.js: the probe MUST be a GET with Range bytes=0-1 and NOT a HEAD, because Comet's proxy route only serves GET and answers HEAD with 405, so a HEAD probe would reject every stream; a 206 carries the total in Content-Range while a 200 means the range was ignored and Content-Length is the whole file; an unknown size never blocks playback; threshold is 50 MB; bounded to 5 attempts. An explicitly picked source is probed too but a placeholder there is reported rather than silently swapped, since it is broken rather than low quality and the user chose it. When every source probes as placeholder the list is handed back for manual choice instead of dead-ending. The runtime guard stays as backstop. 210 tests pass, was 206, 4 new including one where the fetch mock distinguishes the ranged",
+  "commands": [
+    "pnpm test",
+    "git push origin feat/tv-scroll-viewport"
+  ],
+  "files": [
+    "src/api/cometClient.ts",
+    "tests/comet-source-gate.test.ts",
+    "src/features/player/PlayerScreen.tsx",
+    "src/styles/tv.css"
+  ],
+  "planPath": "",
+  "contentHash": "da6c7dc5eb5d1eb42a32e95db7695a0664fa2ddd0d726a1b001986f1384d750d",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-scroll-viewport",
+    "head": "175dbbb",
+    "hasChanges": false
+  }
+}

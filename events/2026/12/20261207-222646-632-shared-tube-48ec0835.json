@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261207-222646-632-shared-tube-48ec0835",
+    "createdAt":  "2026-12-08T03:26:46.6323644Z",
+    "createdAtLocal":  "2026-12-07 22:26",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 22:26 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Tube Lab v0.1.9-v0.1.10: removed the old media-manager integration (modules, CLI commands, UI), Duplicates page now reads the runnables duplicate scan read-only, all three galleries in Identities, favicon by the wordmark, library previews from sidecars only. Wrote the cross-app Taste Profile template v1 (vaultwares-docs, one SQLite history per app). vault-explorer and vault-streaming: taste history capture (events, per-playback rollups, explicit marks, legacy import) on local branches feat/taste-history, not pushed. Tube Lab For you now reads vault-explorer\u0027s watch history with the template weights.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "48ec083567a1db60cfd73c61a6f6ef9f634735a70d03c5f42b7d3f32c7ca83d8",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "8b44e94",
+                "hasChanges":  false
+            }
+}

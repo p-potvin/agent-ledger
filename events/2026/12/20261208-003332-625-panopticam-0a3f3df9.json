@@ -1,0 +1,52 @@
+{
+  "id": "20261208-003332-625-panopticam-0a3f3df9",
+  "createdAt": "2026-12-08T05:33:32.6259945Z",
+  "createdAtLocal": "2026-12-08 00:33",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 workstation (Clopeux-Desktop), local + tailnet)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 00:33 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (Clopeux-Desktop), local + tailnet",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "08 Dec 2026 operator round. D: failed: PC worker defaults (archive queue, backups, moments) moved to F:\\D_backup\\panopticam-*, NudeNet default to %LOCALAPPDATA%; onlyfans.py default URL commit (operator's change, correct); .gitignore *.bak-*. Found PC worker + Nemo runnables disabled since 6 Dec; models behind junctions to D: (insightface antelopev2, NeMoSpeech, silero, HF cache) listed for operator. VPS: Panopticam box busy (load 4.5, 2.4 GB avail, 12 GB disk); vps-ovhcloud has room for qa_runner with 1 instance. Reads: 0 restarts since v0.76.2, audience 48 passes 6 failed, edit v3 0 vetoes (by design). Memory audit: face_reads now pruned (v0.76.3, deployed). Note: one recursive listing followed a junction into D: (names only). Last HANDOFF commit local, not pushed.",
+  "commands": [
+    "ssh ubuntu@100.105.177.10 status/heap reads",
+    "ssh ubuntu@100.67.25.118 resource read",
+    "git push origin main"
+  ],
+  "files": [
+    "vision/worker.py",
+    "vision/ingest.py",
+    "backend/src/panopticam/vision.py",
+    "docs/STATE.md",
+    "docs/HANDOFF.md",
+    "docs/FOLDERS.md"
+  ],
+  "planPath": "",
+  "contentHash": "0a3f3df9f0c550049057ca4b5576831ffdaaf536133117746e76b190ca6aed4e",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "ba37db9",
+    "hasChanges": false
+  }
+}

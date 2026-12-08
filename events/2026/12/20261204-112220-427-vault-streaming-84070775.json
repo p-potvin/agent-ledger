@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-112220-427-vault-streaming-84070775",
+    "createdAt":  "2026-12-04T16:22:20.4271258Z",
+    "createdAtLocal":  "2026-12-04 11:22",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-streaming  Branch: feat/trailers-played-from-pc\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 11:22 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-streaming",
+    "summary":  "Trailers downloaded by the PC: vault-raggae#201 v0.50.0 (POST /v1/trailers/{id}/download via yt-dlp into TRAILER_DIR, per-id lock, 2 slots, 1-day failure memory; /v1/music/tracks one row per file via normcase - 17 same-path double vw_ids in .downloads), vault-streaming#46 v2.18.0 (non-PC devices ask the PC and embed its /v1/trailers URL, no local copy). Comet/RD left unchanged per operator. Read OVH comet env flags (one secret value leaked into local tool output only).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "84070775b12f7f58539b1c09fa279a39889155ac272007a0a17b4a3d1b2c11c5",
+    "git":  {
+                "repo":  "vault-streaming",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-streaming",
+                "branch":  "feat/trailers-played-from-pc",
+                "head":  "0f3c545",
+                "hasChanges":  false
+            }
+}

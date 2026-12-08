@@ -1,0 +1,52 @@
+{
+  "id": "20260808-134444-651-vault-tv-096981dd",
+  "createdAt": "2026-08-08T17:44:44.6519636Z",
+  "createdAtLocal": "2026-08-08 13:44",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-scroll-viewport\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 13:44 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Landed items 1 and 2 of the four-item backlog on feat/tv-scroll-viewport. Item 1, player dead-end: root cause is two players on Android. PlayerScreen mounts a WebView video element then picks AndroidPlaybackAdapter which hands the stream to native PlayerActivity launched as a separate Activity on top, leaving the web player mounted underneath and never loading. PlayerActivity emitted playerState, playerError and playerExit the whole time and nothing on the web side listened, so BACK from native uncovered a dead grey web player, isImplausibleRuntime read duration off the unloaded video element and never fired (which is why Real-Debrid 'provider unavailable' 8-second clips reached the user as a dead end, they are genuine playable videos that trip no error path and only runtime gives them away), and reportProgress found duration 0 and returned early so nothing was ever reported on TV. Subscribed to all three events; playerState drives progress/completion/runtime guard, playerError falls back, playerExit leaves the route. Rejecting a source mid-playback also needed a real stop: BridgeEventBus is native-to-web only so VaultBridge.stopPlayback could announce but never perform a stop and the 8s clip kept playing over the error, so PlayerActivity now exposes finishCurrent() and stopPlayback calls it. Video element stays mounted but hidden on native so the adapter keeps a load target; web overlay replaced by a small status surface; strings bilingual. Item 2, spatial navigation: arrows only moved where a screen handled them (browsers move focus on Tab, never arrows) and handlers that did exist walked the DOM in document order, unrelated to on-screen position. Added src/app/spatialNavigation.ts, a geometric",
+  "commands": [
+    "pnpm typecheck",
+    "pnpm test",
+    "gradlew assembleDebug",
+    "adb uninstall app.vaultwares.tv",
+    "adb install app-debug.apk",
+    "adb shell uiautomator dump"
+  ],
+  "files": [
+    "src/features/player/PlayerScreen.tsx",
+    "android/app/src/main/java/app/vaultwares/tv/PlayerActivity.kt",
+    "android/app/src/main/java/app/vaultwares/tv/bridge/VaultBridge.kt",
+    "src/app/spatialNavigation.ts",
+    "tests/player-native-events.test.tsx",
+    "tests/spatial-navigation.test.ts"
+  ],
+  "planPath": "",
+  "contentHash": "096981ddadbb3faadb3d1fdb052a46bc31451b48a5d90c1b1cc6bce8b7eb0e8c",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-scroll-viewport",
+    "head": "6edf362",
+    "hasChanges": false
+  }
+}

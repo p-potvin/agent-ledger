@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261205-212534-716-shared-tube-48a6815c",
+    "createdAt":  "2026-12-06T02:25:34.7162811Z",
+    "createdAtLocal":  "2026-12-05 21:25",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-05 21:25 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Promking: vector backfill finished (93,495 videos, 19,835 pornstars). Known-item eval: rerank still +10-12 pts top-10, kept on by default. Shipped search-click logging (vaultwares-api v0.1.47 c1deefd: POST /analytics/search/click + lazy search_clicks table; shared-tube v0.3.79 15aa84d: SearchClickTracker on all search pages, drizzle 0017), verified live with one real click. Added scripts/vision/tag_vocab.py (339 labels, age/ethnicity/story/meta tags excluded), scripts/eval-ai-search.py, and rewrote docs/video-understanding-plan.md around the existing vision lab (EG2 beats SigLIP, 23k tube EG2 vectors, ~78k to go). Cleaned OVH /tmp scratch files.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "48a6815cb76baee2c5e697c62192e3aff90c399504a54d06d15e0532f6f02ba9",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "15aa84d",
+                "hasChanges":  false
+            }
+}

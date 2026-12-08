@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-021228-229-vault-music-4f72ffc2",
+    "createdAt":  "2026-12-06T07:12:28.2290094Z",
+    "createdAtLocal":  "2026-12-06 02:12",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 02:12 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "Song-version plan PR #41 merged with operator notes and the to-do after Catalog Matching (annotated review kept in docs/reviews). Catalog Matching phase 1: vault-raggae 0.53.0 (#209, POST /v1/music/lyrics/check, broken pyproject version fixed, gateway restarted) and vault-music 1.17.0 / desktop 0.13.0 (#42: catalog-jobs.js, routes/catalog.js SSE, pipeline-record.js sidecar block, MetadataService.writeAlbum, Catalog Matching tab with 6 buttons and live log; compression moved from Downloads). Deployed on PC (runnable 35 restarted), one-song tag job verified live.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "4f72ffc2ad2bf08f606bcf0db648b912519c565937a187ad255fb4a148cec9d5",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "main",
+                "head":  "562d801",
+                "hasChanges":  false
+            }
+}

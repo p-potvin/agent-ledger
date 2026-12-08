@@ -1,0 +1,51 @@
+{
+  "id": "20260807-102747-538-vault-tv-dd629ee1",
+  "createdAt": "2026-08-07T14:27:47.5381808Z",
+  "createdAtLocal": "2026-08-07 10:27",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 10:27 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "On-device test session on the onn 4K Streaming Box against main at 7a6f254. D-PAD menu navigation VERIFIED WORKING: sidebar DOWN Home to Search to Library to Following, lower boundary holds at Settings with no wrap or focus loss, UP traverses back and holds at Home, RIGHT crosses from rail into the content grid, the grid is a 4-wide wrapping grid where 4x RIGHT moves item 1 to item 5 on row 2 with correct auto-scroll, and LEFT walks back and returns focus to the rail with the view scrolling to top. Active-route fill and focus ring are correctly distinct. Playback VERIFIED WORKING by the user watching it: real movie, English audio. Instrumented evidence: ExoPlayerImpl AndroidXMedia3/1.4.1 init, c2.amlogic.avc.decoder video plus c2.android.aac.decoder audio created, AudioTrack piid:4103 pid 4460 started 44100 Hz stereo, ran about 3 minutes until the user pressed back. IMPORTANT METHOD NOTE for future agents: screencap returns an all-black frame during playback on this Amlogic box because video renders on a hardware overlay plane, so a black screenshot is NOT evidence of failure; judge by decoder creation, AudioTrack state and elapsed duration instead. Also do not treat receiving a video as success, the Real-Debrid error clip is about 8 seconds, so compare against the TMDB runtime shown on the details screen, 145 min for the title tested. THREE DEFECTS FOUND. 1) Search on-screen keyboard traps focus: src/components/TvKeyboard.tsx handleKeyDown calls event.preventDefault() unconditionally in the left branch, then clamps with Math.max(0, c-1), so at column 0 nothing moves but the event is already marked handled; Shell.handleContentLeft bails on",
+  "commands": [
+    "adb shell input keyevent 19/20/21/22/23/4",
+    "adb exec-out screencap -p",
+    "adb shell dumpsys audio",
+    "adb shell dumpsys media_session",
+    "adb shell dumpsys activity activities",
+    "adb logcat -d -s VaultTV-Web"
+  ],
+  "files": [
+    "src/components/TvKeyboard.tsx",
+    "src/components/Shell.tsx",
+    "android/app/src/main/java/app/vaultwares/tv/MainActivity.kt",
+    "src/streaming/ranking.ts",
+    "src/api/cometClient.ts"
+  ],
+  "planPath": "",
+  "contentHash": "dd629ee166d721e2aa72ed5f3fbb9828ee9418f7424c09ce6d5e80c79f833a50",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "main",
+    "head": "7a6f254",
+    "hasChanges": false
+  }
+}

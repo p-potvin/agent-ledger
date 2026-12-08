@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-064419-740-vault-music-203504de",
+    "createdAt":  "2026-12-04T11:44:19.7404865Z",
+    "createdAtLocal":  "2026-12-04 06:44",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 06:44 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "Merged python-zipper#25, vault-raggae#198, vault-explorer#75, vault-streaming#44 (vault-central#57 and identity-manager#18 blocked by rulesets: code-owner approval after last push; identity-manager also linear history + signed commits). identity-manager PR bumped to 2.2.0. Playback test on laptop: vault-streaming catalog search OK over tailnet, Comet returned 788 sources for Inception but Real-Debrid reports no active subscription (same comet_config on PC), trailer cache defaults to G:, YouTube embed error 152-4, raggae POST /v1/moments/stream/resume 403. vault-music (on fix branch #32): UI loads, 0 tracks, play does nothing, footer hardcodes 100.71.101.21.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "203504ded9011e836e14b3f447ba283d5f6885beb159fddc32ea27e7730ede3a",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "main",
+                "head":  "debce5c",
+                "hasChanges":  false
+            }
+}

@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-125055-396-shared-tube-f45cd580",
+    "createdAt":  "2026-12-04T17:50:55.3967719Z",
+    "createdAtLocal":  "2026-12-04 12:50",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 12:50 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Prom-King embedding audit (Fri, 04 Dec 2026). Findings: vault-raggae promking index has 3,128 of 94,435 active videos (backfill stopped 2026-12-02); video docs never included scene synopsis (export read \u0027description\u0027 but catalogue rows use \u0027details\u0027; 14,833 scene rows are double-encoded JSON strings skipped by isinstance(dict)); pornstars/studios not embedded at all and their descriptions are ~100% templated filler. Changes (uncommitted): vaultwares-api branch promking-embedding-coverage: ai/docs.py builders, ai/entities.py (/ai/export-entity-docs read-only paged w/ statement_timeout, /ai/entities/search), fixed /ai/export-docs, tests (20 pass on PC). vault-raggae PC worktree branch promking-entity-vectors: app/promking/entities.py (entity_vectors table + exact search), enrich.py (StashDB/TPDB profile lines from vw-scenes.db read-only), routes /v1/promking/entities/{upsert,search,delete}, tests (4 pass). shared-tube: backfill script --kind=videos|pornstar|studio|all, scripts/bench-ai-rerank.py (392 sequential req), docs. Not deployed; backfill and benchmark not run (need approval).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "f45cd5803661f9c9639782eadb170878f266a2a91b90fa633414e0e748a630af",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "24dcff7",
+                "hasChanges":  true
+            }
+}

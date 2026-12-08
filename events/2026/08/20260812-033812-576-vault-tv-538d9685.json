@@ -1,0 +1,51 @@
+{
+  "id": "20260812-033812-576-vault-tv-538d9685",
+  "createdAt": "2026-08-12T07:38:12.5764299Z",
+  "createdAtLocal": "2026-08-12 03:38",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-navigation-rework\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-12 03:38 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Wed, 12 Aug 2026. Second device pass on feat/tv-navigation-rework (commit 817a63a, PR #13). BLOCKER FOUND, not our code: the TV's WebView cannot resolve DNS. dumpsys connectivity shows the Tailscale VPN network tun0 with DnsAddresses 100.100.100.100 (MagicDNS) only, Domains tail1764b8.ts.net, Uids {0-99999} so every app is forced onto it, and a route table containing only tailnet /32s with no default route. The adb shell (unbound) resolves api.themoviedb.org fine and pings 8.8.8.8 and comet 100.67.25.118 fine, but the app gets ERR_NAME_NOT_RESOLVED for every TMDB call and renders a black screen. This also explains 'nothing plays': resolvePlayback needs TMDB for the IMDb id before it ever reaches Comet. Fix is on the tailnet side (admin console DNS > Nameservers > Override local DNS needs a working global nameserver, or off). User notified; playback and the black screen remain UNVERIFIED until DNS is restored. THREE CODE FIXES SHIPPED: (1) bridgeKeyDispatcher now de-duplicates keys delivered twice - MainActivity forwards over the bridge while Activity.onKeyDown only fires for keys the WebView declined, so a declined press produced both a native and a synthetic event, moving focus two cards and resolving playback twice; guard is a document capture listener matching only cross-source pairs within 30ms so held-key repeats still pass. (2) spatialNavigation.resolveEntry makes a vertical move into another [data-card-collection] land on that collection's roving tab stop instead of the geometrically nearest card, fixing 'going up jumps to the top of the previous section'; movement inside one collection stays geometric so grid columns still work. (3) Home rows now fit two complete sections in",
+  "commands": [
+    "adb -s 10.0.0.176:5555 shell dumpsys connectivity",
+    "adb shell ping -c 2 api.themoviedb.org",
+    "npx vitest run",
+    "gradlew.bat assembleDebug",
+    "adb install -r app-debug.apk"
+  ],
+  "files": [
+    "src/app/bridgeKeyDispatcher.ts",
+    "src/app/spatialNavigation.ts",
+    "src/components/MediaRow.tsx",
+    "src/components/MediaCard.tsx",
+    "src/styles/tv.css",
+    "src/api/trailerClient.ts"
+  ],
+  "planPath": "",
+  "contentHash": "538d9685603f4a7dad9942cc58da90fac1bb37162b6120080c6b8844aca32049",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-navigation-rework",
+    "head": "817a63a",
+    "hasChanges": true
+  }
+}

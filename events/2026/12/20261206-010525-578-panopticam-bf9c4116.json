@@ -1,0 +1,53 @@
+{
+  "id": "20261206-010525-578-panopticam-bf9c4116",
+  "createdAt": "2026-12-06T06:05:25.5786308Z",
+  "createdAtLocal": "2026-12-06 01:05",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 workstation (Clopeux-Desktop), local + tailnet)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell, Monitor\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 01:05 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (Clopeux-Desktop), local + tailnet",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Monitor"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "Scheduled run 06 Dec 2026: found panopticam.service OOM-killed every ~9 min (617 restarts, 160 on 5 Dec, climbing since 26 Nov) while /api/status health stayed green. Cause: actions.auc built a yes x no matrix over 72k 'Toy buzzing' chat labels (~4.5 GB) in the fit child; the fallback refit in the server then killed the unit. v0.76.1: rank-based AUC, newest 6000 chat labels per side, dead fit child keeps head. Verified: refit on 12,103 labels in 48 s, AUC 0.784, RSS 2.0 GB, no restarts. v0.76.2: watchdog persists start times (data_dir/starts.json), warns at boot on 6+ starts/24h. Both deployed via push to main; 283 tests pass. STATE/HANDOFF updated.",
+  "commands": [
+    "ssh ubuntu@100.105.177.10 journalctl -u panopticam",
+    "uv run pytest",
+    "python deploy/bump.py patch",
+    "git push origin main"
+  ],
+  "files": [
+    "backend/src/panopticam/actions.py",
+    "backend/src/panopticam/health.py",
+    "backend/src/panopticam/app.py",
+    "docs/STATE.md",
+    "docs/HANDOFF.md"
+  ],
+  "planPath": "",
+  "contentHash": "bf9c41164951a47ec3c7edd1d4d7eb62c2d1da5de6f678c443cb583c3a2db77a",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "be2ecb4",
+    "hasChanges": true
+  }
+}

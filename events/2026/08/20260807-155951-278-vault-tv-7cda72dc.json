@@ -1,0 +1,51 @@
+{
+  "id": "20260807-155951-278-vault-tv-7cda72dc",
+  "createdAt": "2026-08-07T19:59:51.2780843Z",
+  "createdAtLocal": "2026-08-07 15:59",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-scroll-viewport\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 15:59 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Fixed the desktop-style scrolling on the TV client. Root cause was a single property: .tv-shell used min-height:100vh so the shell grew past the viewport when content exceeded it, meaning .tv-main never overflowed, its overflow:hidden auto was inert, and the document scrolled instead; nothing was pinned so the nav rail scrolled off the top with the content. Also confirmed there was no scrollIntoView anywhere in src/, so focus movement relied entirely on the browser's native minimal scroll which parks the focused card flush against the bottom edge. Fix makes the content pane the scrollport: .tv-shell takes a fixed height:100vh with min-height:0 on it and .tv-main so grid items can shrink below their content and actually overflow, body gets overflow:hidden since a TV has no pointer to drag a scrollbar, scrollbars are hidden on both panes and .tv-nav is capped so it cannot become a second scrollport. Added src/app/tvScroll.ts implementing TV-style anchored focus: one document-level focusin listener anchors the focused element at about 22 percent of pane height clamped 72-180px because posters are tall relative to the 576px-high layout viewport. It locates .tv-main itself so no screen opts in and no existing focus call site changes, deliberately chosen because the other agent is actively editing MediaGrid/Shell/TvKeyboard on fix/tv-navigation-and-cam-filtering and this avoids conflicts. scroll-behavior:smooth is set in CSS rather than per call so the browser's own focus scroll animates too instead of snapping ahead of the anchoring and showing two competing movements; scroll-padding-block keeps any native-first scroll roughly in agreement with the JS anchor; prefers-reduced-motion honoured. Geometry is a",
+  "commands": [
+    "git checkout -b feat/tv-scroll-viewport",
+    "pnpm typecheck",
+    "pnpm test",
+    "pwsh -File scripts/build-android.ps1 -Configuration debug",
+    "cd android; .\\gradlew.bat assembleDebug --no-daemon",
+    "adb -s 10.0.0.176:5555 install -r app-debug.apk",
+    "gh pr create --base main --head feat/tv-scroll-viewport"
+  ],
+  "files": [
+    "src/styles/tv.css",
+    "src/app/tvScroll.ts",
+    "src/app/App.tsx",
+    "tests/tv-scroll.test.ts"
+  ],
+  "planPath": "",
+  "contentHash": "7cda72dc9dc9eafae30715ed602226d95980684fb21402971575a7da75129c3c",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-scroll-viewport",
+    "head": "bf225cc",
+    "hasChanges": false
+  }
+}

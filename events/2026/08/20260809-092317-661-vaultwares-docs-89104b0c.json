@@ -1,0 +1,46 @@
+{
+  "id": "20260809-092317-661-vaultwares-docs-89104b0c",
+  "createdAt": "2026-08-09T13:23:17.6612361Z",
+  "createdAtLocal": "2026-08-09 09:23",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-docs",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-docs  Branch: vw-codex-userprofile-paths\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-09 09:23 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-docs",
+  "summary": "Addressed PR #27 review feedback: reverted Administrator-role-word regressions (wrongly turned into USERPROFILE/USERNAME path vars) in 9 docs, fixed same {windows_user} bug in 3 ops scripts, regenerated affected page-resource JSON, and cleaned up AGENTS.md/CLAUDE.md (PowerShell-safe ledger command, weekday fix, routing precedence, ledger path).",
+  "commands": [
+    "npm run generate:page-resources",
+    "git commit"
+  ],
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "docs-content/guides/best-practices.mdx",
+    "scripts/apply-preinstructions-to-repos.ps1"
+  ],
+  "planPath": "",
+  "contentHash": "89104b0c7d040aef2dc805dfa54919e78451b3efd9edeba24f955a3fd9dfa251",
+  "git": {
+    "repo": "vaultwares-docs",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-docs",
+    "branch": "vw-codex-userprofile-paths",
+    "head": "91714a5",
+    "hasChanges": true
+  }
+}

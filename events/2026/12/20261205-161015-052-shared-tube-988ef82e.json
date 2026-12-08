@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261205-161015-052-shared-tube-988ef82e",
+    "createdAt":  "2026-12-05T21:10:15.0520871Z",
+    "createdAtLocal":  "2026-12-05 16:10",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "documentation",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube\\shared\\src  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-05 16:10 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube\\shared\\src",
+    "summary":  "shared-tube: recorded the four video-understanding plan decisions (tags first, 8 TB/month for avenue D, VLM captioner OK, licences not a blocker) in docs/video-understanding-plan.md; waiting on the promking vector backfill before eval and phase 0",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "988ef82e80aa4b5b2b89964dffa9c64323faabe3ccfea9cb7f287656da84cf66",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "41ac38d",
+                "hasChanges":  true
+            }
+}

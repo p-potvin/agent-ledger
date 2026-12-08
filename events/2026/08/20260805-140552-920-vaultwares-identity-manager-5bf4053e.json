@@ -1,0 +1,55 @@
+{
+  "id": "20260805-140552-920-vaultwares-identity-manager-5bf4053e",
+  "createdAt": "2026-08-05T18:05:52.9202161Z",
+  "createdAtLocal": "2026-08-05 14:05",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-05 14:05 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Second round on PR #7 (commit d198b06) from user testing feedback. ROOT CAUSE of the reported 'sync erased my identity': handleGetIdentities/handleGetPageMatches returned {success:true,data:[]} when the vault was locked, so the UI could not distinguish 'locked' from 'you have nothing' and painted its empty state - the identity was never gone and reappeared on unlock. Sync was NOT involved; fullSync only touches vault items and never reads the identity storage key. Fixed by adding an explicit locked flag to MessageResponse, having vault and popup loaders bounce to the unlock screen on it, and keeping cached lists instead of blanking them. Same root cause as the reported 'vault looks empty on open' - added dataLoading state with a Decrypting vault spinner in both vault and popup. AUTO-UNLOCK: new src/utils/use-auto-unlock.ts React hook attempts unlock on debounced keystroke once length >= 4, strictly serialized via a promise chain so Argon2id (t=3, m=64MiB) attempts cannot pile up, skips PINs already attempted, silent on failure while typing (errors only on explicit submit), spinner in the field while deriving; wired into vault and popup. Documented trade-off: only helps someone at the keyboard confirm a guess marginally sooner, changes nothing for an attacker with filesystem access who brute-forces the wrapped blob offline. IDENTITY AUTOFILL: identities were never sent to the content script so a persona could never fill an address form. Added GET_PAGE_IDENTITIES (ranks identities that already own an item on the domain first, then favourite, then lastUsedAt) and TOUCH_IDENTITY; content script offers them when the form has persona-fillable roles, personas lead on signup",
+  "commands": [
+    "npm run typecheck",
+    "npm run test:webauthn",
+    "npm run build",
+    "git commit",
+    "git push"
+  ],
+  "files": [
+    "src/background/index.ts",
+    "src/vault/App.tsx",
+    "src/popup/App.tsx",
+    "src/content/index.ts",
+    "src/webauthn/consent.ts",
+    "src/utils/use-auto-unlock.ts",
+    "src/i18n/strings.ts",
+    "docs/autofill.md",
+    "docs/passkeys.md",
+    "TODO.md"
+  ],
+  "planPath": "",
+  "contentHash": "5bf4053e60fcb920d5aabdb299cb794c72d9075d1fbf81245e7a1a8986fa1b45",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "d198b06",
+    "hasChanges": true
+  }
+}

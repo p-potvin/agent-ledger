@@ -1,0 +1,47 @@
+{
+  "id": "20260807-041100-204-vault-warden-426bc949",
+  "createdAt": "2026-08-07T08:11:00.2043576Z",
+  "createdAtLocal": "2026-08-07 04:11",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-warden",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 04:11 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Clarified execution host and resolved the Docker question. HOST: all work this session has been on CLOPEUX-LAPTOP (verified via $env:COMPUTERNAME=CLOPEUX-LAPTOP and tailscale self=clopeux-laptop/100.91.249.45), NOT clopeux-desktop where vault-warden is to be deployed. IMPORTANT CORRECTION to the previous ledger entry: the 'PostgreSQL 18 stopped, StartType=Manual' finding is the LAPTOP's state, not the desktop's. Probed clopeux-desktop (100.71.101.21) over the tailnet: ping succeeds but ports 5432, 5444 and 9444 are all closed/filtered, so neither PostgreSQL nor vault-warden is currently listening there. The code fix (30s opaque PoolTimeout -> 5s typed error) is machine-independent and stands regardless of which host hit it; all work is committed and pushed so it reaches the desktop via git pull - nothing is laptop-local except the checkout and .venv. DOCKER: NOT essential. Evidence: ops/systemd/vw-secretsd.service runs python -m vault_warden directly with EnvironmentFile, no docker dependency and no After=docker.service; ops/docker-compose.yml only ever provided PostgreSQL; and TODO.md line 17 already records that the live VPS database is believed to be the inline /opt/vault-warden/postgres-data/ directory rather than the compose stack. The ONLY hard Docker dependency was ops/scripts/dr-drill.sh, which span up a throwaway postgres:16 container for the quarterly restore drill - now rewritten to provision a native temporary cluster via initdb/pg_ctl under mktemp -d (trust auth, 127.0.0.1, torn down wholesale on exit), falling back to Docker only when those tools are absent or DRILL_FORCE_DOCKER=1. bash -n clean. DID NOT delete ops/docker-compose.yml: that is gated on the pre-existing Phase 0 task 'Confirm vw-secretsd is actually using the inline postgres-data/ PG, not the compose stack (Needs VPS access to verify)'. Deleting it",
+  "commands": [
+    "hostname",
+    "tailscale status --json",
+    "Test-NetConnection 100.71.101.21 -Port 5432/5444/9444",
+    "bash -n ops/scripts/dr-drill.sh",
+    "git push"
+  ],
+  "files": [
+    "ops/scripts/dr-drill.sh",
+    "TODO.md"
+  ],
+  "planPath": "",
+  "contentHash": "426bc94989cc88fe9b5918abd1677e66b24755cd048a052e7deb7a1f65623dd5",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "8a5057f",
+    "hasChanges": true
+  }
+}

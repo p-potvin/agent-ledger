@@ -1,0 +1,59 @@
+{
+  "id": "20261204-064004-990-vault-raggae-8e5faeb6",
+  "createdAt": "2026-12-04T11:40:04.9907096Z",
+  "createdAtLocal": "2026-12-04 06:40",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-rerank-default\r\nTools used (this reply): Bash, PowerShell, Edit, Write, TaskStop, WebSearch\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 06:40 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "TaskStop",
+      "WebSearch"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Merged PR 196 (conflict in SESSIONS.md resolved). PR 197 (0.47.0): hybrid catalog search reranks by default (rerank=false opts out); Qwen3-Reranker-0.6B default via torch (last-position logits, 1.7 GB peak; was >6 GB), top 50; benchmark (eval set, floor): none 0.77/MRR 0.798, jina v2 0.75/0.802, jina v3.5 0.77/0.820, Qwen3 0.81/0.841. Consumers surveyed: vault-streaming Ask, vault-qbit palette, vault-music sidebar, panel, raggae-catalog (hybrid); vault-viewer toggle fixed in its uncommitted WIP only. posters.py --overviews (TMDB /find overview, which the poster run dropped) + --search-misses (title+year): 9,262 (>=500) + 40,862 (>=250) + 616 overviews; Catalog Embed runs 613, 615. Gateway restarted on the branch.",
+  "commands": [
+    "gh pr merge 196",
+    "posters --overviews --execute --min-votes 500/250",
+    "posters --overviews --search-misses --execute",
+    "runnables 21 restart, 14 start x2",
+    "eval_search live"
+  ],
+  "files": [
+    "app/rerank.py",
+    "app/main.py",
+    "app/config.py",
+    "app/catalog/posters.py",
+    "tools/eval_search.py",
+    "tests/test_catalog.py",
+    "tests/test_catalog_posters.py"
+  ],
+  "planPath": "",
+  "contentHash": "8e5faeb6e50065c49c87c7310b546089d953ecbf124024c0f89700656d8bf58e",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-rerank-default",
+    "head": "6eff89c",
+    "hasChanges": true
+  }
+}

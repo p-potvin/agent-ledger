@@ -1,0 +1,54 @@
+{
+  "id": "20261207-203935-487-vault-raggae-eed78684",
+  "createdAt": "2026-12-08T01:39:35.4877894Z",
+  "createdAtLocal": "2026-12-07 20:39",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Clopeux-Desktop Windows 11 local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-scene-merge-scan\r\nTools used (this reply): Bash, PowerShell, Edit, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 20:39 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop Windows 11 local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Scheduled run vault-raggae-catalog-progression. PR #213 (v0.56.0): offline_drives in media-records.yaml (D: failing since 06 Dec) - Media Sync skips D: USN journal keeping its checkpoint, media-index/Watch drop D: roots, gateway MEDIA_ROOTS/scannable and Moments skip D:. PR #214 (v0.56.1, stacked): scene merge loads 1.56M records in one NOT INDEXED pass (66 s cold vs 8189-11825 s on busy nights). Full suite 625 passed. Live checkout on vw-raggae-scene-merge-scan. Operator asks A30 (models on D:, gateway restart risk) and A31 (TPDB added_gaps) added to STATE.md.",
+  "commands": [
+    "pytest tests",
+    "gh pr create (#213, #214)"
+  ],
+  "files": [
+    "app/files/records/config.py",
+    "app/files/records/sync.py",
+    "app/config.py",
+    "app/moments/index.py",
+    "config/media-records.yaml",
+    "app/scenes/merge.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "eed78684d8efd8522245b9f93881e2ee6b7b201be8d5f2105b7ec249bacb7523",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-scene-merge-scan",
+    "head": "f334893",
+    "hasChanges": true
+  }
+}

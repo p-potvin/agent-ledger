@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-040031-997-shared-tube-58e31b93",
+    "createdAt":  "2026-12-06T09:00:31.9975504Z",
+    "createdAtLocal":  "2026-12-06 04:00",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 04:00 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "agent-ledger: API 400s fixed (PS 5.1 sent string bodies as ISO-8859-1; record-agent-change.ps1 and drain-spool.ps1 now send UTF-8 bytes), backfill --dry-run no longer poisons the checkpoint; replayed 6,391 events (17 recovered), copied 88 laptop events to the PC; pushed a200699. vision-lab back on main (uv.lock discarded, lab-icon already merged), probe tools committed v0.1.3 e9e91fb. Mega library test: 20 s windows vs preview clip, mean AP 0.526 vs 0.519 on video-level tags; plan doc §11–§12, shared-tube v0.3.81 7efaa16.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "58e31b935dcd80b096ac21993f1ad807fc72e6a38ec2186a31c34119ad78bb3d",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "7efaa16",
+                "hasChanges":  false
+            }
+}

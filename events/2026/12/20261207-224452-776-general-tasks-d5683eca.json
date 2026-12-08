@@ -1,0 +1,47 @@
+{
+  "id": "20261207-224452-776-general-tasks-d5683eca",
+  "createdAt": "2026-12-08T03:44:52.7764607Z",
+  "createdAtLocal": "2026-12-07 22:44",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: main\r\nTools used (this reply): Bash, PowerShell, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 22:44 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "Merged vault-runnables#8 (v0.5.0) and vaultwares-docs#45 (scheduled tasks are runnables; a stray line break in G:\\Catalogs\\runnables fixed before merge, hosts on both PCs re-synced; laptop docs fast-forwarded via git bundle since GCM cannot run over SSH). Reviewed and fixed taste-history PRs: shared store/tracker fixes (muted_s in wall seconds, progress.played_s as delta + final progress on close, plays.replays + migration, legacy import in one transaction, removed clears like, distinct item count) with tests, pushed to vault-streaming#48 (merged 42a28cc) and vault-explorer#76 (cb3378b; also tv:<tmdb>:<s>:<e> for stream episodes; NOT merged: ruleset requires a code-owner approval). vaultwares-docs#44: template fixes, -QC page, page resources regenerated, vite build checked; merged 3af7924. Local vaultwares-docs and vault-streaming fast-forwarded to main; vault-explorer already current (uncommitted 4.1.40 bump left as is). Explorer's HEVC e2e test fails on main too (environment).",
+  "commands": [
+    "gh pr merge 8/45/44/48",
+    "node tests/taste_history_test.js",
+    "vite build (docs clone)",
+    "git bundle -> laptop"
+  ],
+  "files": [],
+  "planPath": "",
+  "contentHash": "d5683ecaa49870bfffb30eb11c6e8047690da1eea6822813b00424cfd01b84bb",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "main",
+    "head": "a4855b4",
+    "hasChanges": false
+  }
+}

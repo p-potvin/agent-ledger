@@ -1,0 +1,48 @@
+{
+  "id": "20261204-023918-774-vault-raggae-27625b16",
+  "createdAt": "2026-12-04T07:39:18.7749985Z",
+  "createdAtLocal": "2026-12-04 02:39",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "commands",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11 + ssh)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-fts-topn\r\nTools used (this reply): Bash, PowerShell, TaskStop\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 02:39 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11 + ssh",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "TaskStop"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "feed-resolve finished in 20 min with the new index (1,004,477 known, 52,156 local, 361,685 left). feed-export to G:\\Catalogs\\lyrics-shards: ~90.4k songs per share (local, ovh, greencloud, panopticam). lyrics_remote.py + shares copied to ~/vw on ovh/greencloud/panopticam and started under nohup with each host's venv; all answering. Local share: catalog_lyrics fetch --limit 0 in background (bz96oh2yy). feed-import of the .jsonl answers pending.",
+  "commands": [
+    "catalog_lyrics feed-export --shares local,ovh,greencloud,panopticam",
+    "nohup python -u lyrics_remote.py lyrics-feed-<host>.tsv lyrics-feed-<host>.jsonl",
+    "catalog_lyrics fetch --limit 0"
+  ],
+  "files": [
+    "G:\\Catalogs\\lyrics-shards"
+  ],
+  "planPath": "",
+  "contentHash": "27625b16e0d0fde311fe3c229b6304f9dd14a570927cac4717fa8dd36396fed6",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-fts-topn",
+    "head": "d717a6f",
+    "hasChanges": true
+  }
+}

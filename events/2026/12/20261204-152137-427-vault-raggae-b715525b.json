@@ -1,0 +1,49 @@
+{
+  "id": "20261204-152137-427-vault-raggae-b715525b",
+  "createdAt": "2026-12-04T20:21:37.4273092Z",
+  "createdAtLocal": "2026-12-04 15:21",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "commands,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 15:21 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Miniville killed by operator (D: was 0% idle). Gateway healthy; V2 re-embed resumed and finished (102,383 films/series re-embedded in total), index synced, reconcile clean. Live eval with V2: floor plain hit@1 0.83 hit@10 0.92 MRR 0.861; floor+Qwen3 0.79/0.92 0.842; no floor plain 0.77/0.85 0.804 (was 0.42/0.44); no floor+Qwen3 0.77/0.87. PR #202 merged (0.50.0). Reranker now adds ~0.8 s without a gain. Overview backfill 1-249 votes still running (37,806 written).",
+  "commands": [
+    "ingest --source reembed",
+    "ingest --source index-prune",
+    "eval_search live",
+    "gh pr merge 202"
+  ],
+  "files": [
+    "app/catalog/ingest.py",
+    "app/catalog/vectors.py"
+  ],
+  "planPath": "",
+  "contentHash": "b715525b56cd9dbeee66291e3e726e70fad73bdfbffab96273c2f3aa91b72f2a",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "8a1e5f1",
+    "hasChanges": true
+  }
+}

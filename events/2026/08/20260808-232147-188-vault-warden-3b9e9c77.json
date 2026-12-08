@@ -1,0 +1,43 @@
+{
+  "id": "20260808-232147-188-vault-warden-3b9e9c77",
+  "createdAt": "2026-08-09T03:21:47.1887827Z",
+  "createdAtLocal": "2026-08-08 23:21",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-warden",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 23:21 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "summary": "Backup was not restorable: vw-backup.sh tarred a live PGDATA with no pg_dump, reporting success hourly, and dr-drill.sh expected a .sql.gz nothing produced. Added ops/backup/dump-vault-db.sh (pg_dump inside the container, size/gzip/schema guards), wired into the host job, excluded postgres-data, dump failure now exits non-zero. Verified by restoring into a scratch DB: 12 tables both sides, all row counts match, key columns intact. Fixed dr-drill.sh unassigned DRILL_DSN (died under set -u). URGENT FIX: backup took 78min for 0.6GiB because 1.48GB of 1.5GB sources were re-downloadable (actions-runner externals/_work/tarball, venvs) and rclone uses its shared default Drive OAuth client, failing 2 of 3 upload attempts on 403 quota. Excluded the junk and tuned rclone: now 57s, 0.50MiB, zero retries. Verified archive round-tripped from Drive still has the dump, runner credentials, letsencrypt, nginx. cryptography 49.0.0->50.0.0. Merged PR #6, deployed 5e90275.",
+  "commands": [
+    "systemctl start vw-backup.service",
+    "/usr/local/bin/dump-vault-db.sh",
+    "docker exec vw-secrets-postgres psql -d restore_drill",
+    "gh pr merge 6 --squash --admin",
+    "/var/www/deploy-scripts/deploy-vault-warden.sh"
+  ],
+  "files": [
+    "ops/backup/dump-vault-db.sh",
+    "ops/scripts/dr-drill.sh",
+    "requirements.txt",
+    "/usr/local/bin/vw-backup.sh"
+  ],
+  "planPath": "",
+  "contentHash": "3b9e9c776828719ec021a0cc1eb91fcfab4819453cc59c677b6ca0b823b27f71",
+  "git": null
+}

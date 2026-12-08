@@ -1,0 +1,50 @@
+{
+  "id": "20260808-223519-665-vault-tv-c4d3bae5",
+  "createdAt": "2026-08-09T02:35:19.6652798Z",
+  "createdAtLocal": "2026-08-08 22:35",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-player-and-navigation\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 22:35 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Two things this round. FIRST, a process correction now saved to memory: PR statuses observed in-session are never updated, so merges are invisible. PR #9 had been merged for over 30 hours while the session still treated it as open. Consequence discovered on re-check: five commits (native player event wiring, geometric arrow navigation, the flashing title card fix, and debrid placeholder rejection) had been pushed to feat/tv-scroll-viewport AFTER its PR merged, leaving them stranded on a dead branch with zero open PRs. Rescued them onto feat/tv-player-and-navigation and opened PR #10. Rule going forward: always gh pr view or git fetch before making any claim about PR state, and branch from real origin/main rather than an assumed-outstanding branch. SECOND, implemented OpenSubtitles. The player already had a preferred subtitle language and a subtitle button from earlier work, but most debrid releases carry no embedded text track so the selector had nothing to select and subtitles never appeared; nothing actually fetched one. Added a native Kotlin OpenSubtitles client ported from vault-streaming src/ipc/subtitles.ipc.js: search by title and language, resolve file id to a temporary link, download to app cache, hand ExoPlayer a local file URI as a real sidecar track so it is also selectable from the player's subtitle button. Two load-bearing details carried over: query params MUST be sorted alphabetically because OpenSubtitles 301-redirects otherwise and HttpURLConnection drops the Api-Key header across redirects, which reads back as no results every time; and languages must be ISO-639-1 with only pt-br/pt-pt/zh-cn/zh-tw surviving as regional tags, so a stored fr-CA reduces to fr.",
+  "commands": [
+    "gh pr view 9 --json state,mergedAt",
+    "git log origin/main..feat/tv-scroll-viewport",
+    "gh pr create --base main --head feat/tv-player-and-navigation",
+    "gradlew assembleDebug",
+    "adb shell ip addr show"
+  ],
+  "files": [
+    "android/app/src/main/java/app/vaultwares/tv/subtitles/OpenSubtitlesClient.kt",
+    "android/app/src/main/java/app/vaultwares/tv/bridge/VaultBridge.kt",
+    "android/app/src/main/java/app/vaultwares/tv/PlayerActivity.kt",
+    "android/app/build.gradle.kts",
+    "src/player/androidPlaybackAdapter.ts"
+  ],
+  "planPath": "",
+  "contentHash": "c4d3bae5029003e5e7dd5b5a746dd720b056c16c48f139d3aae00674ec680612",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-player-and-navigation",
+    "head": "df0805d",
+    "hasChanges": false
+  }
+}

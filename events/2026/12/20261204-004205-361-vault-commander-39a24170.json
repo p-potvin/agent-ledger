@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-004205-361-vault-commander-39a24170",
+    "createdAt":  "2026-12-04T05:42:05.3613874Z",
+    "createdAtLocal":  "2026-12-04 00:42",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-commander",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-commander  Branch: feat/hub-tailnet-gateway-secret\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 00:42 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-commander",
+    "summary":  "vault-explorer#74: addressed Gemini/CodeRabbit review (resolveDebridsFolder for installed builds, tmp fallback), re-review requested, merge blocked by CodeRabbit CHANGES_REQUESTED. vault-commander#41: hub listens on loopback + tailnet, X-VW-Gateway-Secret middleware; cargo test 11 passed on PC; live test 403s OK but .access secret != PC vaultwares-api/.env. Added PC firewall rule TCP 7700 from 100.64.0.0/10 (Private). Found PC git over SSH cannot fetch (credential manager), so PC checkouts were not updated.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "39a24170ad6abed4a900254f4f6a8a2becec01a998b05779519ae226a4442980",
+    "git":  {
+                "repo":  "vault-commander",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-commander",
+                "branch":  "feat/hub-tailnet-gateway-secret",
+                "head":  "2e8faee",
+                "hasChanges":  false
+            }
+}

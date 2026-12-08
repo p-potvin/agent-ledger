@@ -1,0 +1,43 @@
+{
+  "id": "20261207-222831-392-vaultwares-docs-4b5db2f3",
+  "createdAt": "2026-12-08T03:28:31.3920966Z",
+  "createdAtLocal": "2026-12-07 22:28",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-docs",
+  "kind": "general",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: v0.5-ports-colours-tray\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 22:28 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "Synced the 'Windows scheduled tasks are now runnables' line to all 7 agent configs on Clopeux-laptop (SSH Clopeux@100.91.249.45, key now in ProgramData\\ssh\\administrators_authorized_keys). The laptop's vaultwares-docs checkout (branch fix/sync-empty-file, 4fe6e42) was left untouched: the sync ran with -SourcePath on a temp copy of its own AGENTS.md plus the line. Line identical to the desktop's (md5 match). Until branch docs/runnables-replace-scheduled-tasks is merged and pulled there, a laptop re-sync from its checkout would drop the line.",
+  "commands": [
+    "ssh Clopeux@100.91.249.45 sync-global-instructions.ps1 -SourcePath %TEMP%\\vw-AGENTS-with-runnables.md"
+  ],
+  "files": [],
+  "planPath": "",
+  "contentHash": "4b5db2f347f9e05e498b493ea3bedc6055f40c1d4a1b1c42239641bd2e45fba1",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "v0.5-ports-colours-tray",
+    "head": "18ac519",
+    "hasChanges": false
+  }
+}

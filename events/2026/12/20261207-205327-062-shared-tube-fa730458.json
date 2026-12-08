@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261207-205327-062-shared-tube-fa730458",
+    "createdAt":  "2026-12-08T01:53:27.0623053Z",
+    "createdAtLocal":  "2026-12-07 20:53",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 20:53 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "vision-lab v0.1.8 (Mon, 07 Dec 2026 20:55): act training folded into the lab\u0027s Teach page (acts as concepts with training / frames / moments tabs, Teach video labels feed window probes, Tasks run lab scripts); photo-set fetch runnable 81 started; frame tagger fixes (batch split on GPU arena overflow with sticky size, real exit codes in the two-GPU driver, native runtime log silenced); runnable 80 restarted; lab server restarted via the runnables API.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "fa7304580d1d3a1358c247cd54fc2e282224ba57947a3ecf1d8efe293c971d37",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "8b44e94",
+                "hasChanges":  false
+            }
+}
