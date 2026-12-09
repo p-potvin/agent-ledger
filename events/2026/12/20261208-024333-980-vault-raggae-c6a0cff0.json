@@ -1,0 +1,44 @@
+{
+  "id": "20261208-024333-980-vault-raggae-c6a0cff0",
+  "createdAt": "2026-12-08T07:43:33.9808769Z",
+  "createdAtLocal": "2026-12-08 02:43",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 workstation (Clopeux-Desktop), local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 02:43 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (Clopeux-Desktop), local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "08 Dec 2026 (operator's go, from a Panopticam session): gateway on 8750 was hung (accepted connections, answered nothing; every thread idle) and its models were on the failing D:. Re-downloaded to E:\\Models\\HuggingFace: google/embeddinggemma-2, Qwen/Qwen3-Reranker-0.6B, m-a-p/MERT-v1-95M (no fairseq .pt), FacebookAI/xlm-roberta-base (config+tokenizer only; CLaMP3 ckpt holds the weights), sander-wood/clamp3 saas .pth, MediaPipe language_detector.tflite. New %LOCALAPPDATA%\\VaultWares\\raggae\\settings.env sets EMBED_MODEL, RAGGAE_RERANK_MODEL, RAGGAE_CLAMP3_WEIGHTS, RAGGAE_MERT_MODEL, RAGGAE_XLMR_DIR (E:) and GALLERY_MINIVILLE, MINIVILLE_MAPPING, TECH_ORACLE_ROOT (F:\\D_backup copies). Restarted runnable 21 Enrichment Gateway: embed ready in 42 s from E:. No repo change (branch vw-raggae-scene-merge-scan untouched). OPEN: app/music/language.py reads RAGGAE_LANGID_MODEL from os.environ only (tflite now at E:\\Models\\HuggingFace\\MediaPipe-LanguageDetector); app/moments/heads.py hard-codes D:\\panopticam-moments (now F:\\D_backup\\panopticam-moments); config.py:275 exclusion list still names D: folders.",
+  "commands": [],
+  "files": [
+    "%LOCALAPPDATA%\\VaultWares\\raggae\\settings.env",
+    "E:\\Models\\HuggingFace"
+  ],
+  "planPath": "",
+  "contentHash": "c6a0cff08627e612416c7a7ac218ba846e2b21c66f25cf92358a8318578ab24d",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "d685c71",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261208-064829-687-vault-raggae-g-catalogs-fcca32de",
+    "createdAt":  "2026-12-08T11:48:29.6879582Z",
+    "createdAtLocal":  "2026-12-08 06:48",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae / G:\\Catalogs",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 06:48 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+    "summary":  "Covers disk audit: G:\\Catalogs\\covers holds 969,791 files (954k AVIF 22.1 GB, 15k JPG 1.1 GB). Big AVIFs carry the source JPEG\u0027s ICC profile (Pillow keeps info[\u0027icc_profile\u0027] in covers.py to_square_avif): 379 MB of ICC in all, 273 MB in 421 files over 100 KB (up to 2.7 MB). 4 KB cluster slack: 1.99 GB. TMDB images (about 1.2M JPGs, 100 GB, 500x750 / 780 wide): 50-image samples in G:\\Catalogs\\images-tests (jpeg optimized, jxl q90, webp q82/q75, avif q75/q65/q50) with results.csv, summary.json, compare.html. No files changed outside the test folder.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "fcca32ded677d9a4528496ba7c47ff3dc7d5fc7e7018b30128c44d7e61177592",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+                "branch":  "main",
+                "head":  "83bbcca",
+                "hasChanges":  true
+            }
+}

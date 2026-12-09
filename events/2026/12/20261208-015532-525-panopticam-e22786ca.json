@@ -1,0 +1,54 @@
+{
+  "id": "20261208-015532-525-panopticam-e22786ca",
+  "createdAt": "2026-12-08T06:55:32.5252216Z",
+  "createdAtLocal": "2026-12-08 01:55",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 workstation (Clopeux-Desktop), local + tailnet)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell, Monitor\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 01:55 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (Clopeux-Desktop), local + tailnet",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Monitor"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "08 Dec 2026 (operator's go): PC models moved/downloaded to E:\\Models: panopticam models (2.05 GB) moved with junction back; ~\\.insightface, %LOCALAPPDATA%\\NeMoSpeech, ~\\.cache\\huggingface junctions repointed from D: to E:; antelopev2 (HF DIAMONIK7777/antelopev2), Nemotron 3.5 q8_0 (nemo-speech pull, sha ok), NudeNet 320n.onnx (GitHub release) downloaded. Runnables 3 (Nemo Speech) and 4 (Vision) enabled+started; Nemo serves; worker hangs in Atlas load because vault-raggae (8750) is hung; runner restart of runnable 31 did not replace old pid 3336; raggae loads 5 models from D: -> left to operator. qa-automation v1.2.9/1.2.10: QA_CONCURRENCY pool in run-full-qa-tor.mjs, default 1 in run_continuous_qa.py (compose pinned by vw-qa-runtime gate; first push refused, reverted compose); qa_runner running on vps-ovhcloud, 3 sites 1 at a time. Panopticam v0.76.4 docs pushed.",
+  "commands": [
+    "hf download DIAMONIK7777/antelopev2",
+    "nemo-speech pull nemotron-3.5",
+    "gh release download v3.4-weights -R notAI-tech/NudeNet",
+    "POST runner /api/runnables/{3,4}/enabled,start; /31/restart",
+    "git push (panopticam, qa-automation)"
+  ],
+  "files": [
+    "E:\\Models",
+    "qa-automation/scripts/runs/run-full-qa-tor.mjs",
+    "qa-automation/run_continuous_qa.py",
+    "panopticam/docs/HANDOFF.md",
+    "panopticam/docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "e22786ca492cbe6de3584fa1b509ebfc269ed58581cfac8610993402ae3cb11b",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "be03939",
+    "hasChanges": false
+  }
+}

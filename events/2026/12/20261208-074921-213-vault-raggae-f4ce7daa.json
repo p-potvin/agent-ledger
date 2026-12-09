@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261208-074921-213-vault-raggae-f4ce7daa",
+    "createdAt":  "2026-12-08T12:49:21.2134065Z",
+    "createdAtLocal":  "2026-12-08 07:49",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 07:49 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+    "summary":  "vault-raggae 0.56.1 (PR #216 merged): covers are written as plain sRGB with no ICC/EXIF/XMP (plain_srgb applies a matching profile first); strip_avif_profile removes a profile from an AVIF without re-encoding; --strip-icc [--execute] CLI. Ran it on G:\\Catalogs\\covers: 623 covers with CMYK/gray print profiles stripped, 288.8 MB -\u003e 16.5 MB, 0 errors, pixels verified identical. Work done in a temporary sibling clone (vault-raggae checkout is on vw-raggae-scene-merge-scan with local changes), clone deleted. TMDB images: readers are app/images.py kept_path/keep/kept, pictures.py, picture_vectors.py; conversion plan pending the operator\u0027s go.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "f4ce7daadec72110e38d1a8ec5985f782d34fa2c0f7346d07cf35fbe89a4c78b",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+                "branch":  "main",
+                "head":  "83bbcca",
+                "hasChanges":  true
+            }
+}

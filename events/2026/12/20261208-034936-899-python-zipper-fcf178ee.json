@@ -1,0 +1,53 @@
+{
+  "id": "20261208-034936-899-python-zipper-fcf178ee",
+  "createdAt": "2026-12-08T08:49:36.8991970Z",
+  "createdAtLocal": "2026-12-08 03:49",
+  "timezone": "Eastern Standard Time",
+  "project": "python-zipper",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper  Branch: feat/embeddings-redo\r\nTools used (this reply): Bash, PowerShell, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 03:49 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper",
+  "summary": "PR 26 review fixes (415afc8, v1.84.0): running watched embed items are joined or handed over instead of reset; finite watched streams stop on abort (partial, not reported completed); worker stops claiming embed jobs when ZIPPER_EMBED=0; extension aborts watched jobs when the setting is turned off and samples play state at injection; native host test main moved to the end. 3 new tests; 107 Python tests and the extension checks pass. Replied to and resolved 7 review threads.",
+  "commands": [
+    "python -m unittest tests.test_embed ...",
+    "npm run check",
+    "npm run build",
+    "git push"
+  ],
+  "files": [
+    "dataset_builder/ds_embed.py",
+    "dataset_builder/worker.py",
+    "extension/src/background/watched.ts",
+    "extension/src/content/watching.ts",
+    "extension/native-host/test_native_host.py"
+  ],
+  "planPath": "",
+  "contentHash": "fcf178eefd45aac347f77e808e92fdf54a251320aa743faa27c7760ec62fbd8e",
+  "git": {
+    "repo": "python-zipper",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/python-zipper",
+    "branch": "feat/embeddings-redo",
+    "head": "415afc8",
+    "hasChanges": true
+  }
+}
