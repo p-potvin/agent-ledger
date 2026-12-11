@@ -1,0 +1,53 @@
+{
+  "id": "20261210-023834-637-vault-raggae-defd16d7",
+  "createdAt": "2026-12-10T07:38:34.6374055Z",
+  "createdAtLocal": "2026-12-10 02:38",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local Windows)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell, Monitor\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-10 02:38 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local Windows",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Monitor"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Books: Goodreads crawl default 10 s/exit (config + shard shim), restarted PC/greencloud/panopticam shards and the puller; PC and greencloud stopped themselves again within minutes (VPN IPs challenged). New app/books/editions.py: ISBN join with the OpenLibrary editions dump (649,487 of the million matched, 511,938 with a usable cover, staging F:\\\\...\\\\books-sources\\\\ol-isbn.db), cover-dump plan (books-covers\\\\cover-dump-parts.tsv, 1,480 folders, 200 hold 51% of the 214,465 missing), from-dump import (covers_0000_00: 427 kept). Tests added; docs updated; not committed.",
+  "commands": [
+    "python -m app.books.goodreads_shards restart greencloud panopticam",
+    "python -m app.books.editions isbn",
+    "python -m app.books.editions plan",
+    "python -m app.books.editions from-dump covers_0000_00"
+  ],
+  "files": [
+    "app/books/editions.py",
+    "tests/test_books_editions.py",
+    "app/config.py",
+    "app/books/goodreads_shards.py",
+    "docs/PLAN-20261209-BOOKS.md"
+  ],
+  "planPath": "",
+  "contentHash": "defd16d704003e947fba414a49ebafae27577ef932265b597ae3e41488e5b0a3",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "7582575",
+    "hasChanges": true
+  }
+}

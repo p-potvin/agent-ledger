@@ -1,0 +1,47 @@
+{
+  "id": "20261209-212426-284-vault-raggae-e52b6416",
+  "createdAt": "2026-12-10T02:24:26.2840827Z",
+  "createdAtLocal": "2026-12-09 21:24",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 21:24 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "subagent",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Books: operator decisions recorded in docs/PLAN-20261209-BOOKS.md (two millions pre/post-2017, Goodreads crawl, vw-books.db, new repo vault-books, F:\\Books, native Android+iOS). Downloaded OL ratings + reading-log dumps and UCSD Goodreads works/authors/series/genres (books.json downloading) to F:\\VaultWares\\raggae-work\\books-sources. New app/books/goodreads.py (robots-allowed /book/show + /book/isbn, 5 s per exit, 11 exits, block stop) + tests/test_books_goodreads.py (4 pass); config BOOKS_SOURCES_DIR/BOOKS_GR_*. Seeded 1M UCSD best books; runnable 84 'Books Goodreads Crawl' created and started. PEN America refused automated fetch (403): operator to download. Nothing committed.",
+  "commands": [
+    "python -m app.books.goodreads seed-ucsd --top 1000000",
+    "runnables POST /api/runnables (id 84) + start"
+  ],
+  "files": [
+    "app/books/goodreads.py",
+    "app/books/__init__.py",
+    "app/config.py",
+    "tests/test_books_goodreads.py",
+    "docs/PLAN-20261209-BOOKS.md"
+  ],
+  "planPath": "",
+  "contentHash": "e52b6416abdca5df6339910d4986eac4ef559d447bff9e234d50129dd516876b",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a638ffa",
+    "hasChanges": true
+  }
+}

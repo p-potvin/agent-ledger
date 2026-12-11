@@ -1,0 +1,59 @@
+{
+  "id": "20261210-005838-103-vault-raggae-9806a30c",
+  "createdAt": "2026-12-10T05:58:38.1033637Z",
+  "createdAtLocal": "2026-12-10 00:58",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local Windows)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell, Claude_Browser\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-10 00:58 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local Windows",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Claude_Browser"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Catalog app: SFW/NSFW setting (default SFW, gear in top bar, sfw=1|0 on every gateway GET; SFW hides Dupes/Merge/Validation). Gateway sfw filters: catalog browse/search/similar drop adult items, moments streaming-only, picture search SFW kinds unless sfw=0; panel keeps sfw=1 reads off raggae-read. People split into KFC galleries (Celebrities, Performers=gallery, People=amd, Miniville) and Catalogs (Cast, Performers). New NSFW picture kinds gallery+performer (picture_vectors/picture_search), runnable 88 embedding ~213k pictures. Taskbar icon: WM_SETICON ICON_BIG via windows-sys in set_accent_icon. Books cards 200px. Gateway restarted. Tests pass; nothing committed.",
+  "commands": [
+    "python -m app.picture_vectors galleries performers --limit 200",
+    "runnables POST /api/runnables (88) + start",
+    "runnables restart 21",
+    "cargo build -p raggae-catalog"
+  ],
+  "files": [
+    "app/picture_vectors.py",
+    "app/picture_search.py",
+    "app/main.py",
+    "app/catalog/db.py",
+    "app/panel.py",
+    "rust/raggae-catalog/src/main.rs",
+    "rust/raggae-catalog/ui/src/sfw.ts",
+    "rust/raggae-catalog/ui/src/App.tsx",
+    "rust/raggae-catalog/ui/src/pages/People.tsx",
+    "rust/raggae-catalog/ui/src/pages/Pictures.tsx",
+    "rust/raggae-catalog/ui/src/pages/Moments.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "9806a30c904d63e65ed731cccc96fa2aea4c9e2e98fa068004e7b3eeb91f7ad9",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "6004a2c",
+    "hasChanges": true
+  }
+}

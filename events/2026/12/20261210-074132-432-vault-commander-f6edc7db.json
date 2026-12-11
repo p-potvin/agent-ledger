@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261210-074132-432-vault-commander-f6edc7db",
+    "createdAt":  "2026-12-10T12:41:32.4320606Z",
+    "createdAtLocal":  "2026-12-10 07:41",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-commander",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-10 07:41 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "subagent",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+    "summary":  "vault-commander fd908a3 (v1.0.6, pushed to main): better-subtitles VAD off by default (-Vad opt-in, VAD state in the server launch record so a mismatched resident server is replaced), build-cuda-server picked first, D: nemo-stock/VAD search paths removed (VAD -\u003e E:\\Models\\NeMoSpeech), AiHistory spools and AutoBackups moved to F:. Machine VW_RUNS_SPOOL_DIR set to F:\\AiHistory\\run-spool; vaultwares-adk spool defaults edited uncommitted on branch vw-codex-remove-columbo. Slow separator was cold reads from USB I: (2181x warm). Server now 248-256x without VAD. 9/9 subtitle tests.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "f6edc7db01a57ce02a4739dbb3526db02cee64fc60cac58da2a5c393c78a072b",
+    "git":  {
+                "repo":  "vault-raggae",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+                "branch":  "main",
+                "head":  "df8b428",
+                "hasChanges":  true
+            }
+}

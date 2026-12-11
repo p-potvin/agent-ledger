@@ -1,0 +1,50 @@
+{
+  "id": "20261210-011445-269-vault-raggae-aca825db",
+  "createdAt": "2026-12-10T06:14:45.2699682Z",
+  "createdAtLocal": "2026-12-10 01:14",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local Windows)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-10 01:14 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local Windows",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Verified the Python gateway (app.serve) still serves 8750/8752; Rust raggae-read (8754) serves only 6 read routes via the panel. Bumped v0.61.0 (tools/sync_version.py), ran tsc, cargo check and pytest (690 passed), committed the whole tree (operator: everything, one push; .claude excluded) as 7582575 and pushed to main. Books status: the PC crawl stopped itself at 00:38 (6 of 11 exits blocked in 30 min), greencloud stopped itself, panopticam slow; 7,341 books crawled, 50,559 covers.",
+  "commands": [
+    "Get-NetTCPConnection 8750/8752/8754",
+    "python tools/sync_version.py",
+    "pytest -q",
+    "git commit; git push origin main"
+  ],
+  "files": [
+    "pyproject.toml",
+    "rust/Cargo.toml",
+    "web/package.json"
+  ],
+  "planPath": "",
+  "contentHash": "aca825db21274b798ebd93ab7df2992d0ee7c32198910d4138f35bcc99f378b1",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "7582575",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "20261208-203024-408-panopticam-8eaae527",
+  "createdAt": "2026-12-09T01:30:24.4089144Z",
+  "createdAtLocal": "2026-12-08 20:30",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 workstation (Clopeux-Desktop), local + tailnet)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 20:30 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (Clopeux-Desktop), local + tailnet",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "08 Dec 2026 evening: whois photo + Identities merges 503 = PC tunnel down because the worker kept restarting (memguard at 14-15 GB during ingest catch-up; launcher killed 3 starts silent 20+ min in the Atlas load). v0.76.6: startup progress line every 5 min; worker up 20:29, photo 200. Found D:\\pagefile.sys 26.7 GB in use (question 15 for operator). vault-raggae v0.59.1 PR #222 merged: all D: defaults to E:\\Models\\HuggingFace / F:\\D_backup, heads.py and language.py paths are settings now; 637 tests pass (version test fixed by sync). Docs v0.76.7.",
+  "commands": [],
+  "files": [
+    "vision/worker.py",
+    "vault-raggae/app/config.py",
+    "vault-raggae/app/moments/heads.py",
+    "vault-raggae/app/music/language.py"
+  ],
+  "planPath": "",
+  "contentHash": "8eaae5275b042ac7e0a6f7f07430786403de1a19f7a1fe1d16966818ff79c188",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "3f8bc36",
+    "hasChanges": false
+  }
+}
