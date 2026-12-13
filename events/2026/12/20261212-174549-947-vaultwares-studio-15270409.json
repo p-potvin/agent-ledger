@@ -1,0 +1,40 @@
+{
+  "id": "20261212-174549-947-vaultwares-studio-15270409",
+  "createdAt": "2026-12-12T22:45:49.9474263Z",
+  "createdAtLocal": "2026-12-12 17:45",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-studio",
+  "kind": "handoff",
+  "actor": "Claude (cloud session)",
+  "agentHeader": "Agent: Claude (cloud session) (role: main)\r\nModel: claude (cloud)\r\nThinking: unknown\r\nMode: code\r\nPermissions: unknown (network: cloud)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 17:45 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude (cloud)",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "unknown",
+    "network": "cloud",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger",
+  "summary": "Sat, 12 Dec 2026: cloud session opened PR #16 'Add docs/STATE.md (Owner: michael)'; open, waiting for Phil's review.",
+  "commands": [],
+  "files": [
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "152704099b195e992b27ef8d4107dbfbd2af45d15e823fff9275414f27c5f859",
+  "git": {
+    "repo": "agent-ledger",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/agent-ledger",
+    "branch": "main",
+    "head": "7760fd68",
+    "hasChanges": true
+  }
+}

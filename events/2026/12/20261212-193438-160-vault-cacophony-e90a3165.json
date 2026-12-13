@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261212-193438-160-vault-cacophony-e90a3165",
+    "createdAt":  "2026-12-13T00:34:38.1604721Z",
+    "createdAtLocal":  "2026-12-12 19:34",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-cacophony",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini 4 Neon\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-cacophony  Branch: perf/nemotron-offline-decoder-speedup\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 19:34 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini 4 Neon",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-cacophony",
+    "summary":  "Decoupled subject matter and first turn controls in Cacophony orchestrator, SmartVocalPicker, HfDialogueBrain, ui_server, and cacophony-ui with verbatim/improvise modes, speaker/target selection, and persona bio overrides",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "e90a3165e50484fc9131da4a2be1171bdbfd40f194fe517dd9c146ced119438d",
+    "git":  {
+                "repo":  "vault-cacophony",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-cacophony",
+                "branch":  "perf/nemotron-offline-decoder-speedup",
+                "head":  "721fc90b",
+                "hasChanges":  true
+            }
+}

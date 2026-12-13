@@ -1,0 +1,51 @@
+{
+  "id": "20261212-185656-385-vault-streaming-bb5b8ab2",
+  "createdAt": "2026-12-12T23:56:56.3855090Z",
+  "createdAtLocal": "2026-12-12 18:56",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: main\r\nTools used (this reply): Bash, Edit, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 18:56 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "Bash",
+      "Edit",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+  "summary": "PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet's '[❌] <service>' entry instead of a hardcoded list (AllDebrid was hardcoded off; TorBox stays off); each torrent offered by two services keeps the other's link as alt; rd-flow tries alt after a failed source within the same budget. Tests 18/18. STATE.md: operator ask to renew AllDebrid. Not merged (auto-merge after wait was denied); web server not restarted. Unrelated uncommitted changes from another session left untouched on main.",
+  "commands": [
+    "node tests/test_stream_picker.js",
+    "node scripts/sync-version.js 2.21.1",
+    "gh pr create"
+  ],
+  "files": [
+    "src/realdebrid/candidates.js",
+    "js/streaming/rd-flow.js",
+    "tests/test_stream_picker.js",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "bb5b8ab2a51d6a490207332e26d841df7cec31f853e64c4f80c4a70ac4366fa0",
+  "git": {
+    "repo": "vault-streaming",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+    "branch": "main",
+    "head": "d103ec4",
+    "hasChanges": true
+  }
+}

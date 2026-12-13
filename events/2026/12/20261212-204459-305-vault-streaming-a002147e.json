@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261212-204459-305-vault-streaming-a002147e",
+    "createdAt":  "2026-12-13T01:44:59.3056054Z",
+    "createdAtLocal":  "2026-12-12 20:44",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: fix/mobile-player-topbar\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 20:44 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+    "summary":  "vault-streaming 2.21.5 (PR #58, fix/mobile-player-topbar): player title \u0027Title - (Year) - LANG\u0027 from active audio track; mobile top bar larger (overrides theme !important); seek bar on button row (phones \u003c600px separate); scroll lock while player open (body pinned + inner containers overflow hidden); iOS standalone top floor 44px applied to player top bar. Verified in local web server emulation; not on device.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "a002147ea6a2e0b343cc07f093324b7a6d956110ab43944ef7e20b8596c5acea",
+    "git":  {
+                "repo":  "vault-streaming",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+                "branch":  "fix/mobile-player-topbar",
+                "head":  "75cc0b7",
+                "hasChanges":  true
+            }
+}

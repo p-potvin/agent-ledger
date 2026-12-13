@@ -1,0 +1,53 @@
+{
+  "id": "20261212-221934-931-vault-photos-2bbd5808",
+  "createdAt": "2026-12-13T03:19:34.9310227Z",
+  "createdAtLocal": "2026-12-12 22:19",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-photos",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae-photos  Branch: claude/read-photos\r\nTools used (this reply): PowerShell, Write, Edit, Grep\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 22:19 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "PowerShell",
+      "Write",
+      "Edit",
+      "Grep"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae-photos",
+  "summary": "Phase 0+1 of vault-photos catalog plan. Copies to F:\\Photos: iCloud album 2235/2236 (IMG_1425 iCloud download error 388), I: known photos filtered + Live clips 20730 files/26GB (41 already missing). vault-raggae#236 PHOTO_ROOTS=F:\\Photos; vault-raggae#237 raggae-read /v1/photos/* + faster queries (library 28->0.9ms, timeline 49-65->30-44ms), v0.65.0, 721 tests pass. vault-photos#5 0.3.0 raggae-read-first client w/ 60s gateway fallback, 11/11 tests; fixed pre-existing UI test race + upscale aria label. App photoRoots set to F:\\Photos (backup kept). G:\\Photos partial copy delete blocked (protected path). Sibling clone vault-raggae-photos kept until raggae PRs merge.",
+  "commands": [
+    "robocopy iCloud -> F:\\Photos",
+    "copy_i_photos.py",
+    "cargo build --release -p raggae-read",
+    "pytest tests",
+    "npm test"
+  ],
+  "files": [
+    "vault-raggae/rust/raggae-core/src/photos.rs",
+    "vault-raggae/app/photos.py",
+    "vault-photos/src/gateway.js"
+  ],
+  "planPath": "",
+  "contentHash": "2bbd58085d07c1b43d78ab8aea3bf5eb704ad2a791bd188bce6c90260baef7d9",
+  "git": {
+    "repo": "vault-raggae-photos",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae-photos",
+    "branch": "claude/read-photos",
+    "head": "b5a9ccc",
+    "hasChanges": false
+  }
+}

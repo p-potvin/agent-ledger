@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261211-034434-360-panopticam-8a059599",
+    "createdAt":  "2026-12-11T08:44:34.3601127Z",
+    "createdAtLocal":  "2026-12-11 03:44",
+    "timezone":  "Eastern Standard Time",
+    "project":  "panopticam",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini 4 Neon\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-11 03:44 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini 4 Neon",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+    "summary":  "Diagnosed Chaturbate offline bug (MMCDN LIVE 403 w3: Forbidden on greencloud direct IP); added MMCDN LIVE 403 proxy failover in net.py and isolated chaturbate-hls route in sites.py/clips.py with unit tests in test_net.py (286 passed, uncommitted on main).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "8a0595993dafc9d0b4b0a3bf104e3bf64ff229c0241e8ca6e892dd3341b24f09",
+    "git":  {
+                "repo":  "panopticam",
+                "root":  "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+                "branch":  "main",
+                "head":  "7220f5b",
+                "hasChanges":  true
+            }
+}

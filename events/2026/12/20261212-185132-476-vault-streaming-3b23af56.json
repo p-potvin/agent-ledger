@@ -1,0 +1,49 @@
+{
+  "id": "20261212-185132-476-vault-streaming-3b23af56",
+  "createdAt": "2026-12-12T23:51:32.4767964Z",
+  "createdAtLocal": "2026-12-12 18:51",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 18:51 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+  "summary": "Diagnosed 'Les 2 Papes' (tt8404614) not playing from the web client. Not a picker bug: Comet returns 131 RD releases, 0 cached (cachedOnly request also 0; Shawshank control returns 13 cached, so Comet's cache check works). Real-Debrid answers the 410511 B status video (UNAVAILABLE_FOR_LEGAL_REASONS) for the best-seeded releases (CMRG 24 seeds, YTS 22); the August release (ExYuSubs 1080p, hash b3409ee5) now returns a 416182 B stub. AllDebrid in Comet reports no active subscription. Ranking diff since Dec 1 only adds language flags. No code changed.",
+  "commands": [
+    "node comet-probe*.cjs (6 Comet requests, 3 single-range probes)"
+  ],
+  "files": [
+    "src/realdebrid/search.js",
+    "src/realdebrid/stream.js",
+    "js/streaming/rd-flow.js",
+    "js/streaming/ranking.js",
+    "logs/web-server.log"
+  ],
+  "planPath": "",
+  "contentHash": "3b23af56c1e221567e1a8ffab8242f56bd179ecf23027f37d1df9b425659348d",
+  "git": {
+    "repo": "vault-streaming",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+    "branch": "main",
+    "head": "d103ec4",
+    "hasChanges": true
+  }
+}

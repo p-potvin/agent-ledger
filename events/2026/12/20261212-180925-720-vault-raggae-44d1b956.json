@@ -1,0 +1,53 @@
+{
+  "id": "20261212-180925-720-vault-raggae-44d1b956",
+  "createdAt": "2026-12-12T23:09:25.7204868Z",
+  "createdAtLocal": "2026-12-12 18:09",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: auto (network: Clopeux-Desktop (local, Windows 11))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger  Branch: main\r\nTools used (this reply): PowerShell, Edit, Write, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 18:09 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "auto",
+    "network": "Clopeux-Desktop (local, Windows 11)",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Write",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger",
+  "summary": "Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS §3/§4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\\Catalogs\\vw-books-search.db (derived, read-only build, swapped in): book + facets, book_isbn, title/about/pop FTS, authors. Built on the real vw-books.db with the gateway idle: 1,000,000 works, 1,293,397 ISBNs, 365,872 authors, 1.40 GB, 2.8 min. Routes GET /v1/books/search (ISBN/title/author/pop/about routing, filters) and /v1/books/authors/{id}; /top?q= uses the title index. About ranking tuned on real data (5,000-match pool, then x popularity). Tests 6 passing. Worked in a temporary sibling clone because local main holds someone's uncommitted WIP; clone deleted. Branch claude/project-thread-upjye0 checked: it is merged PR #233, no books work.",
+  "commands": [
+    "python -m app.books.search build",
+    "gh pr create --draft"
+  ],
+  "files": [
+    "app/books/search.py",
+    "app/books/api.py",
+    "app/config.py",
+    "tests/test_books_search.py",
+    "docs/STATE.md",
+    "docs/PLAN-20261209-BOOKS.md"
+  ],
+  "planPath": "",
+  "contentHash": "44d1b956bbb129470c2655633c84895c7b81d3c55cc84a3631a95956fa1d78af",
+  "git": {
+    "repo": "agent-ledger",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/agent-ledger",
+    "branch": "main",
+    "head": "7760fd68",
+    "hasChanges": true
+  }
+}

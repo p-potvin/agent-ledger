@@ -1,0 +1,44 @@
+{
+  "id": "20261212-043705-358-vault-raggae-e40c2a2a",
+  "createdAt": "2026-12-12T09:37:05.3588395Z",
+  "createdAtLocal": "2026-12-12 04:37",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "commands",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11, local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Bash, runnables API\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 04:37 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11, local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Bash",
+      "runnables API"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Gateway restarted twice via runnables API (runs 1536, 1537). First restart still served tech-oracle 503: %LOCALAPPDATA%\\VaultWares\\raggae\\settings.env overrode GALLERY_MINIVILLE, MINIVILLE_MAPPING, TECH_ORACLE_ROOT to F:\\D_backup (deleted). Repointed them to D: (backup settings.env.bak-20261212), restarted; /v1/oracle/items answers from D:. No other config or runnable references F:\\D_backup. The +611/-281 uncommitted diff in vault-raggae (20 files, written Fri 11 Dec 08:13-08:51: books, lyrics, scenes, catalog UI, Sync-Dupes D:->I:) is another Claude run's unfinished work, left untouched.",
+  "commands": [],
+  "files": [
+    "%LOCALAPPDATA%\\VaultWares\\raggae\\settings.env"
+  ],
+  "planPath": "",
+  "contentHash": "e40c2a2adc86b9668f53ca2de47d859054495cc059f53dce874354e36e6151c5",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a1d97e3",
+    "hasChanges": true
+  }
+}

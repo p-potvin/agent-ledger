@@ -1,0 +1,51 @@
+{
+  "id": "20261212-195036-288-vault-streaming-vw-comet-vps-ovhcloud-c0e0279b",
+  "createdAt": "2026-12-13T00:50:36.2882205Z",
+  "createdAtLocal": "2026-12-12 19:50",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming + vw-comet (vps-ovhcloud)",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local + vps-ovhcloud ssh)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: debrid-egress-proxy\r\nTools used (this reply): Bash, PowerShell, Edit, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 19:50 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local + vps-ovhcloud ssh",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+  "summary": "AllDebrid via home egress: new runnable 89 'Debrid Egress Proxy' on Clopeux-Desktop (vault-streaming web/service/debrid-egress-proxy.py, 100.71.101.21:8796, OVH peer only, CONNECT to alldebrid.com/debrid.it/checkip.amazonaws.com only, login trigger); Windows firewall rule 'Debrid egress proxy 8796 (OVH tailnet only)'; user updated the tailnet ACL. OVH /opt/vw-comet stremthru: STREMTHRU_HTTP_PROXY=http://100.71.101.21:8796, STREMTHRU_TUNNEL=*:false, STREMTHRU_STORE_TUNNEL=*:false,alldebrid:api (backup .bak-<ts>). Verified: AD cached tt8404614 link 7.64 GB real file, RD Shawshank 59.77 GB; proxy log shows only api.alldebrid.com (~5 KB per call). PR p-potvin/vault-streaming#55 (2.21.2, script + STATE.md). Checkout left on branch debrid-egress-proxy so the runnable's script exists until #55 merges.",
+  "commands": [
+    "POST /api/runnables (id 89)",
+    "New-NetFirewallRule -LocalPort 8796 -RemoteAddress 100.67.25.118",
+    "docker compose up -d stremthru"
+  ],
+  "files": [
+    "web/service/debrid-egress-proxy.py",
+    "docs/STATE.md",
+    "/opt/vw-comet/docker-compose.yml"
+  ],
+  "planPath": "",
+  "contentHash": "c0e0279b8ee2a68030fb088cb60d93c913e0ece9212fcbef0215a139262fe924",
+  "git": {
+    "repo": "vault-streaming",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+    "branch": "debrid-egress-proxy",
+    "head": "870d0d2",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "20261212-222959-597-vault-photos-5683d45a",
+  "createdAt": "2026-12-13T03:29:59.5970412Z",
+  "createdAtLocal": "2026-12-12 22:29",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-photos",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-photos  Branch: claude/state-phase1\r\nTools used (this reply): PowerShell, Grep, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 22:29 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "PowerShell",
+      "Grep",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-photos",
+  "summary": "After merges #236/#237/#4/#5: pulled raggae (stash/pop kept another agent's uncommitted work), built raggae-read, restarted runnable 31 and gateway (runnable 21; Restart-Gateway default name stale, Restart-Read uses disabled task). Found Media Sync failing since 18:00 on new D: (no USN journal, WinError 1179) for all drives; vault-raggae#238 skips such volumes (v0.65.1); D: needs fsutil usn createjournal (operator). Indexed F:\\Photos via vw media-index (22,078) and EXIF (21,786; 562 GPS; dates preserved). App checked on PC: F:\\Photos library loads, first tile 0.5s. vault-photos#6 STATE.",
+  "commands": [
+    "cargo build --release -p raggae-read",
+    "POST runnables 31 restart",
+    "Restart-Gateway.ps1 -Name 'Vault-Raggae Gateway'",
+    "vw media-index -Root F:\\Photos -Execute",
+    "python -m app.photos exif --execute"
+  ],
+  "files": [
+    "vault-raggae/app/files/records/sync.py",
+    "vault-photos/docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "5683d45aac445afadaba9dd57d08f783d1d420578861a5bdb79ace8807890c10",
+  "git": {
+    "repo": "vault-photos",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-photos",
+    "branch": "claude/state-phase1",
+    "head": "99cbb0f",
+    "hasChanges": false
+  }
+}

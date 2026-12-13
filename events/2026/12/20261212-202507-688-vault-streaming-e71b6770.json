@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261212-202507-688-vault-streaming-e71b6770",
+    "createdAt":  "2026-12-13T01:25:07.6882868Z",
+    "createdAtLocal":  "2026-12-12 20:25",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: fix/ios-pwa-player\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 20:25 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+    "summary":  "PR #57 amended: restored previous/next/episodes in the mobile player bar; folded the pending workstation changes (user-state sync, ASR tuning, details-modal styling) into the same commit; .bak backups left untracked. Syntax-checked only.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "e71b6770739819c5cb2e7967ca72d451d1b712830a36cc3ca0b1bc3cb83ae858",
+    "git":  {
+                "repo":  "vault-streaming",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+                "branch":  "fix/ios-pwa-player",
+                "head":  "62dc5d2",
+                "hasChanges":  true
+            }
+}
