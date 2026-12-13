@@ -1,0 +1,47 @@
+{
+    "id": "20261213-004850-103-vault-raggae-vault-music-eda534e5",
+    "createdAt": "2026-12-13T05:48:50.103958Z",
+    "createdAtLocal": "2026-12-13 00:48",
+    "timezone": "Eastern Standard Time",
+    "project": "vault-raggae, vault-music",
+    "kind": "code-change",
+    "actor": "Claude",
+    "agentHeader": "Agent: Claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: unknown (network: cloud)\r\nCWD: /home/claude  Branch: claude/restart-by-runnable-id\r\nTools used (this reply): Bash, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-13 00:48 (TZ: Eastern Standard Time)",
+    "runtime": {
+        "role": "main",
+        "model": "claude-opus-5-5",
+        "thinking": "unknown",
+        "mode": "code",
+        "permissions": "unknown",
+        "network": "cloud",
+        "toolsUsed": {},
+        "mcpServersAccessed": {}
+    },
+    "telemetry": {
+        "flags": {},
+        "metrics": null
+    },
+    "workspaceRoot": "/home/claude",
+    "cwd": "/home/claude/vault-raggae",
+    "summary": "Restart scripts now reach their vault-runnables runnable by id, not an editable name (operator ask, Sun 13 Dec). vault-raggae #240 (v0.66.1): scripts/lib/Runnables.ps1 (id lookup checked against the launcher, clear error naming the right id, -Id / env override); Restart-Gateway.ps1 -> runnable 21, Restart-Read.ps1 -> runnable 31 (it still drove the disabled Raggae Read task). vault-music #74 (1.36.1): service start/stop/status + new restart.ps1 drive runnable 35 via the runner API; task.ps1 removed. Cloud session, no PowerShell: not run. Owed on Clopeux-Desktop after merge: pull, run each restart script once.",
+    "commands": [],
+    "files": [
+        "vault-raggae/scripts/lib/Runnables.ps1",
+        "vault-raggae/scripts/Restart-Gateway.ps1",
+        "vault-raggae/scripts/Restart-Read.ps1",
+        "vault-music/service/runnables.ps1",
+        "vault-music/service/restart.ps1",
+        "vault-music/service/start.ps1",
+        "vault-music/service/stop.ps1",
+        "vault-music/service/status.ps1"
+    ],
+    "planPath": "",
+    "contentHash": "eda534e53c2ac8ea65ef2f2e7a04a93f410f8ff991229b2ee4c09de026d9a75c",
+    "git": {
+        "repo": "vault-raggae",
+        "root": "/home/claude/vault-raggae",
+        "branch": "claude/restart-by-runnable-id",
+        "head": "aad3b0f",
+        "hasChanges": false
+    }
+}
