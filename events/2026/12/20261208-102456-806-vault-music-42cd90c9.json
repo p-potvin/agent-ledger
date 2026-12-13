@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261208-102456-806-vault-music-42cd90c9",
+    "createdAt":  "2026-12-08T15:24:56.8065845Z",
+    "createdAtLocal":  "2026-12-08 10:24",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: credits-local-check\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 10:24 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "vault-streaming v2.20.0, PR #49: details modal (people search via TMDB credits, searchable pills, Play first, Add to Watchlist, external links gone, More like this = meaning search), settings columns balanced, Discover lists kept on disk and refreshed in background (was 9-45 s per open), Other Sources status line. Tested + checked in local web build. Proposed vault-raggae get_list fix.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "42cd90c9d39ccc367479d9224dd541d6415027e520d4be98e144b5aea1957f38",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "credits-local-check",
+                "head":  "073c070",
+                "hasChanges":  false
+            }
+}

@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261207-194049-818-shared-tube-abbb17a3",
+    "createdAt":  "2026-12-08T00:40:49.8188436Z",
+    "createdAtLocal":  "2026-12-07 19:40",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 19:40 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "vision-lab window labels: rank-average tagger ensemble added to frame_eval (0.444 mean AP, no gain over the best single tagger, so labels use per-label chosen taggers). New tools window_frames.py (one frame per 20 s moment window, 32,713 windows over 1,248 library videos), frame_taggers --dir/--glob, window_probes.py (EG2 window probes from scene-tag x tagger labels, studio-held-out eval). Runnable 80 \u0027Tube Lab Window Labels\u0027 started (~2 h frames + ~4 h tagging). Neutralised catalogue/site names in one unpushed public ledger event on laptop and PC (public repo hygiene rule).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "abbb17a340197c4393845e3ec31ae4bf130983076217ddfa89260249d0eefaf9",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "8b44e94",
+                "hasChanges":  false
+            }
+}

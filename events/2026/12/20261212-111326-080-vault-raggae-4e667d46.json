@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261212-111326-080-vault-raggae-4e667d46",
+    "createdAt":  "2026-12-12T16:13:26.0809603Z",
+    "createdAtLocal":  "2026-12-12 11:13",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-raggae  Branch: vr-media-sync-absent-drive\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 11:13 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-raggae",
+    "summary":  "vault-raggae: PR 230 Media Sync skips an unplugged drive (no drive synced since Fri 11 Dec 23:00), PR 229 music index bridge calls cut, state notes and asks A35-A37; vault-explorer PR 77 catalog title in Properties. Nothing merged or deployed.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "4e667d46fbcfe0674a585455a3915f63bbc570e59ae56746db560170049aa4bb",
+    "git":  {
+                "repo":  "vault-raggae",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-raggae",
+                "branch":  "vr-media-sync-absent-drive",
+                "head":  "95f7454",
+                "hasChanges":  false
+            }
+}

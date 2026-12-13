@@ -1,0 +1,50 @@
+{
+  "id": "20260812-033322-252-qa-automation-4d94468d",
+  "createdAt": "2026-08-12T07:33:22.2524674Z",
+  "createdAtLocal": "2026-08-12 03:33",
+  "timezone": "Eastern Standard Time",
+  "project": "qa-automation",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\qa-automation  Branch: fix/tor-proxy-qa-repair-v2\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-12 03:33 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\qa-automation",
+  "summary": "Wed, 12 Aug 2026 03:45 - Answered Devin + Gemini review comments on PR #7 and fixed all findings (v1.2.2). All 3 Devin findings verified as real, 2 of them defects in my own prior fix. (1) package.json still mapped 7 npm scripts to the pre-split ./scripts/ root; reproduced 'Cannot find module' for report:search-visibility, which run_continuous_qa.py invokes, so half of every pass kept failing. compile:qa-mouse-paths resolves to scripts/scratch/ not runs/. (2) Popen.kill() killed only the direct child; measured empirically on Windows that the node grandchild survived (pid 9064 alive before and after), holding inherited pipes and orphaning across passes. Now spawns in own process group and kills the tree (taskkill /T /F, killpg), closes pipes, and drops captured output if readers outlive their join instead of racing the buffers. (3) Tor control password no longer defaults to literal 'mypassword'; setup generates a 24-byte CSPRNG secret to gitignored control-password.txt, verified generated pw returns 250 OK while 'mypassword' returns 515. Gemini: README now uses \\C:\\Users\\Clopeux. Also found and fixed a bug I introduced earlier: \\ is empty in param() defaults under Windows PowerShell 5.1 (the host Task Scheduler uses), which broke run-full-qa-tor.ps1 with 'Cannot bind argument'; moved resolution into the script body and re-verified the full task chain. Added PackageJsonScriptPathTest and KillProcessTreeTest; 6/6 pass. PR #7 MERGEABLE.",
+  "commands": [
+    "gh api repos/Prom-King/qa-automation/pulls/7/comments",
+    "npm run report:search-visibility",
+    "python -m unittest tests.test_continuous_qa_runner",
+    "gh pr comment 7"
+  ],
+  "files": [
+    "qa-automation/package.json",
+    "qa-automation/run_continuous_qa.py",
+    "qa-automation/scripts/scratch/setup-tor-rotator.ps1",
+    "qa-automation/scripts/scratch/run-full-qa-tor.ps1",
+    "qa-automation/tests/test_continuous_qa_runner.py",
+    "qa-automation/README.md"
+  ],
+  "planPath": "",
+  "contentHash": "4d94468df6cafd534217675ade825af75e039dab1b0ec874b7d74be7611db504",
+  "git": {
+    "repo": "qa-automation",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/prom-king/qa-automation",
+    "branch": "fix/tor-proxy-qa-repair-v2",
+    "head": "8292ca6",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,42 @@
+﻿{
+    "id":  "20261212-054146-176-general-tasks-0cff8bf5",
+    "createdAt":  "2026-12-12T10:41:46.1768354Z",
+    "createdAtLocal":  "2026-12-12 05:41",
+    "timezone":  "Eastern Standard Time",
+    "project":  "General Tasks",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\AppData\\Roaming\\Claude\\scratch-workspaces\\9a5e4859-2065-4d28-b587-bb7741edfac1\\391da754-05d9-4dc1-b414-276523e7147b\\scratch-2026-12-12-149e1c  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 05:41 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\AppData\\Roaming\\Claude\\scratch-workspaces\\9a5e4859-2065-4d28-b587-bb7741edfac1\\391da754-05d9-4dc1-b414-276523e7147b\\scratch-2026-12-12-149e1c",
+    "summary":  "CLOPEUX-LAPTOP: Prom King work moves to Desktop/Prom-King only (user decision). Confirmed no CLI Remote Control listener remains and the Claude app lists that folder. The old Github Repos/prom-king copy is held open by the Claude desktop app watching shared-tube/.git; all 12 repos there have no unpushed commits or stashes. Nothing deleted.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "0cff8bf54b43e2450cedf899efc459e2383ec161c227af3b03fc6dbfc15a47dc",
+    "git":  null
+}

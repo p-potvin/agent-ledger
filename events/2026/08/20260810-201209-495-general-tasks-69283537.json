@@ -1,0 +1,40 @@
+{
+  "id": "20260810-201209-495-general-tasks-69283537",
+  "createdAt": "2026-08-11T00:12:09.4957836Z",
+  "createdAtLocal": "2026-08-10 20:12",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-10 20:12 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "summary": "Investigated recovery of Claude Desktop (Microsoft Store) sessions. Found %LOCALAPPDATA%\\Packages\\Claude_pzs8sxrjxfjjc contains only SystemAppData\\Helium registry hives (32KB, minimum size, locked) - no LocalState/LocalCache. Get-AppxPackage shows Store app uninstalled. Timeline: package created 05 Aug 01:08, last write 10 Aug 17:43 (uninstall); standalone Squirrel build AnthropicClaude installed 10 Aug 17:44, %APPDATA%\\Claude recreated fresh 17:44:52, updated to 1.26832.0 at 19:59. Store app session data deleted with the package container. No Claude items in Recycle Bin, no orphaned session stores under AppData, no File History. System Restore appears enabled (RPSessionInterval=1) but VSS enumeration requires elevation. Remaining recovery path is an elevated shadow-copy check.",
+  "commands": [
+    "Get-AppxPackage -Name *Claude*",
+    "vssadmin list shadowstorage",
+    "Get-ChildItem $env:LOCALAPPDATA\\Packages\\Claude_pzs8sxrjxfjjc -Recurse -Force"
+  ],
+  "files": [
+    "C:\\Users\\Clopeux\\AppData\\Local\\Packages\\Claude_pzs8sxrjxfjjc\\SystemAppData\\Helium\\User.dat",
+    "C:\\Users\\Clopeux\\AppData\\Roaming\\Claude\\config.json",
+    "C:\\Users\\Clopeux\\AppData\\Local\\AnthropicClaude\\Squirrel-Update.log"
+  ],
+  "planPath": "",
+  "contentHash": "69283537ce8f6e246e2347acf1b28a8b5ee17ba847c10b09e87354efbcddd97b",
+  "git": null
+}

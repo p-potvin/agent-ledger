@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-020607-586-shared-tube-115d00cb",
+    "createdAt":  "2026-12-06T07:06:07.5868301Z",
+    "createdAtLocal":  "2026-12-06 02:06",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 02:06 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Phase 1 probes: vision-lab tools/probes_vocab.py (+tag_vocab.py copy) trains EG2 picture probes on the 388-label vocab (rebuilt from prod tag counts, read-only), held out by studio+female performer; 47.7k looks, mean AP 0.195, 37 usable labels; saved as embeddinggemma-2:picture#v388 in lab probes table, report in G:\\TubeLab\\vocab. Plan doc §11 updated locally (uncommitted); vision-lab tools uncommitted.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "115d00cb2f1b5806f85129efafd91fd8dfffb1abf229d5488905738e91a03f2e",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "586206b",
+                "hasChanges":  true
+            }
+}

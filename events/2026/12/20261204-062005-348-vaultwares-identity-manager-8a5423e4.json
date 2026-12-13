@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-062005-348-vaultwares-identity-manager-8a5423e4",
+    "createdAt":  "2026-12-04T11:20:05.3483391Z",
+    "createdAtLocal":  "2026-12-04 06:20",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vaultwares-identity-manager",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: feat/hand-drawn-logo\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 06:20 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+    "summary":  "Hand-drawn logos wired with -drawn variants (old files kept), 1024 px sources in-repo: python-zipper#25, vault-raggae#198 (anything+catalog, tray uses drawn for every palette), vault-central#57 (dist not committed), vault-explorer#75, vault-streaming#44, vaultwares-identity-manager#18. vault-music skipped (already done). vault-streaming#43 reduced to the one-line castlabs mirror fix after main reached 2.16.2; PC confirmed on castlabs 43.0.0+wvcus so it stays.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "8a5423e43fe1c989800b3bcb71292b2f1361286994959a318600d9ae2f91aa92",
+    "git":  {
+                "repo":  "vaultwares-identity-manager",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+                "branch":  "feat/hand-drawn-logo",
+                "head":  "6cc63b0",
+                "hasChanges":  false
+            }
+}

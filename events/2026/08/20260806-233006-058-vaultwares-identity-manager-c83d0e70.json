@@ -1,0 +1,52 @@
+{
+  "id": "20260806-233006-058-vaultwares-identity-manager-c83d0e70",
+  "createdAt": "2026-08-07T03:30:06.0585998Z",
+  "createdAtLocal": "2026-08-06 23:30",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-06 23:30 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Master-password enrollment implemented (commit 8a5057f on PR #7 branch), completing ADR-004's first half. User confirmed current vault holds only wipeable mock data, so no delicate migration was needed - but the in-place upgrade was implemented anyway because it is trivial and non-destructive: the PIN yields the master key, the master password wraps that SAME key, items are never re-encrypted. DELIVERED: (1) src/api/warden.ts - vault-warden client for GET/PUT /v1/account/key plus the sealed portable keychain stored as a single item in the per-user 'identity' vault (kind 'note'), needing ZERO vault-warden changes. Keychain item is located by the fixed literal name 'vw:keychain:v1' - valid because vault-warden treats item ame as an opaque client blob for user-mode vaults, so the client picks what goes there; it leaks only that the account uses the extension, which having an identity vault already reveals. NOTE there is no item UPDATE endpoint (only POST/GET/DELETE), so putSealedKeychain writes the new blob BEFORE deleting the old one and findKeychainItem takes the highest id - the reverse order could leave a device with nothing to bootstrap from. (2) src/crypto/enrollment.ts - pure, transport-free: validateMasterPassword (length>=12 plus digits-only rejection; deliberately NO composition rules since they push toward Password1! and buy nothing against the offline attack this password actually faces), buildEnrollment, and assertBundleOpens which re-derives the master key from the freshly built blob and re-opens the sealed keychain from it exactly as a fresh device would, so a bad KDF/wrapping/serialisation throws BEFORE upload. (3) Background handlers GET_ENROLLMENT_STATE (4 states: uninitialised/local-only/enrolled/remote-available, plus a eachable flag since three of them look identical",
+  "commands": [
+    "npm test",
+    "npm run test:portability",
+    "npm run build",
+    "curl 127.0.0.1:9444/health",
+    "tailscale status",
+    "git push"
+  ],
+  "files": [
+    "src/api/warden.ts",
+    "src/crypto/enrollment.ts",
+    "src/vault/EnrollPanel.tsx",
+    "src/background/index.ts",
+    "src/vault/App.tsx",
+    "test/account-portability.mjs"
+  ],
+  "planPath": "",
+  "contentHash": "c83d0e70b9489ed37ed957c2f67da10de9f314bce8a2cbdc4701257960fd8451",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "8a5057f",
+    "hasChanges": true
+  }
+}

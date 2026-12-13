@@ -1,0 +1,48 @@
+{
+  "id": "20260811-151748-690-vault-tv-f11d351b",
+  "createdAt": "2026-08-11T19:17:48.6905075Z",
+  "createdAtLocal": "2026-08-11 15:17",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-navigation-rework\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-11 15:17 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Deployed the navigation rework to living-room-tv and verified on hardware (Tue, 11 Aug 2026 15:30). Device is an onn 4K Streaming Box (Google TV), tailnet 100.93.218.48, reachable for adb only on its LAN address 10.0.0.176:5555 (tailscale IP does not accept 5555). Built with scripts/build-android.ps1 -Configuration debug (comet mode from .env.local) then gradlew assembleDebug, installed with adb install -r. Three device-only defects found and fixed on branch feat/tv-navigation-rework (commit 6e4b822, PR #13): (1) MainActivity.shouldOverrideUrlLoading returned true for every non-asset host, and since API 21 that callback also fires for subframe navigations, so it blocked the YouTube trailer iframe entirely - now allows the youtube/youtube-nocookie embed hosts in subframes only, main frame still locked; (2) Shell.enterContent ran before the destination finished fetching, so focus went to the first feed pill and the grid showed no highlight - added awaitEntryPoint, a MutationObserver that parks focus on .tv-main and claims [data-autofocus] when it appears, standing down if focus moves first; (3) continueWatchingFromHistory now drops untitled history entries, which older builds wrote with no title/poster and which rendered as blank cards. Also added the origin param to the YouTube embed URL so onError postMessages arrive. Verified by screencap: rail collapse to fullscreen grid, 5 columns, focus ring on first poster, Series picker on Lioness opening at S01E01 with S1/S2/S3 pills and episode stills, and a KinoCheck trailer playing behind it - the embed risk flagged in PR #13 is resolved on this hardware. Full suite 42 files green after the fixes. Remaining cosmetic issue: a dark inset frame around the trailer",
+  "commands": [
+    "adb connect 10.0.0.176:5555",
+    "pwsh -File scripts/build-android.ps1 -Configuration debug",
+    "gradlew.bat assembleDebug",
+    "adb install -r app-debug.apk"
+  ],
+  "files": [
+    "android/app/src/main/java/app/vaultwares/tv/MainActivity.kt",
+    "src/components/Shell.tsx",
+    "src/components/TrailerPreview.tsx",
+    "src/api/viewModels.ts"
+  ],
+  "planPath": "",
+  "contentHash": "f11d351ba99ba2ce4a1eff26bb4561b49588d89ad18077a0a4ed664739e5669c",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-navigation-rework",
+    "head": "6e4b822",
+    "hasChanges": true
+  }
+}

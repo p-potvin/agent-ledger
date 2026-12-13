@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261211-081408-837-panopticam-19a8cee3",
+    "createdAt":  "2026-12-11T13:14:08.8373970Z",
+    "createdAtLocal":  "2026-12-11 08:14",
+    "timezone":  "Eastern Standard Time",
+    "project":  "panopticam",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Prom-King\\panopticam  Branch: fix/harvest-work-tidy\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-11 08:14 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Prom-King\\panopticam",
+    "summary":  "Panopticam: rebased harvest-tidy branch onto main\u0027s v0.77.1 as v0.77.2 (288 tests pass, pushed); measured box (vision tower 2.2 of 4 cores); HANDOFF question 19 on hosting after greencloud with priced options",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "19a8cee3463e70c29577a62bf26c571f9792ae0c5cee80f360c3694d20e91da9",
+    "git":  {
+                "repo":  "panopticam",
+                "root":  "C:/Users/Clopeux/Desktop/Prom-King/panopticam",
+                "branch":  "fix/harvest-work-tidy",
+                "head":  "60e0f32",
+                "hasChanges":  false
+            }
+}

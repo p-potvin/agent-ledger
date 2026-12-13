@@ -1,0 +1,53 @@
+{
+  "id": "20260812-104106-083-linformaticien-26181dd3",
+  "createdAt": "2026-08-12T14:41:06.0831490Z",
+  "createdAtLocal": "2026-08-12 10:41",
+  "timezone": "Eastern Standard Time",
+  "project": "linformaticien",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\linformaticien  Branch: fix/promote-status-readlink\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-12 10:41 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\linformaticien",
+  "summary": "Wed, 12 Aug 2026 10:45 - Installed the full deploy path for linformaticien on greencloud-vps, user-authorized. Created /var/www/linformaticien{,/releases} and /var/www/linformaticien-src owned vwdeploy (had to chown the parent - install -d left it root:root). Installed deploy-linformaticien.sh and promote-linformaticien.sh to /var/www/deploy-scripts root:vwdeploy 0750, verified LF endings on the box. Issued two Let's Encrypt certs via a temporary ACME-only bootstrap vhost (no default_server existed, so port 80 for these names would have fallen through to the alphabetically-first vhost): linformaticien.ca covering apex+www+letechnicien.top+www+le.technicien.top, and dev.linformaticien.ca. Removed the bootstrap, installed the real vhosts, nginx -t + reload. Added dnsmasq host-record dev.linformaticien.ca -> 100.73.93.84 and restarted dnsmasq. Inserted the p-potvin/linformaticien target into /etc/vw-webhookd/config.yml via python3 (targets: is NOT the last key - notifications: follows, so appending at EOF would have corrupted it); backed up to config.yml.bak-20260812-linformaticien, validated with yaml.safe_load (14 targets, notifications intact, 0 CR bytes), restarted vw-webhookd. Ran the deploy script manually twice as vwdeploy - first at the feature branch SHA, then at merge commit 8956c501 after the user merged PR #1 mid-session - both exit 0. VERIFIED: dev.linformaticien.ca 200 over tailnet serving v0.1.0; linformaticien.ca 404 (prod deliberately NOT promoted - site still carries placeholder name/phone/email and publishing those on a live business domain would be wrong); all four alternate hostnames 301 to https://linformaticien.ca/; http->https 301; certbot renew --dry-run succeeded for both certs against the real vhosts, confirming the acme-challenge location survives bootstrap removal; vw-webhookd/nginx/dnsmasq active; hooks health 200. Found and fixed a real bug during verification: readlink -f canonicalizes non-existent paths and exits 0, so promote --status reported 'prod ->",
+  "commands": [
+    "certbot certonly --webroot (x2)",
+    "nginx -t + systemctl reload nginx",
+    "python3 config.yml insert + yaml.safe_load validate",
+    "systemctl restart vw-webhookd dnsmasq",
+    "sudo -u vwdeploy deploy-linformaticien.sh",
+    "certbot renew --dry-run",
+    "gh pr create (PR #2)"
+  ],
+  "files": [
+    "/etc/nginx/sites-available/linformaticien.ca.conf",
+    "/etc/nginx/sites-available/dev.linformaticien.ca.conf",
+    "/etc/vw-webhookd/config.yml",
+    "/etc/dnsmasq.d/vaultwares-tailnet.conf",
+    "/var/www/deploy-scripts/deploy-linformaticien.sh",
+    "/var/www/deploy-scripts/promote-linformaticien.sh"
+  ],
+  "planPath": "",
+  "contentHash": "26181dd32fe5dd5618181613f2fb0b9e4c59bd90c355029a0896b16487f6ad94",
+  "git": {
+    "repo": "linformaticien",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/linformaticien",
+    "branch": "fix/promote-status-readlink",
+    "head": "772eaf8",
+    "hasChanges": false
+  }
+}

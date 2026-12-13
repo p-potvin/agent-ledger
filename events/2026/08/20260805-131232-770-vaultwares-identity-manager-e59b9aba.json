@@ -1,0 +1,63 @@
+{
+  "id": "20260805-131232-770-vaultwares-identity-manager-e59b9aba",
+  "createdAt": "2026-08-05T17:12:32.7701996Z",
+  "createdAtLocal": "2026-08-05 13:12",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-05 13:12 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Shipped v2.1.0 on branch vw-codex-passkeys-identities-autofill; PR #7 opened against main (never pushed to main per workstation rule). THREE DELIVERABLES. (1) PASSKEYS - extension is now a real WebAuthn authenticator, not a storage record. New src/webauthn/: encoding.ts (base64url, CTAP2-canonical CBOR encoder, COSE_Key, raw-r||s to ASN.1 DER), authenticator.ts (P-256 keygen, authData, attestationObject fmt=none, assertion signing, isRpIdAllowed), inject.ts (MAIN world document_start, replaces navigator.credentials, rebuilds PublicKeyCredential on the real prototype so instanceof passes, provides getTransports/getPublicKey/getPublicKeyAlgorithm/getAuthenticatorData), bridge.ts (ISOLATED, re-derives origin from window.location instead of trusting page claim), consent.ts (closed shadow root, verified unreadable from page), service.ts (vault-backed credential lookup/storage), protocol.ts, types.ts. KEY DECISIONS: signCount constant 0 because a synced vault is a deliberately cloned authenticator and a drifting counter reads as compromise to RPs; AAGUID zeroed to match fmt=none; PIN NEVER entered in page context - locked vault opens extension UI and prompt polls for unlock; rpId validated against origin; browser/security-key fallback on every prompt plus passkeysEnabled setting; conditional mediation passed through not swallowed. (2) IDENTITIES WITHOUT AI - manual create/edit now drive the same IdentityEditorModal (mode create|edit|review), generation demoted to optional filler that falls back to blank form on failure; added Edit action to IdentityDetailView and UPDATE_IDENTITY wiring. (3) FIELD DETECTION REWRITE - new src/content/detect.ts (open shadow-root traversal, autocomplete-attribute-first role mapping, per-form scoping, visibility filter, login/signup/changePassword/payment classification), menu.ts (closed shadow root, keyboard nav, flip-above positioning), save-prompt.ts, tokens.ts (mirrors revisited.css Console tokens for in-page UI); index.ts now MutationObserver-debounced rescan plus save-login flow held in background across the navigation a submit causes. ALSO: fixed latent bug where getSettings() returned stored settings as-is",
+  "commands": [
+    "npm run typecheck",
+    "npm run test:webauthn",
+    "npm run build",
+    "git checkout -b vw-codex-passkeys-identities-autofill",
+    "git push -u origin vw-codex-passkeys-identities-autofill",
+    "gh pr create --base main"
+  ],
+  "files": [
+    "src/webauthn/authenticator.ts",
+    "src/webauthn/encoding.ts",
+    "src/webauthn/inject.ts",
+    "src/webauthn/bridge.ts",
+    "src/webauthn/consent.ts",
+    "src/webauthn/service.ts",
+    "src/content/detect.ts",
+    "src/content/menu.ts",
+    "src/content/save-prompt.ts",
+    "src/content/index.ts",
+    "src/vault/App.tsx",
+    "src/background/index.ts",
+    "src/utils/storage.ts",
+    "src/i18n/strings.ts",
+    "test/webauthn-conformance.mjs",
+    "manifest.json",
+    "docs/passkeys.md"
+  ],
+  "planPath": "",
+  "contentHash": "e59b9aba04244d978059d0fb4b1ad6bcc5fa180931d64dea92c341421c0f0034",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "be1d796",
+    "hasChanges": true
+  }
+}

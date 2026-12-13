@@ -1,0 +1,55 @@
+{
+  "id": "20260807-145435-071-vaultwares-identity-manager-acffabfc",
+  "createdAt": "2026-08-07T18:54:35.0713623Z",
+  "createdAtLocal": "2026-08-07 14:54",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 14:54 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Built and deployed the mobile vault PWA (live, tailnet-only, at https://warden.vaultwares.ca/). Found and fixed two identity blockers in vault-warden first: users were keyed on the Tailscale node StableID rather than UserProfile.ID, so desktop and iPhone would have gotten separate identity vaults and the phone would have opened empty; and the X-VW-Local-Token branch fired for every nginx-proxied request (request.client.host is always 127.0.0.1 behind the proxy), giving the extension a third distinct account. vault-warden PRs #2+#3 merged and deployed to greencloud (f33c221), replacing the legacy 377-line build; new deploy scripts for both services registered with vw-webhookd. Storage seam extracted (src/platform/store.ts: chrome.storage in the extension, IndexedDB on web, memory-only session area holding the master key). PWA shell: unlock via master password, list, search, one-tap copy with 30s clipboard clear, live TOTP, offline shell with no vault data in Cache Storage. Removed Access-Control-Allow-Origin:* from the warden vhost (real hole: warden authenticates by source IP, so any page on a tailnet device could read /v1/vaults). SECURITY: commit 4220810 (not mine) pushed a full recovery kit to this public repo; untracked and gitignored, user has agreed to rotate the keychain before real data goes in. Verified: npm test 33/33, typecheck clean, extension still builds, test:warden-live 18/18 against the deployed service, and a browser run against a seeded vault (since wiped) confirmed 6 items decrypting through ML-KEM-768, search, reveal, TOTP, lock-on-reload, and no /v1/ paths in the SW cache.",
+  "commands": [
+    "ssh root@100.73.93.84 /var/www/deploy-scripts/deploy-vault-warden.sh",
+    "ssh root@100.73.93.84 /var/www/deploy-scripts/deploy-vaultwares-pwa.sh 847235d",
+    "npm run build:pwa",
+    "npm run test:warden-live",
+    "gh pr merge 2 --squash; gh pr merge 3 --squash"
+  ],
+  "files": [
+    "vault-warden/vault_warden/app.py",
+    "vault-warden/tests/test_identity_scope.py",
+    "vault-warden/ops/deploy/deploy-vault-warden.sh",
+    "src/platform/store.ts",
+    "src/mobile/App.tsx",
+    "src/mobile/session.ts",
+    "src/mobile/service-worker.ts",
+    "ops/nginx/warden.vaultwares.ca.conf",
+    "ops/deploy/deploy-vaultwares-pwa.sh",
+    "docs/handoff-pwa-ios.md"
+  ],
+  "planPath": "",
+  "contentHash": "acffabfc8c1f2e0c009e338566bf414ffa3a8420cd52a9f17f9f2ea6ad00f743",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "9af66ec",
+    "hasChanges": false
+  }
+}

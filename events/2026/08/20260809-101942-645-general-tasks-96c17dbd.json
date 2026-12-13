@@ -1,0 +1,43 @@
+{
+  "id": "20260809-101942-645-general-tasks-96c17dbd",
+  "createdAt": "2026-08-09T14:19:42.6455573Z",
+  "createdAtLocal": "2026-08-09 10:19",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-09 10:19 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "summary": "Built agent-evals: five shipped VaultWares defects with verified ground truth as a review-harness probe set (P1 node-vs-user identity scoping, P2 unassigned DRILL_DSN, P3 unpadded icon declared maskable, P4 grep -q + pipefail SIGPIPE, P5 backing up live PGDATA). Devin CLI dispatch now working after user auth: devin -p --permission-mode auto --model glm-5-2 --prompt-file F. First scored run GLM-5.2 High free: 2/10 (only P2) with 3 confident false positives, two rated CRITICAL/High. On P3 it surfaced the exact defect line and filed it under Not defects. Notable variance: P4 was found precisely in a tool-reading condition and missed when inlined, same model same bytes - single runs are not evidence, need n>=3. Four methodology defects found and fixed while building: permission-mode auto aborted whole responses non-interactively; repo CLAUDE.md leaked into probes; bash parameter expansion corrupted every 2>&1 into 2>PLACEHOLDER1 via unescaped ampersand; P3 originally pointed at HTML where the defect was in a PNG.",
+  "commands": [
+    "devin.exe auth status",
+    "devin.exe models list",
+    "./run.sh glm-5-2 devin.exe -p --model glm-5-2 --prompt-file {promptfile}",
+    "git init agent-evals"
+  ],
+  "files": [
+    "agent-evals/README.md",
+    "agent-evals/RESULTS.md",
+    "agent-evals/run.sh",
+    "agent-evals/fixtures/vw-backup.sh",
+    "agent-evals/fixtures/dump-vault-db.sh"
+  ],
+  "planPath": "",
+  "contentHash": "96c17dbd8e74e163a8773e96d76ab538930f10e095cdf123675c3cf9fb4b56ca",
+  "git": null
+}

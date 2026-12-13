@@ -1,0 +1,53 @@
+{
+  "id": "20260811-145520-757-vault-tv-2cd58578",
+  "createdAt": "2026-08-11T18:55:20.7578118Z",
+  "createdAtLocal": "2026-08-11 14:55",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-navigation-rework\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-11 14:55 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Navigation rework shipped as PR #13 on branch feat/tv-navigation-rework (Tue, 11 Aug 2026 15:05). Version 0.1.2 -> 0.2.0, index.html comment bumped. Movies/Series split into separate destinations, each one full-width paging grid with Trending/Popular/Top-Rated feed pills; Home sections rendered as single horizontal rows with Continue Watching first; nav rail auto-hides on entering content (grid track collapses 240px->0, content 723->963px, grid 4->5 cols) and returns on LEFT or first BACK, second BACK exits via existing setBackAvailability ladder; root routes reset the stack instead of pushing. Arrow movement handed entirely to geometric spatialNavigation; removed the querySelector cross-rail hop that always landed on card 0 and the paging trap that made the next section unreachable. Browse/home state lifted into App so BACK restores position instead of refetching. New SeriesScreen replaces the native <select> season picker; opens on the resumed episode via history merged into mediaDetails/seasonDetails. New trailerClient (KinoCheck keyless -> TMDB, cached, episode clips on 800ms dwell only) and TrailerPreview iframe with onError fallback. Fixed: TMDB language qc-CA -> fr-CA at the boundary only; history entries written with empty title/poster/kind; test suite silently hitting live TMDB (network now blocked in src/test/setup.ts, added npm run dev:mock + .env.test). Fixed a StrictMode double-mount bug that left HomeScreen stuck on its spinner, caught only by driving the real app. Verified: 262 tests across 42 files pass, tsc clean, vite build clean, browser-driven layout measurements at the 1024x576 TV canvas. Open risks: YouTube embed unproven on Fire TV hardware; home rows 324px so one full row plus a peek at 576px canvas height; tv.css",
+  "commands": [
+    "git checkout -b feat/tv-navigation-rework",
+    "npx vitest run",
+    "npm run build",
+    "gh pr create --repo p-potvin/vault-tv"
+  ],
+  "files": [
+    "src/components/Shell.tsx",
+    "src/features/series/SeriesScreen.tsx",
+    "src/features/browse/BrowseScreen.tsx",
+    "src/features/home/HomeScreen.tsx",
+    "src/api/trailerClient.ts",
+    "src/components/useCardCollection.ts",
+    "src/styles/tv.css",
+    "src/api/tmdbClient.ts",
+    "src/api/cometTvClient.ts"
+  ],
+  "planPath": "",
+  "contentHash": "2cd58578acd3742c8270706763fe9d92fca7e7a52d2a0510c9726618b3952195",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-navigation-rework",
+    "head": "e211d9c",
+    "hasChanges": true
+  }
+}

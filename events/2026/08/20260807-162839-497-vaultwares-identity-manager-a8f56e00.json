@@ -1,0 +1,53 @@
+{
+  "id": "20260807-162839-497-vaultwares-identity-manager-a8f56e00",
+  "createdAt": "2026-08-07T20:28:39.4973146Z",
+  "createdAtLocal": "2026-08-07 16:28",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 16:28 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Mobile UX round from phone feedback. Added /v1/whoami to vault-warden (PR #5, merged, deployed 07c51cd) and used it to give the PWA unlock form a readonly autocomplete=username field - iOS Password AutoFill will not offer a saved credential back to a lone password box, which is why Safari offered to SAVE the master password but never suggested it. Clipboard clear 30s->2min (30s was counterproductive: the password evaporated mid-paste so you copied it again, spending MORE time on the clipboard). Background lock 2min->10min. Whole detail row is now the copy target (measured 359x75 at 375px, 311x75 where the reveal eye shares the row) with reveal as a separate stopPropagation button so looking never copies. Type scale up: base 16->18px, list rows 60->72px, avatars 40->46, TOTP 1.375->1.625rem. Found and fixed a deploy bug: the service worker keyed its cache on the package version, which never moves between builds, so activate never cleared a stale cache and cache-first served the previous bundle forever - shipped fixes would not have reached installed clients. Cache name now carries a per-build id. Added scripts/mock-warden.mjs, a fixture vault-warden built with the real crypto, because no unlocked screen could otherwise be verified without enrolling a throwaway password over the user's live account key. Verified in a 375x812 viewport against the mock: 8 items decrypt, autofill association correct (username+current-password same form, field in layout), eye reveals without copying, constants confirmed folded into the shipped bundle (6e5 and Math.round(120)). Deployed 87bbc10.",
+  "commands": [
+    "gh pr merge 5 --squash",
+    "ssh root@100.73.93.84 /var/www/deploy-scripts/deploy-vault-warden.sh",
+    "npm run mock:warden",
+    "ssh root@100.73.93.84 /var/www/deploy-scripts/deploy-vaultwares-pwa.sh 87bbc10"
+  ],
+  "files": [
+    "vault_warden/app.py",
+    "src/mobile/App.tsx",
+    "src/mobile/clipboard.ts",
+    "src/mobile/mobile.css",
+    "src/mobile/service-worker.ts",
+    "src/mobile/session.ts",
+    "src/api/warden.ts",
+    "scripts/mock-warden.mjs",
+    "webpack.pwa.config.js"
+  ],
+  "planPath": "",
+  "contentHash": "a8f56e00bd789de33caea058f3a3e64bdd2584c560840a757bfc43232cf226a6",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "87bbc10",
+    "hasChanges": false
+  }
+}

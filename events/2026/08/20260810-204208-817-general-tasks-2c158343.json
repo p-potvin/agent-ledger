@@ -1,0 +1,40 @@
+{
+  "id": "20260810-204208-817-general-tasks-2c158343",
+  "createdAt": "2026-08-11T00:42:08.8175326Z",
+  "createdAtLocal": "2026-08-10 20:42",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "plan",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-10 20:42 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "summary": "Reviewed all 52 git repos under Desktop\\Github Repos for uncommitted/unpushed work. 47 clean. Findings: vault-warden has uncommitted submodule addition (.gitmodules + vaultwares-themes at published d04956c + 10.4MB assets/ PNGs, private repo, no conflicts); wander has submodule pointer bump 67200f1->66c6638 (published, safe); vault-explorer has real dep upgrade (electron 41.2.1->41.10.4, electron-builder 26.8.1->26.15.3, playwright 1.59.1->1.62.1, new electron-winstaller 5.4.0 misplaced in dependencies not devDependencies) overlapping open dependabot PR #42, plus BENCHMARKS.md appended with 24 all-FAILED junk rows to exclude; vaultwares-docs branch vw-codex-userprofile-paths is ahead 1/behind 7 on its OWN remote with all 29 files overlapping, local commit deletes pnpm-lock.yaml and trims summaries that remote commit a5188df updated - push would risk regressing PR #27, flagged for user decision; agent-ledger dirty files are generated CHANGES.html/md + event JSONs, not PR-worthy. Secrets scan on all diffs: 112 pattern hits, all false positives, no secret values. No PRs created yet - awaiting user decision.",
+  "commands": [
+    "git status --porcelain across 52 repos",
+    "gh pr list --repo p-potvin/<repo> --state open",
+    "git branch -r --contains <submodule sha>"
+  ],
+  "files": [
+    "vault-warden/.gitmodules",
+    "vault-explorer/package.json",
+    "vaultwares-docs/instructions/summaries/PR_POLICY.md"
+  ],
+  "planPath": "",
+  "contentHash": "2c158343560086b4c0435ad8cf661d51a3ac7e96a221bb9e161aac912c68f086",
+  "git": null
+}

@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261208-055956-447-vault-raggae-cd4fc624",
+    "createdAt":  "2026-12-08T10:59:56.4471874Z",
+    "createdAtLocal":  "2026-12-08 05:59",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae",
+    "kind":  "commands",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-raggae  Branch: mirror-credits\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 05:59 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-raggae",
+    "summary":  "Clopeux-Laptop: set up Anything (Everything replacement, vault-raggae v0.56.0). Built raggae-files + Tauri app (NSIS). Installed AnythingIndex service elevated (Automatic, restart on failure) with index C:\\ProgramData\\VaultWares\\anything (laptop has only C:); C: built 1.16M files/295k folders in 24s. App installed per-user to %LOCALAPPDATA%\\Anything, HKCU Run entry \u0027Anything\u0027 for launch at sign-in. No repo changes.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "cd4fc62485eba497708b8c410994b351833e17b006c4dc09680f2b4b98d35ef6",
+    "git":  {
+                "repo":  "vault-raggae",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-raggae",
+                "branch":  "mirror-credits",
+                "head":  "c3702a3",
+                "hasChanges":  false
+            }
+}

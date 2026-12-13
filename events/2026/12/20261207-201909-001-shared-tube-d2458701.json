@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261207-201909-001-shared-tube-d2458701",
+    "createdAt":  "2026-12-08T01:19:09.0018633Z",
+    "createdAtLocal":  "2026-12-07 20:19",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 20:19 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "vision-lab v0.1.5-v0.1.7 (Mon, 07 Dec 2026 20:30): Review tab in the lab web UI for frame pseudo-labels (verdict buttons, keyboard, bulk, summary, export/import, review_verdicts table; window probes apply verdicts); For you now uses the lab\u0027s own watch history instead of the removed local media-catalog app DB (fixed 500); photo-set fetcher for weak act positives (polite, robots-honouring, 2 s spacing, trial of 2 sets); restart script now uses the runnables API. Window-label tagging job running on both GPUs.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "d2458701749efcfd6668fbc20d801b7767953fe1067ccfdff6728febe367a72f",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "8b44e94",
+                "hasChanges":  false
+            }
+}

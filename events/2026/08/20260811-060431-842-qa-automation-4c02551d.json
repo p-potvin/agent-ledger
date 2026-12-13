@@ -1,0 +1,51 @@
+{
+  "id": "20260811-060431-842-qa-automation-4c02551d",
+  "createdAt": "2026-08-11T10:04:31.8423958Z",
+  "createdAtLocal": "2026-08-11 06:04",
+  "timezone": "Eastern Standard Time",
+  "project": "qa-automation",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\qa-automation  Branch: fix/tor-proxy-qa-repair-v2\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-11 06:04 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\qa-automation",
+  "summary": "Tue, 11 Aug 2026 06:10 - Repaired qa-automation, the 'Prom-King Full QA Tor Run' scheduled task, and the Tor proxy. OVH: qa_runner had been wedged since Jul 12 (un-timed subprocess.run); proxy rotation could never work (docker CLI API 1.41 vs daemon 1.44+); all 233 mullvad-configs shared one device key whose handshake is rejected. Replaced wireproxy with a Tor container (SOCKS 9050 / control 9051), rotation via NEWNYM, dropped the docker.sock mount, added QA_SCRIPT_TIMEOUT_SECONDS kill, and real proxy probing (configured -> fresh IPoasis -> Tor). Found the stored SEARCH_PROXY_URLS credential stale while the IPoasis account is healthy; runner now mints a session credential. Clopeux-Laptop: Portable-Tor-Proxy-Rotator was missing entirely (gitignored, no setup path) - provisioned tor.exe + geoip/geoip6 + torrc_rotator (3 SOCKS ports 20000-20002, control 9051), registered the scheduled task, and verified the full chain. Root cause of ERR_TIMED_OUT was missing geoip: country-scoped ExitNodes with StrictNodes=1 leaves zero usable exits (enough-dir-info=0) while the control port still returns 250 OK. Verified with real traffic: distinct Tor exits per port, IsTor:true, NEWNYM rotation, scheduled task crawled all 3 tube sites concurrently at HTTP 200 with 0 failures, OVH stealth run completed 100 pages all 200. PR #7 opened against main; PR #6 closed as built on a stale pre-restructure clone.",
+  "commands": [
+    "sudo docker compose up -d tor",
+    "curl --socks5-hostname 127.0.0.1:9050 https://check.torproject.org/api/ip",
+    ".\\scripts\\scratch\\setup-tor-rotator.ps1",
+    ".\\scripts\\scratch\\register-scheduled-task.ps1 -RunLevel Limited",
+    "gh pr create --base main"
+  ],
+  "files": [
+    "qa-automation/run_continuous_qa.py",
+    "qa-automation/scripts/scratch/setup-tor-rotator.ps1",
+    "qa-automation/scripts/scratch/run-full-qa-tor.ps1",
+    "qa-automation/scripts/scratch/register-scheduled-task.ps1",
+    "qa-automation/tests/test_continuous_qa_runner.py",
+    "qa-automation/README.md"
+  ],
+  "planPath": "",
+  "contentHash": "4c02551d25505714b0e5f144a717ba9b2d77c76982b4b0883bb5adade6a3f4ed",
+  "git": {
+    "repo": "qa-automation",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/prom-king/qa-automation",
+    "branch": "fix/tor-proxy-qa-repair-v2",
+    "head": "4ff6deb",
+    "hasChanges": false
+  }
+}

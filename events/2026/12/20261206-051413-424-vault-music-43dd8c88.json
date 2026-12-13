@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-051413-424-vault-music-43dd8c88",
+    "createdAt":  "2026-12-06T10:14:13.4246435Z",
+    "createdAtLocal":  "2026-12-06 05:14",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: case-insensitive-names\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 05:14 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "vault-music PR #45 review fixes (Sun, 06 Dec 2026): an empty parts list no longer runs every clean-up part (run takes it as is, the route refuses it with 400); the Apple Music suite skips its library tests on a machine without Apple Music; AGENTS.md test prerequisites corrected. Fix merged into #46, #47 and #48; 26/26 suites pass.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "43dd8c8829802cdee7611d9a365473b2a9e73b2bcb304e72fb940dfdb41aa819",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "case-insensitive-names",
+                "head":  "41eb434",
+                "hasChanges":  false
+            }
+}

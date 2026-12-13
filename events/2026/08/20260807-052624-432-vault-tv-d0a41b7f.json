@@ -1,0 +1,51 @@
+{
+  "id": "20260807-052624-432-vault-tv-d0a41b7f",
+  "createdAt": "2026-08-07T09:26:24.4329335Z",
+  "createdAtLocal": "2026-08-07 05:26",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 05:26 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Set up the vault-tv build environment on the Clopeux workstation. Node 26.3.1/pnpm 11.3.0/git were already present; Java and the Android SDK were missing. Installed Temurin 17 JDK via winget and Android cmdline-tools 11076708 into C:\\Users\\Clopeux\\Android\\Sdk, then installed platform-tools, platforms;android-36 and build-tools;34.0.0 via sdkmanager (SDK licenses accepted). Set persistent User env vars JAVA_HOME, ANDROID_HOME, ANDROID_SDK_ROOT and appended platform-tools, cmdline-tools/latest/bin and the JDK bin to User PATH. Verified end to end: pnpm typecheck clean, vite build plus asset staging, gradlew assembleDebug BUILD SUCCESSFUL in 5m06s producing a 6.72 MB self-contained app-debug.apk containing assets/web/index.html and the hls/index bundles. adb 1.0.41 daemon starts, no device attached yet (awaiting the Google TV address). Found and fixed a test-environment defect: Node 22+ installs a built-in localStorage global on globalThis that shadows the jsdom one unless --localstorage-file is passed, so bare localStorage resolved to undefined and both LocalStorageAuthStorage tests failed; sessionStorage was unaffected. CI pins Node 20 so the suite stayed green there. Added a configurable-property in-memory Storage shim to src/test/setup.ts, guarded by typeof localStorage === undefined so Node 20 keeps using jsdom. Result 143/143 tests pass, was 141 passed 2 failed. Shipped as PR #7 on branch fix/node26-localstorage-test-shim, not pushed to main. SECURITY FINDING, pre-existing and not introduced here: android/app/src/main/assets/web is a tracked directory of built Vite bundles, and both the committed bundle at HEAD and any local rebuild contain the real VITE_COMET_STREAM_BASE, which embeds debrid credentials, and the VITE_TMDB_BEARER_TOKEN baked in at build time. Repo is private, which limits exposure, but the credentials are in git history. Deliberately restored the rebuilt",
+  "commands": [
+    "winget install --id EclipseAdoptium.Temurin.17.JDK -e",
+    "sdkmanager --sdk_root=C:\\Users\\Clopeux\\Android\\Sdk platform-tools platforms;android-36 build-tools;34.0.0",
+    "pwsh -File scripts/build-android.ps1 -Configuration debug",
+    "cd android; .\\gradlew.bat assembleDebug --no-daemon",
+    "pnpm test",
+    "pnpm typecheck",
+    "gh pr create --base main --head fix/node26-localstorage-test-shim"
+  ],
+  "files": [
+    "src/test/setup.ts",
+    "android/app/build/outputs/apk/debug/app-debug.apk",
+    "android/app/src/main/assets/web/",
+    ".env.local"
+  ],
+  "planPath": "",
+  "contentHash": "d0a41b7f46caedd5f19eaffab62d9c0f192a1d1e5664507534c6b07940d15dc3",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "main",
+    "head": "cca182f",
+    "hasChanges": false
+  }
+}

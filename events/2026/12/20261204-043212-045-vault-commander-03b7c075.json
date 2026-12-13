@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-043212-045-vault-commander-03b7c075",
+    "createdAt":  "2026-12-04T09:32:12.0457895Z",
+    "createdAtLocal":  "2026-12-04 04:32",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-commander",
+    "kind":  "commands",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-commander  Branch: feat/hub-tailnet-gateway-secret\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 04:32 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-commander",
+    "summary":  "Gateway secret: .access copy was stale (matched only a June nginx backup); refreshed .access/api-gateway-header.txt on laptop and Clopeux-Desktop to the live value used by OVH vaultwares-api and the OVH/greencloud nginx snippets (backups kept as .bak-20261204). vault-commander PR #41: hub now reads the secret from .access (9c4e447); end-to-end test on the PC: 403/403/200. PC git: global url.insteadOf to SSH for github.com, all repos fetch except clipit; fast-forwarded health-ledger, python-zipper, vault-explorer; vault-central refused (local package.json edits). vault-raggae on the PC is current (0.47.0, restarted 04:15).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "03b7c075e0b32a2c267ba4fa40297e31919cc3b2446ce329dd43082cbb1a1236",
+    "git":  {
+                "repo":  "vault-commander",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-commander",
+                "branch":  "feat/hub-tailnet-gateway-secret",
+                "head":  "9c4e447",
+                "hasChanges":  false
+            }
+}

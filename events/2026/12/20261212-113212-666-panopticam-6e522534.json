@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261212-113212-666-panopticam-6e522534",
+    "createdAt":  "2026-12-12T16:32:12.6666815Z",
+    "createdAtLocal":  "2026-12-12 11:32",
+    "timezone":  "Eastern Standard Time",
+    "project":  "panopticam",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 11:32 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Prom-King\\panopticam",
+    "summary":  "Panopticam v0.77.4-0.77.5: hold off and report when an external stream provider refuses every exit (was ~8,000 retries an hour), try each route once per call, crash-loop alarm ignores deploys, handoff updated",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "6e5225345c5307b3350310476d76697534d54188e2ae970ec4f2f08b6aa45bd6",
+    "git":  {
+                "repo":  "panopticam",
+                "root":  "C:/Users/Clopeux/Desktop/Prom-King/panopticam",
+                "branch":  "main",
+                "head":  "bfd3e24",
+                "hasChanges":  false
+            }
+}

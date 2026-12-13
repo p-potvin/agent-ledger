@@ -1,0 +1,51 @@
+{
+  "id": "20260805-155451-509-vaultwares-identity-manager-11ac5456",
+  "createdAt": "2026-08-05T19:54:51.5097753Z",
+  "createdAtLocal": "2026-08-05 15:54",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-05 15:54 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Addressed all 10 PR #7 review comments (9 gemini-code-assist inline + 1 coderabbit README); commit 382bdc2 pushed, every thread replied to and resolved via GraphQL resolveReviewThread. ACCEPTED WITH BETTER IMPLEMENTATION: (1) collectInputs - reviewer wanted querySelectorAll(FILLABLE_SELECTOR) but their patch kept a second querySelectorAll('*') for shadow hosts; used a TreeWalker instead, which iterates lazily rather than materialising a NodeList of every element. (2) scopeFor O(N^2) - reviewer suggested getElementsByTagName + early break, which still re-walks the subtree per input per ancestor level; replaced with buildScopes() that counts ancestors in ONE pass over collected inputs, making it O(inputs x depth) and independent of document size. Measured 8.5ms on a 150-form/300-input fixture, inside the 16.7ms frame budget. CORRECTED THE REVIEWER: (3+4) inject.ts response prototypes - the instanceof gap was real, but the suggested Object.assign onto Object.create(AuthenticatorAttestationResponse.prototype) WOULD HAVE THROWN because those prototypes expose clientDataJSON/attestationObject as getter-only accessors and assignment finds a setter-less accessor in strict mode. Used Object.defineProperty to install own data properties shadowing the accessors, plus a typeof-function guard for insecure contexts. (5) fillField prototype - reviewer suggested Object.getPrototypeOf(input), which would SILENTLY BREAK on a custom element extending HTMLInputElement (subclass prototype has no own value descriptor -> setter undefined -> fill does nothing). Implemented nativeValueSetter() walking the prototype chain, covering both the iframe-realm case they raised and the subclass case. ACCEPTED AS-IS: (6+7) menu position fixed vs absolute+scrollY, plus pointer-events:none on the host; (8) MutationObserver rescans on removedNodes too; (9) identity editor defaults a missing address block; (10) README no longer implies cross-device passkeys - now states implemented",
+  "commands": [
+    "npx tsc --noEmit",
+    "npm run test:webauthn",
+    "npm run build",
+    "gh api -X POST repos/.../pulls/7/comments/{id}/replies",
+    "gh api graphql resolveReviewThread"
+  ],
+  "files": [
+    "src/content/detect.ts",
+    "src/content/menu.ts",
+    "src/content/index.ts",
+    "src/webauthn/inject.ts",
+    "src/vault/App.tsx",
+    "README.md"
+  ],
+  "planPath": "",
+  "contentHash": "11ac545680d874aa0a7329e6981bcf7f04055cbe9c8e780f79a6d684fd1c2d29",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "382bdc2",
+    "hasChanges": true
+  }
+}

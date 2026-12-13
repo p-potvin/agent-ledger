@@ -1,0 +1,49 @@
+{
+  "id": "20260807-052035-217-vault-warden-c76cd7bd",
+  "createdAt": "2026-08-07T09:20:35.2179369Z",
+  "createdAtLocal": "2026-08-07 05:20",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-warden",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 05:20 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "LIVE AUDIT of greencloud + OVH via SSH, replacing doc-derived assumptions with measurements. Note: id_ed25519, tube-site-vps and ppks ALL authenticate as root@greencloud (100.73.93.84); the documented 'greencloud-vps' key does not exist on clopeux-laptop. ANSWER TO THE USER'S QUESTION - does any service use the vw-secrets postgres to store/fetch secrets? NO. The container vw-secrets-postgres is Up 4 weeks (healthy) on 127.0.0.1:5444->5432 and vw-secretsd (pid 864, /opt/vault-warden/venv/bin/python, user vwsecrets) holds an ESTABLISHED connection to it, with DSN postgresql://<redacted>@127.0.0.1:5444/vwsecrets - so the plumbing works. But the secrets table has 0 ROWS, and audit_log's 463 rows are ALL action=get with ok=FALSE. 463 failed lookups, zero successes, nothing ever stored. The service has never served a secret. BIGGEST FINDING - THE DEPLOYED APP IS THE LEGACY 377-LINE VERSION: /opt/vault-warden/vault_warden/app.py is 377 lines and grep -c 'v1/vaults|account/key' returns 0; the DB has only audit_log and secrets tables, no users/vaults/items; and it is not a git checkout. This matches TODO.md's description of the pre-rewrite state exactly. The repo's current app (multi-user vaults, items, account keys, passkeys) HAS NEVER BEEN DEPLOYED. CONSEQUENCE: src/api/warden.ts in vaultwares-identity-manager PR #7 calls /v1/account/key and /v1/vaults/{id}/items, which DO NOT EXIST on the live service - master-password enrollment would 404 against production today. This must be flagged before anyone tries to use it. DNS/ROUTING TRUTH (the part that confuses agents): dnsmasq on greencloud holds host-record entries - docs/secrets/warden.vaultwares.ca -> 100.73.93.84 (greencloud) but api.vaultwares.ca -> 100.67.25.118 (OVH). So ON THE TAILNET api.vaultwares.ca resolves straight to OVH, not greencloud. Greencloud ALSO carries an nginx vhost api.vaultwares.ca.conf with proxy_pass http://100.67.25.118:9001 - and that path",
+  "commands": [
+    "ssh root@100.73.93.84",
+    "docker ps --filter name=vw-secrets",
+    "ss -ltnp",
+    "psql pg_stat_user_tables",
+    "psql audit_log group by action,ok",
+    "ssh ubuntu@100.67.25.118 ss -ltnp"
+  ],
+  "files": [
+    "/opt/vault-warden/vault_warden/app.py",
+    "/etc/dnsmasq.d/",
+    "/etc/nginx/sites-enabled/api.vaultwares.ca.conf"
+  ],
+  "planPath": "",
+  "contentHash": "c76cd7bde632a7d3c8e82d5cb119520bb2a70376d293f08349893341c1a8da50",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "8a5057f",
+    "hasChanges": true
+  }
+}

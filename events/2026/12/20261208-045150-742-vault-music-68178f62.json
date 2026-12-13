@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261208-045150-742-vault-music-68178f62",
+    "createdAt":  "2026-12-08T09:51:50.7423406Z",
+    "createdAtLocal":  "2026-12-08 04:51",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: manual-torrents-lyrics-credits\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 04:51 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "vault-music PR #64 (v1.31.0, desktop 0.23.0): hand-added torrents (no category, in the music folder) get category music + vm-manual through a new qBittorrent on-add hook (service/on-torrent-added.ps1 -\u003e POST /api/v1/downloads/added) and in every Clean up; favorites follow renamed folders (follow-renames.js, LibraryService.onScanned); sidebar lyrics use the immersive stage (makeStage compact); credits read from the MusicBrainz mirror when it has the credit tables. Rename test done. The MusicBrainz 20261205 export is downloaded on the PC; the mirror build waits for vault-raggae #215.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "68178f62edb854dffe2508236afff5deb248250b59066daee362c355f1b2e7c6",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "manual-torrents-lyrics-credits",
+                "head":  "bc74f9c",
+                "hasChanges":  false
+            }
+}

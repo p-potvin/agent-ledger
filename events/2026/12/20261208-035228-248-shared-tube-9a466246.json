@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261208-035228-248-shared-tube-9a466246",
+    "createdAt":  "2026-12-08T08:52:28.2480100Z",
+    "createdAtLocal":  "2026-12-08 03:52",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "general",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 03:52 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Researched Hugging Face audio models to replace the general CLAP backbone used for sound actions: LAION CLAP2 (Oct 2026), VoiceCLAP-commercial with LAION vocal-burst heads (83 nonverbal classes incl. moans, breathing, kissing) and locator, Meta PE-AV, older wav2vec2 nonverbal classifier. No downloads, no code changes.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "9a466246848e6984be6a1bcb1131db3a376b334ea925d8578518df43b3a72c72",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "8b44e94",
+                "hasChanges":  false
+            }
+}

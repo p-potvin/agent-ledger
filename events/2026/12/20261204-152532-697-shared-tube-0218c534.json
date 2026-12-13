@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-152532-697-shared-tube-0218c534",
+    "createdAt":  "2026-12-04T20:25:32.6979320Z",
+    "createdAtLocal":  "2026-12-04 15:25",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "commands",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 15:25 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Prom-King: tpdb_fill now only fills names with no TPDB row (dry run 34/50 saved); launched detached PC jobs (TPDB female/unknown performer fill, 10,538 names, 25k budget, VPN; StashDB female popularity walk finished: 70,896 ranks, 720 requests). Investigated unlinked videos: matching only runs at ingest when terms are missing (needs_tpdb), no new vault_raggae_scenes rows since 27 Nov 2026, tpdb_id UNIQUE allows one video per scene; read-only probe of 3000 unlinked videos vs vw-scenes.db: ~43% match with star/studio/date/duration evidence.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "0218c5341f2e86a43a6243c926328afe562d0dac5cfb89f110a2a152aaf67d6b",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "24dcff7",
+                "hasChanges":  true
+            }
+}

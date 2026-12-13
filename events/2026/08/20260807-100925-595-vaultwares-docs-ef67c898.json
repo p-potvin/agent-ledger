@@ -1,0 +1,49 @@
+{
+  "id": "20260807-100925-595-vaultwares-docs-ef67c898",
+  "createdAt": "2026-08-07T14:09:25.5950112Z",
+  "createdAtLocal": "2026-08-07 10:09",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-docs",
+  "kind": "handoff",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 10:09 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Completed vaultwares-docs PR #27 (commits 7bd0133 + 18fbbe4) and wrote the mobile handoff. THIS TURN: (1) deleted scripts/vw-localize-paths.ps1 - its -Apply mode would have re-introduced the hardcoded paths the branch removes; (2) converted the last 7 literal Users\\Administrator paths in host-inventory.mdx and network-topology-printable.md to C:\\Users\\%USERNAME%\\ per user instruction, leaving zero literal Administrator paths and zero {windows_user} placeholders repo-wide. STALE-DOC CORRECTIONS, all measured over SSH 2026-08-07 and dated inline so future readers can distinguish verified from written-down: (a) NEW SECTION in tailscale.mdx 'greencloud resolves the name; it does not carry the traffic' - the single most misread part of the setup. Tailscale split-DNS entries point at 100.73.93.84 because that is the RESOLVER TO ASK; dnsmasq answers with the real host and the client connects DIRECTLY. Worked through with api.vaultwares.ca end-to-end since 'api points at greencloud' is true only of the DNS query. (b) WARNING added: greencloud's api.vaultwares.ca vhost proxies to http://100.67.25.118:9001 but the OVH API binds 127.0.0.1:9001 only, so that path returns 502 for anything resolving via public DNS; leftover from when the API ran on clopeux-desktop; documented the two mutually exclusive fixes. (c) vw-secretsd row now states it runs the LEGACY 377-line build with no /v1/vaults, /v1/account/key or item endpoints and /opt/vault-warden not a git checkout - load-bearing because the identity-manager extension's enrollment targets exactly those endpoints. (d) vw-secrets-postgres row now states it holds NO secrets: empty secrets table, 463 all-failed get calls in audit_log, legacy schema only. (e) added OVH's local Postgres 127.0.0.1:5432, omitted entirely from the port table. (f) greencloud SSH row no longer",
+  "commands": [
+    "git rm scripts/vw-localize-paths.ps1",
+    "ssh greencloud/OVH verification",
+    "git push",
+    "gh pr (27) updated"
+  ],
+  "files": [
+    "docs-content/operations/tailscale.mdx",
+    "docs-content/operations/services-inventory.mdx",
+    "docs-content/operations/host-inventory.mdx",
+    "docs-content/operations/network-topology-printable.md",
+    "../vaultwares-identity-manager/docs/handoff-pwa-ios.md"
+  ],
+  "planPath": "",
+  "contentHash": "ef67c898c73195986d9c5d67a20718881bacecc67e8741be49f20ed42af50a7b",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "0bf565d",
+    "hasChanges": true
+  }
+}

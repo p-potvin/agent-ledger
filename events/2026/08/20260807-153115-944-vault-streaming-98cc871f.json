@@ -1,0 +1,49 @@
+{
+  "id": "20260807-153115-944-vault-streaming-98cc871f",
+  "createdAt": "2026-08-07T19:31:15.9444470Z",
+  "createdAtLocal": "2026-08-07 15:31",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: fix/tv-navigation-and-cam-filtering\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 15:31 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Ported the cam-regex fix from vault-tv back into vault-streaming so the shared ranking logic stays in sync, per the keep-in-sync note in vault-tv's src/streaming/ranking.ts. BAD_RELEASE_RE used a bare \\\\bcam\\\\b which cannot match glued spellings HQCAM, CAMHD or HDCAMRIP because there is no word boundary before cam, so those scored as clean releases; this is what let a cam auto-play on a 145-minute feature in vault-tv. New pattern adds an optional prefix/suffix around cam plus hdtc and predvd, while keeping boundary discipline so cam must still end on a boundary: camera, campaign, webcam, Cameron and DTS-HD all stay unmatched. Repo has no JS test harness, so verified by exercising the regex in node against 20 strings, 13 that must match and 7 that must not, with the negatives including real cached release names sampled from live Comet results (Oppenheimer 2160p REMUX DTS-HD, Barbie Remux DV HDR HEVC Atmos-SGF) rather than only synthetic ones. Result was 13 matched, 7 correctly ignored. Only scoring changes here; vault-tv additionally gates auto-play on the same predicate because a penalty is relative and its caller picks the best playable candidate, and that gate is TV-client-specific and deliberately not ported. Shipped as PR #4 on branch fix/cam-regex-glued-spellings, not pushed to main. Separately for vault-tv: rebuilt and reinstalled the debug APK on the onn 4K box for the user to test scrolling. Install first failed with INSTALL_FAILED_UPDATE_INCOMPATIBLE because the resident build was signed with a different debug keystore, meaning the device was carrying the other agent's APK from 14:42, so it needed uninstall then",
+  "commands": [
+    "git checkout -b fix/cam-regex-glued-spellings",
+    "node -e '<regex verification>'",
+    "gh pr create --base main --head fix/cam-regex-glued-spellings",
+    "adb uninstall app.vaultwares.tv",
+    "adb install app-debug.apk"
+  ],
+  "files": [
+    "js/streaming/ranking.js",
+    "vault-tv/src/streaming/ranking.ts",
+    "vault-tv/src/styles/tv.css",
+    "vault-tv/src/components/MediaGrid.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "98cc871f18b7d1cc735222a77a817359f22fc851c40a2a9fd6fb2f38e8bcbb59",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "fix/tv-navigation-and-cam-filtering",
+    "head": "d7bb9ae",
+    "hasChanges": false
+  }
+}

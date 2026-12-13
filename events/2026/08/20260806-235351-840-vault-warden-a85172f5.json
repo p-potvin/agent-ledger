@@ -1,0 +1,48 @@
+{
+  "id": "20260806-235351-840-vault-warden-a85172f5",
+  "createdAt": "2026-08-07T03:53:51.8401771Z",
+  "createdAtLocal": "2026-08-06 23:53",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-warden",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-06 23:53 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Diagnosed and fixed the reported 'timeout when starting the app'. PR p-potvin/vault-warden#2 on branch vw-codex-startup-diagnostics (never pushed to main). ROOT CAUSE: PostgreSQL 18 IS installed on clopeux-desktop as Windows service 'postgresql-x64-18' but is Stopped with StartType=Manual, so nothing listens on 5432. Docker is NOT installed on this machine, so ops/docker-compose.yml is not an option here. WHY IT WAS OPAQUE: _startup() built ConnectionPool(open=True) then called _init_schema(), whose pool.connection() waits the full 30s pool timeout and raises 'PoolTimeout: couldn't get a connection after 30.00 sec' - naming neither PostgreSQL nor the host nor the DSN. Reproduced exactly at 30.0s. FIXES: (1) new _probe_database() connects once with connect_timeout=5 before the pool is built and re-raises psycopg's real error together with host:port/dbname and remediation hints; the DSN is never echoed since it carries a password. Measured improvement 30.0s opaque -> 5.0s 'cannot reach PostgreSQL at 127.0.0.1:5432/vwsecrets: connection timeout expired...'. (2) pool now open=False then open(wait=True, timeout=10) so a pool that cannot fill fails at startup not at first request; open=True in the constructor is also deprecated in psycopg_pool 3.2+ (3.3.1 installed). (3) README DSN said postgres:postgres@127.0.0.1:5432 while ops/docker-compose.yml publishes 127.0.0.1:5444 with the vwsecrets role/db - following the README against compose could never connect; now documented as a table since the correct DSN depends on how Postgres runs. (4) README still had TWO unresolved conflict-marker blocks surviving the previous 'resolve merge conflicts' commit (680c950); kept the accurate side and updated its 'next' line. (5) Added ops/windows/install-service.ps1 per the user's deployment choice (vault-warden on clopeux-desktop as service+scheduled task): registers an AtStartup task",
+  "commands": [
+    "Get-Service postgresql-x64-18",
+    "Test-NetConnection 127.0.0.1 -Port 5432",
+    "python repro (PoolTimeout 30s)",
+    "git push -u origin vw-codex-startup-diagnostics",
+    "gh pr create"
+  ],
+  "files": [
+    "vault_warden/app.py",
+    "README.md",
+    "ops/windows/install-service.ps1"
+  ],
+  "planPath": "",
+  "contentHash": "a85172f5e750744a39e77247b059027557f064294e22da8aaae785a9fa691db5",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "8a5057f",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "20260807-100118-451-vaultwares-docs-b99d3037",
+  "createdAt": "2026-08-07T14:01:18.4514892Z",
+  "createdAtLocal": "2026-08-07 10:01",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-docs",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 10:01 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Converted all machine-local paths to %USERPROFILE%, superseding the in-progress {windows_user} placeholder. PR p-potvin/vaultwares-docs#27 on branch vw-codex-userprofile-paths (never pushed to main). RATIONALE: the placeholder solved the wrong half - it still needs substituting, which means tooling, a bootstrap step per clone, and either committed local paths or a git clean/smudge filter. An env var needs no substitution at all, so no filter, no hooks, no localize script. NOT A GLOBAL REPLACE - the spelling depends on the fence language, because %USERPROFILE% does NOT expand in PowerShell and would leave a literal path resolving nowhere. Applied per-context: prose/inline -> %USERPROFILE%, `powershell fences -> C:\\Users\\Clopeux, `\bash fences -> . Verified all three resolve to C:\\Users\\Clopeux against the real ledger script path in PowerShell, cmd and git bash. SCOPE: 58 {windows_user} lines across 33 files, plus 9 literal Users\\Administrator lines the user's placeholder pass had MISSED - critically including AGENTS.md and CLAUDE.md (4 each), the first two files any agent reads, which is precisely why every session has needed the 'substitute the username' shim. Also fixed a pre-existing typo in both: USERPROFILE\\.ssh\\* lacked the % delimiters so it expanded to nothing (confirmed pre-existing via git show HEAD, not introduced by me). ALSO CLEARED the stuck unmerged index: AGENTS.md and CLAUDE.md were content-resolved (0 conflict markers) but never staged after the user's stash pop, leaving stages 1/2/3; a plain git add cleared both. DELIBERATELY LEFT LITERAL: (a) '--admin-user {windows_user}' in quick-installation guides takes a user NAME not a home dir, so it became %USERNAME% - %USERPROFILE% there would pass a full",
+  "commands": [
+    "git add AGENTS.md CLAUDE.md (cleared unmerged)",
+    "python fence-aware conversion",
+    "git push -u origin vw-codex-userprofile-paths",
+    "gh pr create"
+  ],
+  "files": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "instructions/notes/SUBMODULE_BOUNDARIES.md",
+    "docs-content/getting-started/quick-installation.mdx",
+    "scripts/vw-localize-paths.ps1"
+  ],
+  "planPath": "",
+  "contentHash": "b99d30379d818c75ea8e307b33289900b0a22c3f135ebf2e72f322d73663b034",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "8a5057f",
+    "hasChanges": true
+  }
+}

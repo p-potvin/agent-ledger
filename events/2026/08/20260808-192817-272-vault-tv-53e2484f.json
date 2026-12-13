@@ -1,0 +1,49 @@
+{
+  "id": "20260808-192817-272-vault-tv-53e2484f",
+  "createdAt": "2026-08-08T23:28:17.2721104Z",
+  "createdAtLocal": "2026-08-08 19:28",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-scroll-viewport\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 19:28 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Fixed the flashing title/exit card and found the red square, both pushed on feat/tv-scroll-viewport. Flash: the native status surface I added earlier rendered as soon as the player route mounted, so the title and an exit button appeared in the gap before PlayerActivity covered the WebView on every movie start. Now only the failure case gets that surface; while starting, the route shows the ordinary loader, centred. Verified on device, the gap frame shows only 'Starting playback...' with no title or exit button. Red square identified: tv.css defined .player-error TWICE and the later rule silently overrode the styled one with a flat red slab rgba(229,72,77,.9) positioned bottom-centre. That is the 'transparent red square with an error message' the user reported, and the user's repro clue confirmed it appears on the Real-Debrid provider-unavailable error, not on a quality menu (no quality menu exists, only a quality label span in PlayerOverlay). Merged into a single definition keeping the intended styling plus the duplicate's z-index; error text no longer double-renders on native since the status surface carries it. 206 tests pass, was 204. One existing test asserted the title was visible on mount, which was exactly the flash, so it was rewritten rather than worked around, plus a new test that title and exit DO appear once playback fails. tsc -b clean. Muted the box for testing at the user's request and restored volume to 20 after. OPENSUBTITLES BLOCKED ON INFRASTRUCTURE: user chose option 1 (proxy through the VaultWares API) and supplied https://api.vaultwares.ca. Probed it: /health returns 200 online",
+  "commands": [
+    "Invoke-RestMethod https://api.vaultwares.ca/openapi.json",
+    "pnpm test",
+    "gradlew assembleDebug",
+    "adb install -r app-debug.apk",
+    "cmd media_session volume --stream 3 --set 20"
+  ],
+  "files": [
+    "src/features/player/PlayerScreen.tsx",
+    "src/styles/tv.css",
+    "src/i18n/messages.ts",
+    "tests/player-native-events.test.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "53e2484fbf2a47522415eb9f212ed6c8f43a74f6e3a98dde99048b0408096f87",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-scroll-viewport",
+    "head": "2849d09",
+    "hasChanges": false
+  }
+}

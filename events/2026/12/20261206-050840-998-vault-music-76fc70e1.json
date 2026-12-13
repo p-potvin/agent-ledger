@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-050840-998-vault-music-76fc70e1",
+    "createdAt":  "2026-12-06T10:08:40.9980016Z",
+    "createdAtLocal":  "2026-12-06 05:08",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: case-insensitive-names\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 05:08 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "Catalog Matching phases 4-6 (Sun, 06 Dec 2026). vault-music: #46 request origins, extras imported greyed out (1.19.0); #47 instrumentals: title pass, vault-raggae vocals verdict kept, lyrics never asked again (1.20.0); #48 one name comparison (src/services/names.js): library no longer splits 16 artists / 631 songs by case, and scripts/fix-cut-album-folders.js (dry run on the PC: 17 cut folders, nothing renamed) (1.21.0). vault-raggae #211 (0.54.0): app/music/vocals.py, CLAP vocal score calibrated read-only on the PC (AUC 0.77, 24% of instrumentals at 90% precision). All PRs stacked, unmerged, not deployed.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "76fc70e14746d4e102411e34073da247168fbf455a7c929c929e281c8e9d31ef",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "case-insensitive-names",
+                "head":  "dbefb7c",
+                "hasChanges":  false
+            }
+}

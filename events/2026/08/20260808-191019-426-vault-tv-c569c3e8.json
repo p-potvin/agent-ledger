@@ -1,0 +1,52 @@
+{
+  "id": "20260808-191019-426-vault-tv-c569c3e8",
+  "createdAt": "2026-08-08T23:10:19.4263657Z",
+  "createdAtLocal": "2026-08-08 19:10",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: feat/tv-scroll-viewport\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-08 19:10 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Verified items 1 and 2 on hardware and landed the controls half of item 3, all on feat/tv-scroll-viewport (pushed). First resolved the earlier verification blocker: the black screencaps were a sleeping panel, not a regression. With mWakefulness=Awake the app renders correctly, so no regression existed. Verified on device: (a) spatial navigation column retention, controlled before/after single DOWN press moved focus from The Odyssey col2 to Supergirl col2 with the row anchored and next row peeking, an earlier col3 reading was me mis-tracing against a refreshed catalog; (b) phantom player gone, BACK from native PlayerActivity returns straight to the Details screen instead of a grey fullscreen shell; (c) runtime guard correctly PASSES a real feature, native log showed State: ready duration=8220s (137min) and no fallback fired, so the 8s rejection path is not false-positiving. Item 3 controls: PlayerActivity had useController=false so the TV player had no controls whatsoever. Enabled media3 controller with 6s timeout, subtitle button, rewind/fast-forward, next/previous hidden; BACK now dismisses controls first and only exits on second press so closing the track menu does not leave playback. Verified on device: transport controls, seek bar, 00:16/2:17:00 timeline, CC button and settings gear all render, and the settings menu opens showing speed and audio track selection (localized to device locale). Also plumbed subtitle preference end to end: PlaybackSession now carries preferredSubtitleLanguage and subtitleMode from the same preferences that drove audio selection and ranking, through playStream to setPreferredTextLanguage/setSelectUndeterminedTextLanguage/setTrackTypeDisabled; off disables text, on accepts undetermined-language tracks, auto only takes a match; same ISO-639 validation as the audio tag with",
+  "commands": [
+    "adb shell dumpsys power",
+    "cmd media_session volume --stream 3 --set 0",
+    "gradlew assembleDebug",
+    "adb install -r app-debug.apk",
+    "pnpm test",
+    "cmd media_session volume --stream 3 --set 20"
+  ],
+  "files": [
+    "android/app/src/main/java/app/vaultwares/tv/PlayerActivity.kt",
+    "android/app/src/main/java/app/vaultwares/tv/bridge/VaultBridge.kt",
+    "src/player/androidPlaybackAdapter.ts",
+    "src/api/viewModels.ts",
+    "src/api/cometTvClient.ts",
+    "tests/android-playback-adapter.test.ts"
+  ],
+  "planPath": "",
+  "contentHash": "c569c3e8b6bb49175c921390591ab81c5f334ef9e9baaa7f89fef00d933e56a3",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "feat/tv-scroll-viewport",
+    "head": "4fb8e0a",
+    "hasChanges": false
+  }
+}

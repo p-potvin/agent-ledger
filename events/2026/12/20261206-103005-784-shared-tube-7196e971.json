@@ -1,0 +1,38 @@
+{
+    "id": "20261206-103005-784-shared-tube-7196e971",
+    "createdAt": "2026-12-06T15:30:05.7841560Z",
+    "createdAtLocal": "2026-12-06 10:30",
+    "timezone": "Eastern Standard Time",
+    "project": "shared-tube",
+    "kind": "code-change",
+    "actor": "AI Agent",
+    "agentHeader": "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 10:30 (TZ: Eastern Standard Time)",
+    "runtime": {
+        "role": "main",
+        "model": "Claude Opus 5.5",
+        "thinking": "unknown",
+        "mode": "unknown",
+        "permissions": "unknown",
+        "network": "unknown",
+        "toolsUsed": {},
+        "mcpServersAccessed": {}
+    },
+    "telemetry": {
+        "flags": {},
+        "metrics": null
+    },
+    "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary": "Mega + taggers: library app is gone, so vision-lab v0.1.4 (7384984) adds tools/mega_local.py (149 new library videos, 241 local-catalog oshash matches, moments running as runnable 79), keyframes.py (60 videos, 11,825 frames), frame_taggers.py (JoyTag, wd-eva02-large v3, OppaiOracle v1.1, porntech -> ONNX; models on F:\\models\\hf; 5 GB arena cap on the 3060), frame_eval.py. vw tag-images -SkipDedupe on the keyframes (NudeNet). Results: mean AP 0.41–0.45 per tagger; finish ~0.7 min before end, oral ~6 min, penetration ~40 % in 20–45 min videos. scene catalog A has no markers. Popularity walk done (11,382 pages). shared-tube v0.3.82 (8b44e94): plan doc §12–§13, TODO cards + row arrows. Memory: mega junction, library app removed.",
+    "commands": [],
+    "files": [],
+    "planPath": "",
+    "contentHash": "7196e971b690ba3ca6fa996161e46a6fb7a1910c3ef01eaaf01392d3d18a2b9d",
+    "git": {
+        "repo": "shared-tube",
+        "root": "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+        "branch": "main",
+        "head": "8b44e94",
+        "hasChanges": false
+    }
+}

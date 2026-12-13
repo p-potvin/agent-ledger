@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261212-024912-130-panopticam-74118ce6",
+    "createdAt":  "2026-12-12T07:49:12.1308459Z",
+    "createdAtLocal":  "2026-12-12 02:49",
+    "timezone":  "Eastern Standard Time",
+    "project":  "panopticam",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 02:49 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Prom-King\\panopticam",
+    "summary":  "Panopticam v0.77.3: PC vision worker memory (gallery crops moved from RAM to disk, Atlas 2280 to 393 MB measured on synthetic data; models load on demand; faces and ingest run in bursts). v0.77.2 harvest tidy merged and deployed. Not yet run on the desktop.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "74118ce674259b4b7d90d47c0d4b2177af6e0623c1c2e8b70d6b60691a625c18",
+    "git":  {
+                "repo":  "panopticam",
+                "root":  "C:/Users/Clopeux/Desktop/Prom-King/panopticam",
+                "branch":  "main",
+                "head":  "db88b8c",
+                "hasChanges":  false
+            }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "20260809-072323-182-general-tasks-e2b4cec7",
+  "createdAt": "2026-08-09T11:23:23.1822533Z",
+  "createdAtLocal": "2026-08-09 07:23",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "general",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-09 07:23 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "summary": "Located the Devin CLI on clopeux-laptop at AppData/Local/devin/cli/bin/devin.exe (v3000.3.27); it self-migrated from AppData/Local/devin/bin during inspection, which is why a first probe reported not-found. CLI is NOT authenticated - devin auth login is an interactive OAuth flow the user must run. Non-interactive shape once authed: devin -p --model M --permission-mode auto -- PROMPT, plus --prompt-file, rules/skills for persistent context, mcp subcommand, and acp (Agent Client Protocol over stdio) as the better long-term integration. Caveat: --sandbox is macOS seatbelt / Linux bwrap only, so on Windows permission-mode is the only gate. Agreed docs strategy with user: stop piling docs, keep only ledger + ROUTER/summaries + network topology + one cross-project decisions list; light docs force agents to ask rather than assume, ledger is the no-maintenance safety net.",
+  "commands": [
+    "devin.exe --help",
+    "devin.exe auth status",
+    "devin.exe version"
+  ],
+  "files": [
+    "C:\\Users\\Clopeux\\AppData\\Local\\devin\\cli\\bin\\devin.exe"
+  ],
+  "planPath": "",
+  "contentHash": "e2b4cec7bce04c5ddabe3dfccb4ea429645789b9f0643a33e953a038c0d40a64",
+  "git": null
+}

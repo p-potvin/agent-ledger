@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261204-142852-410-shared-tube-a7232cd2",
+    "createdAt":  "2026-12-04T19:28:52.4108367Z",
+    "createdAtLocal":  "2026-12-04 14:28",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 14:28 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "Prom-King embeddings follow-up (Fri, 04 Dec 2026). Rerank now default-on: vaultwares-api /ai/search rerank=True (typeahead /ai/suggest sends rerank=false), vault-raggae /v1/promking/search falls back to config.RERANK_DEFAULT. Studios removed from all embedding indexes (API export/search + raggae entity KINDS=pornstar only); studio names kept in video docs. Performer catalogue profile now a templated sentence. New vault-raggae tools (PC worktree branch promking-entity-vectors): app/promking/popularity.py (StashDB has no popularity value, only sort POPULARITY; walk stores position rank/total/prev_rank in vw-promking.db stash_popularity, resumable, request budget, direct route) + POST /v1/promking/popularity; app/promking/tpdb_fill.py (TPDB name lookup for pornstars w/o unique local TPDB row, saved via store.save_performers). Measured: local TPDB unique match 43.1% of 22,144 pornstars (74.5% video-weighted), bio 25.7% (61.8% weighted); linked videos 48,951, local catalogue adds details to only 10; StashDB sizes 117,762 performers (1,178 pages) / 1,137,208 scenes (11,372 pages). 3 single StashDB requests made (introspection, counts). Tests: API 19 pass, raggae 6 pass (PC). Nothing committed/deployed; TPDB fill, popularity walks, backfill and benchmark await approval.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "a7232cd233f4d8e7f374965d77bd1da6155437de3608734559320e669c1c4917",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "24dcff7",
+                "hasChanges":  true
+            }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "20260807-155335-878-vaultwares-identity-manager-3cd1c2d5",
+  "createdAt": "2026-08-07T19:53:35.8782609Z",
+  "createdAtLocal": "2026-08-07 15:53",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 15:53 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Fixed two bugs found by using the PWA from a phone. (1) Rotated-away items resurrected forever: after the keychain rotation the server still held 3 items sealed by the old keychain (authorDevice 983abaa3, created 2026-08-05, pushed by desktop autosync at 19:32 before the reset). The post-reset full pull dragged them into local storage and the next sync re-pushed them, so permanently unopenable items multiplied across devices and the phone showed '3 items would not open' next to an empty vault. Deleted items 9/10/11 server-side; fullSync now drops any envelope not signed by the current account on BOTH legs and rewrites local storage even on an empty pull, and refuses to run with no keychain. Check is signature-only via new envelope.isSignedByThisAccount so it works while locked, which is when timer sync runs. (2) The PWA locked on visibilitychange=hidden, which fires every time you switch apps to paste a password - the app's only workflow, since iOS has no autofill for a PWA. Replaced with a 2-minute background grace period cancelled on return; clipboard still clears at 30s. Also made the unreadable-items banner explain the rotation cause and the remedy. Added 6 portability checks covering disowning across rotation, adoption under the new key, tampered metadata, unknown version, malformed base64, and a null envelope. Verified: 36/36 portability, full suite green, both builds clean, deployed 2f14346 to greencloud.",
+  "commands": [
+    "docker exec vw-secrets-postgres psql -U vwsecrets -d vwsecrets -c 'DELETE FROM items WHERE id IN (9,10,11)'",
+    "npm run test:portability",
+    "ssh root@100.73.93.84 /var/www/deploy-scripts/deploy-vaultwares-pwa.sh 2f14346"
+  ],
+  "files": [
+    "src/api/sync-queue.ts",
+    "src/crypto/envelope.ts",
+    "src/mobile/App.tsx",
+    "test/account-portability.mjs"
+  ],
+  "planPath": "",
+  "contentHash": "3cd1c2d59ce22352bfdd7e2e74687a5e057c2c53dad146917d5c6e90f1eccf9e",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "2f14346",
+    "hasChanges": false
+  }
+}

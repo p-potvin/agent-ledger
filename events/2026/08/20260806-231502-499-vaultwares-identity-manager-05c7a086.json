@@ -1,0 +1,50 @@
+{
+  "id": "20260806-231502-499-vaultwares-identity-manager-05c7a086",
+  "createdAt": "2026-08-07T03:15:02.4994844Z",
+  "createdAtLocal": "2026-08-06 23:15",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "plan",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-06 23:15 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "Mobile/iOS planning + first implementation step (commit 443f874 on PR #7 branch). USER CONSTRAINT: no Mac, no Xcode, unwilling to pay for Apple developer account -> native iOS app and Safari Web Extension are both OFF THE TABLE (Xcode is mandatory for either). Target is a PWA. User chose 'crypto convergence + tailnet sync' as the first step. KEY DISCOVERY that changed the plan: docs/crypto-status.md claimed multi-device was shelved pending 'a tailnet-shared vault-warden' - STALE. The vault-warden repo (C:/Users/Clopeux/Desktop/Github Repos/vault-warden) already ships Tailscale whois identity binding (app.py:58), per-user client-encrypted personal+identity vaults with a passkey item kind, and PUT/GET /v1/account/key storing {kdf, salt_b64, protected_user_key} = a password-wrapped portable user key. The missing piece was already built server-side. SECOND KEY INSIGHT: the extension's masterKey is structurally identical to vault-warden's user key (32 random bytes wrapping the real key material, itself wrapped by a password-derived key) - it was only non-portable because the wrapped form lived in chrome.storage.local. So convergence = move ONE blob to the server, change nothing else. THIRD INSIGHT (directly from the PWA answer): the obvious alternative of converging to symmetric-only crypto was motivated almost entirely by CryptoKit having no ML-KEM; with no Swift in the picture @noble/post-quantum runs in mobile Safari, so ML-KEM-768/ML-DSA-65 and the v2 envelope format are RETAINED - no re-encryption, no migration that can corrupt a vault, no SECURITY_POSTURE exception needed. DELIVERED: src/crypto/account-key.ts (Argon2id/PBKDF2 derivation matching vault-warden's KDF contract, protect/openProtectedMasterKey, buildAccountKeyBlob, rewrapForNewPassword, PortableKeychain seal/open that strips deviceId), ADR-004-portable-account-key.md, rewrote the stale multi-device + PIN sections of crypto-status.md, test/account-portability.mjs (17/17) which builds 'device",
+  "commands": [
+    "npm test",
+    "npm run test:portability",
+    "npm run build",
+    "git commit",
+    "git push"
+  ],
+  "files": [
+    "src/crypto/account-key.ts",
+    "test/account-portability.mjs",
+    "docs/program/adrs/ADR-004-portable-account-key.md",
+    "docs/crypto-status.md",
+    "package.json"
+  ],
+  "planPath": "",
+  "contentHash": "05c7a086e3e0cf804a18de16a048bf779efcfbaaf7c24638de5971e3d8696710",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "443f874",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261205-161955-508-vault-music-97ae5af3",
+    "createdAt":  "2026-12-05T21:19:55.5081580Z",
+    "createdAtLocal":  "2026-12-05 16:19",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: feat/triage-dry-run\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-05 16:19 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "vault-music 1.14.0 (PR #36, branch feat/triage-dry-run): Music Triage dry run (plan PLAN-20261203-PIPELINE-TRIAGE step 2). scripts/triage.js + src/services/triage-service.js classify qBittorrent vs requests (Part 1) and unowned files in .incomplete/.downloads (Part 2), report in data/triage/\u003cdate\u003e.json; --apply refused. finish-service records every import in data/finish-outcomes.jsonl. First live dry run on Clopeux-Desktop: 597 findings (16 winner-not-imported, 15 winner-gone-unknown, 36 stalled-request, 7 hand-added, 2 no-audio, 219 orphans = 2.26 GB, 299 orphan-too-new). Temp copies on the PC removed; nothing changed on the PC beyond the report file.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "97ae5af328fa498d75e818d9e8f8dccb7fd08208a9d115cf011b0c81a4fa9260",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "feat/triage-dry-run",
+                "head":  "5fd1cad",
+                "hasChanges":  false
+            }
+}

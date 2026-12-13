@@ -1,0 +1,52 @@
+{
+  "id": "20260807-094902-501-vault-tv-e7bac1af",
+  "createdAt": "2026-08-07T13:49:02.5012830Z",
+  "createdAtLocal": "2026-08-07 09:49",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-07 09:49 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Untracked the built web bundle and deployed to the onn 4K Streaming Box. Ran git rm -r --cached on android/app/src/main/assets/web and added it to .gitignore, keeping local files on disk. Verified this is safe: .github/workflows/release.yml runs scripts/build-android.ps1 before gradlew assembleRelease, so CI regenerates the directory and never depended on the committed copy. Shipped as PR #8 on branch chore/untrack-built-web-assets. Noted in the PR that this stops future leaks but does not purge the VITE_COMET_STREAM_BASE debrid credentials or VITE_TMDB_BEARER_TOKEN already in git history; rotation is still outstanding. Device bring-up: plain adb connect to 10.0.0.176:5555 returned unauthorized because Android 11+ wireless debugging requires the pairing handshake first. Paired over the tailnet with adb pair 100.93.218.48:35587 and a 6-digit code; the first attempt succeeded and the retry only failed with a protocol fault because the pairing port closes once paired. Device authorized as onn_4k_gtv, onn. 4K Streaming Box, Android 14 API 34. Install hit INSTALL_FAILED_UPDATE_INCOMPATIBLE because the resident build was signed with a different debug key; confirmed with the user, then adb uninstall app.vaultwares.tv and a fresh install of the 6.72 MB app-debug.apk, both Success. The PC to TV adb pairing lives in Android system settings and survived the uninstall as expected; only the app localStorage auth state was lost. Verified running, not just installed: topResumedActivity is app.vaultwares.tv/.MainActivity, pid 4032, Displayed in 2s995ms, WebView 150.0.7871.181, and a screencap confirms the UI renders with sidebar Home/Search/Library/Following/History/Settings, D-PAD focus ring on Home, and a Trending Movies rail showing 20 titles with real TMDB poster art. Real TMDB artwork proves the app",
+  "commands": [
+    "git rm -r --cached android/app/src/main/assets/web",
+    "gh pr create --base main --head chore/untrack-built-web-assets",
+    "adb pair 100.93.218.48:35587 <code>",
+    "adb connect 10.0.0.176:5555",
+    "adb uninstall app.vaultwares.tv",
+    "adb install app-debug.apk",
+    "adb shell am start -n app.vaultwares.tv/.MainActivity",
+    "adb exec-out screencap -p"
+  ],
+  "files": [
+    ".gitignore",
+    "android/app/src/main/assets/web/",
+    ".github/workflows/release.yml",
+    "android/app/build/outputs/apk/debug/app-debug.apk"
+  ],
+  "planPath": "",
+  "contentHash": "e7bac1af8088be22d3cdf4c58d19e7c6cdc5ccf6af9e88f18687a2f30a576ad0",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vault-tv",
+    "branch": "main",
+    "head": "cca182f",
+    "hasChanges": false
+  }
+}

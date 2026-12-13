@@ -1,0 +1,49 @@
+{
+  "id": "20260812-095731-598-qa-automation-3df561ef",
+  "createdAt": "2026-08-12T13:57:31.5984882Z",
+  "createdAtLocal": "2026-08-12 09:57",
+  "timezone": "Eastern Standard Time",
+  "project": "qa-automation",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\qa-automation  Branch: fix/tor-proxy-qa-repair-v2\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-12 09:57 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\qa-automation",
+  "summary": "Wed, 12 Aug 2026 10:10 - Addressed 3 more PR #7 review findings (v1.2.3, commit 8fb4208). (1) CONFIRMED DEADLOCK I introduced in 8292ca6: stream.close() on a pipe whose reader thread is blocked in readline() waits on the BufferedReader lock with the GIL released and never returns - measured >15s with no exception, re-creating the exact freeze the timeout exists to prevent. Fixed by skipping close() when reader_stuck; added StuckReaderCleanupTest plus a source guard. (2) Tor CWD dependency: confirmed Push-Location does NOT change the real process CWD, but the predicted failure did not reproduce (Start-Process gave the child the PS location anyway, no stray Data dir). Hardened regardless with -WorkingDirectory + absolute exe path since the failure mode is the silent no-geoip timeout; verified from C:\\Windows with enough-dir-info=1 under country restriction. (3) Native stderr + 2>&1 under Stop preference: did NOT reproduce - tor 0.4.8.21 --hash-password writes 0 bytes to stderr under PS 5.1 - but hardened to 2>null anyway. 8/8 tests pass. Posted a detailed reply distinguishing confirmed vs non-reproducing findings.",
+  "commands": [
+    "python deadlock_probe.py",
+    "powershell.exe -File cwdprobe.ps1",
+    "powershell.exe -File hashprobe.ps1",
+    "python -m unittest tests.test_continuous_qa_runner",
+    "git push origin fix/tor-proxy-qa-repair-v2"
+  ],
+  "files": [
+    "qa-automation/run_continuous_qa.py",
+    "qa-automation/scripts/scratch/run-full-qa-tor.ps1",
+    "qa-automation/scripts/scratch/setup-tor-rotator.ps1",
+    "qa-automation/tests/test_continuous_qa_runner.py"
+  ],
+  "planPath": "",
+  "contentHash": "3df561ef005e53f7f0e492435aa779f9bb99b80801067eeaa30cead39ee33232",
+  "git": {
+    "repo": "qa-automation",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/prom-king/qa-automation",
+    "branch": "fix/tor-proxy-qa-repair-v2",
+    "head": "8fb4208",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "20260812-101521-598-linformaticien-768ad96b",
+  "createdAt": "2026-08-12T14:15:21.5989706Z",
+  "createdAtLocal": "2026-08-12 10:15",
+  "timezone": "Eastern Standard Time",
+  "project": "linformaticien",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\linformaticien  Branch: feat/site-scaffold-and-deploy\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-12 10:15 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\linformaticien",
+  "summary": "Wed, 12 Aug 2026 10:14 - Set up git and the CD path for linformaticien. Pushed an empty root commit to main (remote had zero refs, so a PR base had to exist), then branch feat/site-scaffold-and-deploy with the full scaffold plus deploy assets; opened PR #1 (https://github.com/p-potvin/linformaticien/pull/1). Nothing pushed directly to main beyond the empty root commit. CD design: build once, promote the artifact. Push to main triggers the signed GitHub webhook to hooks.vaultwares.ca, vw-webhookd dispatches deploy-linformaticien.sh as vwdeploy, which builds into /var/www/linformaticien/releases/SHA and flips the dev symlink; production is an explicit promotion of the same release dir via promote-linformaticien.sh. Branch-per-environment was ruled out after reading /opt/vaultwares-adk/webhookd/vw_webhookd.py line 329 - targets are keyed by owner/repo and match exactly one branch, so dev+main would require patching shared infra the docs say gets re-rolled. Verified environment read-only over SSH: deploy script inventory, webhookd config (p-potvin already in allowed_owners), noddit.org and docs.vaultwares.ca vhost patterns, dnsmasq tailnet file, letsencrypt live certs. DNS confirmed: linformaticien.ca, www, letechnicien.top and le.technicien.top all resolve to 173.249.194.15. Repo now carries deploy/ with deploy script, promote/rollback script, prod vhost (three domains 301 to canonical linformaticien.ca), tailnet-only dev vhost, webhookd target snippet, and a runbook. Added .gitattributes forcing LF - CRLF in a deploy script or webhookd config is a documented deploy-breaking failure on this fleet; verified 0 CR bytes staged. Deploy scripts pass bash -n. NOTHING INSTALLED ON GREENCLOUD YET - no vhosts, certs, dnsmasq record or webhookd target; awaiting user go-ahead. Outstanding after install: vault-monitor entry, Joker Probe, services-inventory row in vaultwares-docs. Flagged separately: /var/www/deploy-scripts/deploy-vaultwares-website.sh",
+  "commands": [
+    "ssh root@100.73.93.84 (read-only inspection)",
+    "git push -u origin main + feat/site-scaffold-and-deploy",
+    "gh pr create",
+    "bash -n deploy/*.sh"
+  ],
+  "files": [
+    "deploy/deploy-linformaticien.sh",
+    "deploy/promote-linformaticien.sh",
+    "deploy/nginx/linformaticien.ca.conf",
+    "deploy/nginx/dev.linformaticien.ca.conf",
+    "deploy/webhookd-target.yml",
+    "deploy/README.md",
+    ".gitattributes"
+  ],
+  "planPath": "",
+  "contentHash": "768ad96bb6dc6cde291ff61a72fa877d34b3e42952a4e1cf704d9cca8db3df70",
+  "git": {
+    "repo": "linformaticien",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/linformaticien",
+    "branch": "feat/site-scaffold-and-deploy",
+    "head": "2e6c21a",
+    "hasChanges": false
+  }
+}

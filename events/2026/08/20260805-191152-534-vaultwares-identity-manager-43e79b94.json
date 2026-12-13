@@ -1,0 +1,56 @@
+{
+  "id": "20260805-191152-534-vaultwares-identity-manager-43e79b94",
+  "createdAt": "2026-08-05T23:11:52.5347904Z",
+  "createdAtLocal": "2026-08-05 19:11",
+  "timezone": "Eastern Standard Time",
+  "project": "vaultwares-identity-manager",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: unknown\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager  Branch: vw-codex-passkeys-identities-autofill\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-08-05 19:11 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "unknown",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vaultwares-identity-manager",
+  "summary": "PR #7 round 4 (commit 08e5c4b). FIRST: confirmed there was NO new Gemini review - the only 9 gemini comments date from 17:15 and were all fixed/resolved in 382bdc2, so went straight to the user's list. IMPORT (highest value - their Proton sub is expiring): new src/utils/import.ts parses Proton Pass JSON (splits itemEmail/itemUsername, otpauth:// -> base32 secret, multi-URL logins become separate entries, state=2 trash skipped, creditCard + note types) plus Bitwarden/Chrome/LastPass/1Password CSV with layout autodetection and a generic fallback. Hand-rolled RFC4180 parser because real exports have quoted commas, embedded newlines in notes, escaped quotes and a BOM. All parsing in-extension, never uploaded. New src/vault/ImportPanel.tsx: preview with per-row checkboxes, duplicate detection (marked and unticked, not dropped), skipped-rows list with reasons, sequential commit with progress. DOMAIN REWRITE: src/utils/domain.ts now stores URLs without protocol (normalizeStoredUrl) and keeps full hosts; matchStrength ranks EXACT > PARENT > RELATED so a credential for this subdomain outranks a sibling's; multi-label suffixes (.co.uk/.qc.ca) handled; handleGetPageMatches now ranks instead of filtering. EMAIL/USERNAME SPLIT: LoginItem gained optional email + loginIdentifier() helper; editor shows email first with a '+ username' button, both render once both filled; fill/save/popup/import all updated. FIXES: PIN spinner bobbed because Tailwind animate-spin's transform replaced -translate-y-1/2 (wrapped it); popup quick-gen ignored defaultGeneratorPreset; suggestion menu died ~0.2s because rescan() closed it on document.activeElement not being an input (framework re-render moves focus) - now closes only when the anchor is disconnected/hidden via new isAnchorAlive(); added generated-password entry on signup/change-password forms filling all password boxes incl. confirm; default tab Identities -> all items; New Item now creates",
+  "commands": [
+    "npm test",
+    "npm run build",
+    "gh api pulls/7/comments",
+    "git commit",
+    "git push"
+  ],
+  "files": [
+    "src/utils/import.ts",
+    "src/vault/ImportPanel.tsx",
+    "src/utils/domain.ts",
+    "src/types/vault.ts",
+    "src/content/menu.ts",
+    "src/content/index.ts",
+    "src/background/index.ts",
+    "src/vault/App.tsx",
+    "src/popup/App.tsx",
+    "test/import-parsers.mjs",
+    "test/domain-matching.mjs"
+  ],
+  "planPath": "",
+  "contentHash": "43e79b9460904a80e3033b36b35f61703d9acafd433462502e91c0b33d78b4d5",
+  "git": {
+    "repo": "vaultwares-identity-manager",
+    "root": "C:/Users/Clopeux/Desktop/Github Repos/vaultwares-identity-manager",
+    "branch": "vw-codex-passkeys-identities-autofill",
+    "head": "08e5c4b",
+    "hasChanges": true
+  }
+}

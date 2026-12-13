@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261205-063519-766-shared-tube-bdda8dbf",
+    "createdAt":  "2026-12-05T11:35:19.7663081Z",
+    "createdAtLocal":  "2026-12-05 06:35",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-05 06:35 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\prom-king\\shared-tube",
+    "summary":  "vaultwares-api v0.1.45 (6518382) pushed to main and deployed on OVH: stricter promking scene matching + POST /tpdb/unlink-scenes. Removed 1,723 bad backfill links (104 were never linked) and cleared 1,355 copied descriptions. Net backfill: ~13,724 scene links kept. 51 real duplicate pairs left for review (scratchpad real-duplicates.jsonl).",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "bdda8dbff5ec22610f9400009bd76f50ebf706e17033fe29ce6d8004adeb5799",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/prom-king/shared-tube",
+                "branch":  "main",
+                "head":  "24dcff7",
+                "hasChanges":  true
+            }
+}

@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261206-090833-889-vault-music-95b80988",
+    "createdAt":  "2026-12-06T14:08:33.8893996Z",
+    "createdAtLocal":  "2026-12-06 09:08",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Claude Opus 5.5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music  Branch: search-step3\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-06 09:08 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Claude Opus 5.5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Clopeux\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Clopeux\\Desktop\\Github Repos\\vault-music",
+    "summary":  "vault-music PR #55 (search-step3, v1.23.0, desktop 0.19.0): phase 7 step 3 - l: lyrics terms, like: sound anchors, saved macros in the shared grammar; /api/v1/search/lyrics and /similar relays; desktop lookups with caching, RRF, pill macro menu, Player.current(); docs incl. phase 8 web redesign note. Needs vault-raggae #212.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "95b809886ab4bfe8c30c821949f55f1e2c521ef6ec6cf81999b4786f9f5117a7",
+    "git":  {
+                "repo":  "vault-music",
+                "root":  "C:/Users/Clopeux/Desktop/Github Repos/vault-music",
+                "branch":  "search-step3",
+                "head":  "fb933c0",
+                "hasChanges":  false
+            }
+}
