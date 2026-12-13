@@ -1,0 +1,50 @@
+{
+  "id": "20261204-112703-877-vault-raggae-937c79ab",
+  "createdAt": "2026-12-04T16:27:03.8777370Z",
+  "createdAtLocal": "2026-12-04 11:27",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change,verification",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-raggae-backfill-retries\r\nTools used (this reply): Bash, PowerShell, Edit, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-04 11:27 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Search-document experiment (84,709 films/series at the eval floor, 56,953 with TMDB keywords already stored in raw_enrichment): V2 (title/year/genres + keywords first + TMDB en overview + tagline) hybrid plain hit@1 0.83 hit@10 0.90 MRR 0.859; +Qwen3 0.79/0.96; MIX(V0+V1 keywords)+Qwen3 0.83/0.94 MRR 0.870; today V0+Qwen3 0.81/0.90 0.840. Overview backfill 1-249 votes died after 22,485 titles on a gateway ingest ReadTimeout; PR #200 adds retries; resumed. Matrix's catalog overview is IMDb's 4 words while TMDB's stored one is good.",
+  "commands": [
+    "search_docs_bench.py",
+    "posters --overviews --execute --min-votes 1 (resumed)",
+    "gh pr create #200"
+  ],
+  "files": [
+    "app/catalog/posters.py",
+    "tests/test_catalog_posters.py"
+  ],
+  "planPath": "",
+  "contentHash": "937c79ab7afcd186c65dbe9247ffb4a6439f2d5e01722a3a87b90d51397bd3cd",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-raggae-backfill-retries",
+    "head": "0b16b2a",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "20261208-034459-361-python-zipper-8c9c1822",
+  "createdAt": "2026-12-08T08:44:59.3610934Z",
+  "createdAtLocal": "2026-12-08 03:44",
+  "timezone": "Eastern Standard Time",
+  "project": "python-zipper",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper  Branch: feat/embeddings-redo\r\nTools used (this reply): Bash, PowerShell, Edit, Write, WebSearch\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 03:44 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "WebSearch"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper",
+  "summary": "Fixed panopticam taste refit reading 0 ratings: vault-raggae Media Sync (Sun 06 Dec 2026 06:01) renamed 2,975 moment sidecars <stem>.json -> <stem>.jpg.json/.mp4.json. Added F:\\D_backup\\panopticam-moments to exclude_paths in vault-raggae config/media-records.yaml (uncommitted). Restored 2,976 <stem>.json (vw keys stripped), moved renamed sidecars to F:\\D_backup\\panopticam-moments-vw-sidecars-2026-12-08. One-shot refit_taste: 238 rated minutes, AUC 0.811, 3,053 scored. Researched hotspot signals; proposed composite (NudeNet gate, motion, AudioSet vocal tagger, novelty, own replay/seek heatmap).",
+  "commands": [
+    "restore_moment_sidecars.py --execute",
+    "MomentsEmbed.refit_taste()"
+  ],
+  "files": [
+    "vault-raggae/config/media-records.yaml"
+  ],
+  "planPath": "",
+  "contentHash": "8c9c182247e1e15bf8550d750c3e03b1a32bea71ef88d9f5a5e6fcff03fc3ce8",
+  "git": {
+    "repo": "python-zipper",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/python-zipper",
+    "branch": "feat/embeddings-redo",
+    "head": "5ddb223",
+    "hasChanges": true
+  }
+}

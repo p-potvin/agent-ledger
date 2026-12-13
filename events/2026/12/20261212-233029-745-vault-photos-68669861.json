@@ -1,0 +1,57 @@
+{
+  "id": "20261212-233029-745-vault-photos-68669861",
+  "createdAt": "2026-12-13T04:30:29.7452766Z",
+  "createdAtLocal": "2026-12-12 23:30",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-photos",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: auto (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-photos  Branch: claude/sfw-and-filters\r\nTools used (this reply): PowerShell, Edit, Write, Read, Grep\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 23:30 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "auto",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Write",
+      "Read",
+      "Grep"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-photos",
+  "summary": "Pulled vault-raggae #238 (0.65.1, fast-forward; main checkout keeps another session's uncommitted edits untouched) and vault-photos #6; restarted raggae gateway (runnable 21), ran Media Sync by hand: ok, 10,043 new files, D: now has a journal (needs vw media-index on D: roots). raggae-read not restarted (no Rust change). vault-raggae#239 (v0.66.0): skip + make/model/lens/from/to/gps on /v1/photos/library|timeline, new /v1/photos/facets, Python and Rust, test_rust_read compares; built in sibling clone vault-raggae-photos2 with target on E:. vault-photos#7 (0.4.0): SFW/NSFW switch (default SFW, local nsfwFolders, main-process enforcement, NSFW galleries refused), filter chips, viewer Info panel, grid redraw fix; npm test 13/13; live check SFW 4,490 of 21,786. Set nsfwFolders on PC (backup settings.json.bak-20261212-sfw).",
+  "commands": [
+    "git merge --ff-only origin/main",
+    "POST /api/runnables/21/restart",
+    "POST /api/runnables/24/start",
+    "cargo build --release -p raggae-read",
+    "pytest -k 'photo or rust_read'",
+    "npm test"
+  ],
+  "files": [
+    "vault-raggae/app/photos.py",
+    "vault-raggae/rust/raggae-core/src/photos.rs",
+    "vault-photos/src/sfw.js",
+    "vault-photos/renderer/photos-library.js",
+    "vault-photos/renderer/image-viewer.js"
+  ],
+  "planPath": "",
+  "contentHash": "68669861c679178f5fe126aa217f857e0a9e99b22b2311cc4501ed6b5f590e52",
+  "git": {
+    "repo": "vault-photos",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-photos",
+    "branch": "claude/sfw-and-filters",
+    "head": "bf6620b",
+    "hasChanges": false
+  }
+}

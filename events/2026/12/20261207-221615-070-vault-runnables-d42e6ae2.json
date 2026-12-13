@@ -1,0 +1,44 @@
+{
+  "id": "20261207-221615-070-vault-runnables-d42e6ae2",
+  "createdAt": "2026-12-08T03:16:15.0701978Z",
+  "createdAtLocal": "2026-12-07 22:16",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-runnables",
+  "kind": "general",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: v0.5-ports-colours-tray\r\nTools used (this reply): PowerShell, Bash\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 22:16 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "PowerShell",
+      "Bash"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "Switched runnables 12 Cacophony UI Server, 34 Vault Viewer Server, 8 tech-oracle bridge server from job to server (runner API; still manual, idle). Miniville Observer stays down on purpose (uses D: heavily). SSH to Clopeux-laptop (100.91.249.45) as Administrator with id_ed25519 is refused (publickey): laptop sync of the scheduled-tasks-are-runnables line still pending until the operator adds the key.",
+  "commands": [
+    "PUT /api/runnables/12,34,8 kind=server",
+    "ssh -i id_ed25519 Administrator@100.91.249.45"
+  ],
+  "files": [],
+  "planPath": "",
+  "contentHash": "d42e6ae2ea945f2ccc1e7a3f6bfbdd7605385e35272f6c962e46c8ec99433077",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "v0.5-ports-colours-tray",
+    "head": "18ac519",
+    "hasChanges": false
+  }
+}

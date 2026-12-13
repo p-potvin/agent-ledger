@@ -1,0 +1,44 @@
+{
+  "id": "20261208-024338-750-panopticam-1d73a43b",
+  "createdAt": "2026-12-08T07:43:38.7505378Z",
+  "createdAtLocal": "2026-12-08 02:43",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: bypass (network: Windows 11 workstation (Clopeux-Desktop), local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 02:43 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (Clopeux-Desktop), local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "08 Dec 2026: PC worker unblocked after vault-raggae fix: gallery read in ~4 min (49,962 identities, 620,884 crops), Atlas up 02:38, faces/ingest/speech/moments working with models on E:, 0 warnings in first 20 min; old C: models copy removed after re-verifying byte totals. Docs v0.76.5 pushed.",
+  "commands": [],
+  "files": [
+    "docs/STATE.md",
+    "docs/HANDOFF.md"
+  ],
+  "planPath": "",
+  "contentHash": "1d73a43b1e619401313e55d8302806d8ebd027597d70e6e957c39a66ce9c55de",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "d685c71",
+    "hasChanges": false
+  }
+}

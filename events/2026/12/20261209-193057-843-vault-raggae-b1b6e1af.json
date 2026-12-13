@@ -1,0 +1,40 @@
+{
+  "id": "20261209-193057-843-vault-raggae-b1b6e1af",
+  "createdAt": "2026-12-10T00:30:57.8434682Z",
+  "createdAtLocal": "2026-12-09 19:30",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "plan",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 19:30 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "subagent",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Books workstream start: took stock of G:\\Catalogs\\vw-books.db (41.67M OpenLibrary works, no FTS, not registered, journal delete), dumps in G:\\Catalogs\\Sources\\books (works, authors, bookbrainz; no editions/ratings/reading-log), no local ebook folders via /v1/files/sizes. Wrote docs/PLAN-20261209-BOOKS.md proposing A register books store read-only, B FTS5 external-content title/author build (500k-row batches, 20-45 min, 3-5 GB), C /v1/books/search; D popularity, E panel page, F file matching as options. No code, no commit.",
+  "commands": [],
+  "files": [
+    "docs/PLAN-20261209-BOOKS.md"
+  ],
+  "planPath": "",
+  "contentHash": "b1b6e1af63edd809f4d9fd3298380680dc758032c02b269cf2869f3e3324d948",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a638ffa",
+    "hasChanges": true
+  }
+}

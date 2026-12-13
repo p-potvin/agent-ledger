@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261209-225036-834-vault-raggae-74b7be43",
+    "createdAt":  "2026-12-10T03:50:36.8341751Z",
+    "createdAtLocal":  "2026-12-09 22:50",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-raggae",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 22:50 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "subagent",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+    "summary":  "Books: fixed shard puller crash (splitlines on U+2028 in descriptions; per-host errors no longer stop the loop). OVH shard stopped itself (3 flagged VPN IPs) - left for operator. Probed this PC\u0027s Privado fleet (10 distinct IPs, all OK) and gave it to runnable 84 (11 exits). Restarted gateway runnable 21 (operator OK): books store live; vault-books /api/top works through it. New app/books/covers.py + runnable 86 \u0027Books Covers Fetch\u0027 (Goodreads CDN, AVIF q50 to F:\\VaultWares\\books-covers, 250 ms / 4 in flight; 557k listed, 443k without picture yet). Plan doc: HF Goodreads 2026 dumps as backups (dedupe), covers sources. Nothing committed.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "74b7be4339e38a0064cbb0f4b92b4bbc604349c387cd948ba3d7ebfea78c2c92",
+    "git":  {
+                "repo":  "vault-raggae",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+                "branch":  "main",
+                "head":  "a638ffa",
+                "hasChanges":  true
+            }
+}

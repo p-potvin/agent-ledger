@@ -1,0 +1,55 @@
+{
+  "id": "20261209-093031-015-vault-raggae-00189541",
+  "createdAt": "2026-12-09T14:30:31.0153120Z",
+  "createdAtLocal": "2026-12-09 09:30",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11, local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell, Edit, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 09:30 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11, local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Fixed and merged: vault-raggae #223 (Stores.backup back to one-step pages=-1 since stepped backups restart on every write by another connection, measured 10/10; gallery copy re-imported when changed or 24h old with normalised meta key; stale_crops_pruned counts rows; reaper predicate Stores._idle_sessions tested; duplicated tests removed; version synced in every copy; full suite 646 pass). ColONEL-KFC #19 merged. vault-runnables #9 and #10 (double-start fix, v0.5.2) merged, runner rebuilt into dist (active at next runner start), npm test script fixed on main. Checkouts on main, merged branches deleted. Proposed sessions: Taste Pages Build investigation, disk cleanup.",
+  "commands": [
+    "gh pr merge 9/10/223/19 --merge",
+    "pytest tests/",
+    "npm run build:runner",
+    "tools/sync_version.py"
+  ],
+  "files": [
+    "app/stores.py",
+    "app/files/records/gallery.py",
+    "tests/test_stores.py",
+    "tests/test_gallery_relink.py",
+    "docs/STATE.md",
+    "docs/state/SESSIONS.md"
+  ],
+  "planPath": "",
+  "contentHash": "0018954186e89714f99d40c8ded78ba888d221ce38923d3e589e28fc0d02f9cb",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "0ea648e",
+    "hasChanges": true
+  }
+}

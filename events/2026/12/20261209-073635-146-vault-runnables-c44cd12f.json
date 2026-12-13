@@ -1,0 +1,52 @@
+{
+  "id": "20261209-073635-146-vault-runnables-c44cd12f",
+  "createdAt": "2026-12-09T12:36:35.1465808Z",
+  "createdAtLocal": "2026-12-09 07:36",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-runnables",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11, local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: vw-codex-media-sync-backup-ram\r\nTools used (this reply): PowerShell, Bash, Edit, Write, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 07:36 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11, local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Bash",
+      "Edit",
+      "Write",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Post-reboot port clash on 8092 diagnosed: not vault-inference. vault-qbit runs on vault-inference's venv python; the runner started vault-qbit twice at 12:08:19Z (runner restart + login trigger) while it waited on dependency 21, the loser crashed and its close handler removed the winner from live. Fixed on vault-runnables branch vw-runner-single-start (commit df3e33c, v0.5.2, not pushed, dist not rebuilt): pending starts tracked before first await, isRunning counts them, close handler deletes only its own entry, spawnRun refuses a second; 3 node:test tests (2 fail on old code). Reviewed PRs vault-runnables#9 (ok, already live), ColONEL-KFC#19 (5/5 tests), vault-raggae#223 (22 tests pass; found backup restart regression with pages=1024, duplicated tests, gallery copy refresh drift).",
+  "commands": [
+    "gh pr diff 9/19/223",
+    "tsc -p runner --outDir scratch; node --test",
+    "pytest tests/test_stores.py tests/test_gallery_relink.py tests/test_media_sync_returns.py tests/test_sql_client_backup.py"
+  ],
+  "files": [
+    "vault-runnables/runner/src/supervisor.ts",
+    "vault-runnables/runner/src/test/supervisor.test.ts",
+    "vault-runnables/docs/PLAN.md"
+  ],
+  "planPath": "",
+  "contentHash": "c44cd12fecdc5edf2bf48c3cc6f1061bd77512bad13466b8abd68ee419e80f36",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "vw-codex-media-sync-backup-ram",
+    "head": "03b5592",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "20261207-221000-309-vault-runnables-7fad0204",
+  "createdAt": "2026-12-08T03:10:00.3097078Z",
+  "createdAtLocal": "2026-12-07 22:10",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-runnables",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: autopilot (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: v0.5-ports-colours-tray\r\nTools used (this reply): Bash, PowerShell, Read, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-07 22:10 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "autopilot",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+  "summary": "v0.5.0 (branch v0.5-ports-colours-tray, 18ac519, not pushed): rewrote all 81 runnable descriptions from their scripts via the runner API (backup G:\\Catalogs\\runnables\\descriptions-before-20261207.json), declared 14 server ports; port pill beside the name; category colours on Scheduled pills + header swatches; main window pre-built hidden, close hides, tray click debounced so double-click skips the menu; Ports table one-line, sortable, resizable; Statistics tooltip beside the bar. vaultwares-docs branch docs/runnables-replace-scheduled-tasks (2dbc858, not pushed): AGENTS.md/CLAUDE.md line 'scheduled tasks are now runnables', synced to all 7 hosts on Clopeux-Desktop; Clopeux-laptop not synced (no SSH user known). A probe of mine raised a main-process error dialog on the desktop once (fixed).",
+  "commands": [
+    "PUT /api/runnables/:id x81",
+    "sync-global-instructions.ps1",
+    "npm run typecheck; npm run build"
+  ],
+  "files": [
+    "app/src/main.ts",
+    "ui/src/pages/Ports.tsx",
+    "ui/src/pages/Runnables.tsx",
+    "ui/src/pages/Scheduled.tsx",
+    "ui/src/pages/Statistics.tsx",
+    "ui/src/app.css",
+    "ui/src/api.ts",
+    "docs/PLAN.md",
+    "vaultwares-docs/AGENTS.md",
+    "vaultwares-docs/CLAUDE.md"
+  ],
+  "planPath": "",
+  "contentHash": "7fad02042deedd87985bd102699adf74a9ef80acb00921e2de03d580288fa3ea",
+  "git": {
+    "repo": "vault-runnables",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+    "branch": "v0.5-ports-colours-tray",
+    "head": "18ac519",
+    "hasChanges": false
+  }
+}

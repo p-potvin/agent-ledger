@@ -1,0 +1,57 @@
+{
+  "id": "20261208-031405-269-python-zipper-7a31e8f9",
+  "createdAt": "2026-12-08T08:14:05.2698324Z",
+  "createdAtLocal": "2026-12-08 03:14",
+  "timezone": "Eastern Standard Time",
+  "project": "python-zipper",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: ask (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper  Branch: feat/embeddings-redo\r\nTools used (this reply): Bash, PowerShell, Write, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 03:14 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "ask",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper",
+  "summary": "Embeddings redo on branch feat/embeddings-redo (uncommitted). Closed draft PR #23. New dataset_builder/ds_embed.py: resumable SQLite queue (.downloaded/embeddings.db), vision-lab 20 s window cuts, EG2 picture+sound via vault-raggae :8750 with 503/conn retry, hotspots from panopticam taste + toy_sound probes (read-only), sidecar hotspots, rescore(). Worker claims kind 'embed'; recordings and direct downloads queued. Extension v1.83.0: content/watching.ts + background/watched.ts send watched stream URL after 20 s play, abort on stop; new Embeddings tab; removed old in-page playback capture (background/content/common/checks, insights section, native-host playback actions, ds_playback_*.py + tests). EG2 weights: E: copy verified by SHA-256 vs HF (another session had already swapped settings.env and restarted the gateway at 02:18). Worker restarted twice; native host reinstalled. Two test embed jobs (z-a3ed0a5b685a, z-01adc6b1ebc5) submitted to the API.",
+  "commands": [
+    "robocopy D:\\HuggingFace\\embeddinggemma-2 E:\\Models\\huggingface\\embeddinggemma-2",
+    "gh pr close 23",
+    "git switch -c feat/embeddings-redo",
+    "Restart-Service 'Python Zipper Worker'",
+    "npm run check; npm run build",
+    "python -m unittest discover -s tests"
+  ],
+  "files": [
+    "dataset_builder/ds_embed.py",
+    "dataset_builder/worker.py",
+    "dataset_builder/ds_streams.py",
+    "extension/src/background/watched.ts",
+    "extension/src/content/watching.ts",
+    "extension/src/sidebar/embeddings.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "7a31e8f9ad3d5c9926097025d717da16c2f9463d2239e8eda2b8e51cfb505100",
+  "git": {
+    "repo": "python-zipper",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/python-zipper",
+    "branch": "feat/embeddings-redo",
+    "head": "d6704f3",
+    "hasChanges": true
+  }
+}

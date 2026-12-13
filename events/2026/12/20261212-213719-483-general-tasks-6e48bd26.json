@@ -1,0 +1,41 @@
+{
+  "id": "20261212-213719-483-general-tasks-6e48bd26",
+  "createdAt": "2026-12-13T02:37:19.4836085Z",
+  "createdAtLocal": "2026-12-12 21:37",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "plan",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): PowerShell, Write, Grep, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 21:37 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "PowerShell",
+      "Write",
+      "Grep",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "summary": "Prepared vault work loop (not yet scheduled): .vault-work-loop/prompt.md, run-loop.ps1 (lock, claude -p dontAsk with allow/deny lists), work-loop.md tracker. Switched from Task Scheduler to a vault-runnable per user; runnable definition shown for approval, not created.",
+  "commands": [],
+  "files": [
+    ".vault-work-loop/prompt.md",
+    ".vault-work-loop/run-loop.ps1",
+    ".vault-work-loop/work-loop.md"
+  ],
+  "planPath": "",
+  "contentHash": "6e48bd26d078a929e5d9509c1d8cb5f7ce1197c306bfeebb11f5adaa3bf6a828",
+  "git": null
+}

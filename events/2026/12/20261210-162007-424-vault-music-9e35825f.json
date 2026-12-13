@@ -1,0 +1,55 @@
+{
+  "id": "20261210-162007-424-vault-music-9e35825f",
+  "createdAt": "2026-12-10T21:20:07.4241306Z",
+  "createdAtLocal": "2026-12-10 16:20",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11, local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): Bash, PowerShell, Edit, Write, gh, SendMessage\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-10 16:20 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11, local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit",
+      "Write",
+      "gh",
+      "SendMessage"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Fixed operator-reported dash/album bugs. vault-music PR #70 (v1.33.2): buildSuggestions grouped playlist tracks by per-track credit, splitting HEROES & VILLAINS into 13 albums and requesting non-existent 'Playboi Carti & Travis Scott - MUSIC'; now groups by (primary artist, album) with albumArtist() = shortest credit every track starts with; ownership checked under full credit and primary artist. names.js gained primaryArtist (moved), albumArtist, searchQuery; searchTorrents and reconstructor Jackett/plugin senders normalise dashes/curly quotes. 36/36 suites pass. vault-qbit PR #6 (v0.3.1): search_query() in SearchManager.start, 400 on dash-only query; 13 tests pass. Work done in a temporary sibling clone (deleted) because the vault-music checkout holds another session's uncommitted work. Forwarded operator's adk/submodule/D:huggingface note to the cleanup session.",
+  "commands": [
+    "node tests/run_tests.js",
+    "pytest tests/",
+    "gh pr create"
+  ],
+  "files": [
+    "vault-music/src/services/names.js",
+    "vault-music/src/services/local-download-reconstructor.js",
+    "vault-music/src/services/download-service.js",
+    "vault-qbit/server/search.py",
+    "vault-qbit/server/main.py"
+  ],
+  "planPath": "",
+  "contentHash": "9e35825fa613e178a6e47d72a3f2dc93385bbd518cf2851aac7e7a8ad3b9f5d6",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "6ada029",
+    "hasChanges": true
+  }
+}

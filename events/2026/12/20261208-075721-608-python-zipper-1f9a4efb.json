@@ -1,0 +1,49 @@
+{
+  "id": "20261208-075721-608-python-zipper-1f9a4efb",
+  "createdAt": "2026-12-08T12:57:21.6082411Z",
+  "createdAtLocal": "2026-12-08 07:57",
+  "timezone": "Eastern Standard Time",
+  "project": "python-zipper",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper\\dataset_builder  Branch: feat/embeddings-redo\r\nTools used (this reply): Bash, PowerShell, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-08 07:57 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\python-zipper\\dataset_builder",
+  "summary": "Merged python-zipper PR 26 (merge 6068b1f). Opened vault-raggae PR 217 (branch media-exclude-moments, commit 258fe1f built from origin/main with git plumbing so the checkout on vw-raggae-scene-merge-scan was untouched): exclude F:\\D_backup\\panopticam-moments from media records. Restarted the Python Zipper Worker service (idle, no ffmpeg) to load the review fixes. Saved operator hotspot decisions to memory: NudeNet gate and motion agreed; sound model from vision-lab benchmarks (maybe on clopeux-laptop); EG2 change to test as chapters/scene markers; no extension seek logging, favorites in vault-explorer/shared-tube instead.",
+  "commands": [
+    "gh pr merge 26 --merge",
+    "git commit-tree / git push origin <sha>:refs/heads/media-exclude-moments",
+    "gh pr create --repo p-potvin/vault-raggae",
+    "Restart-Service 'Python Zipper Worker'"
+  ],
+  "files": [
+    "vault-raggae/config/media-records.yaml"
+  ],
+  "planPath": "",
+  "contentHash": "1f9a4efb54fb9e47c2d32b8168d114041c4fd28f9371c14d8c5a2d30e532660b",
+  "git": {
+    "repo": "python-zipper",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/python-zipper",
+    "branch": "feat/embeddings-redo",
+    "head": "415afc8",
+    "hasChanges": true
+  }
+}

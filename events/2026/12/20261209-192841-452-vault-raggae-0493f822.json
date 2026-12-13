@@ -1,0 +1,47 @@
+{
+  "id": "20261209-192841-452-vault-raggae-0493f822",
+  "createdAt": "2026-12-10T00:28:41.4520277Z",
+  "createdAtLocal": "2026-12-09 19:28",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 19:28 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "subagent",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "unknown",
+    "permissions": "unknown",
+    "network": "unknown",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Line ends: new default method parakeet-mix+lrc in app/music/line_ends.py (ends_from_words: first >=0.2 s pause after the line's n words, else until next stamp; parakeet_batch: 50 songs per nemo-speech process, no separation; --method mms kept). 3 tests added (16 pass). 5 songs: 205/243 lines, 0.20 s median from MMS-on-stem. Library run started (~5,480 songs; 3,293 synced-lyrics tracks point at missing files). G: survey added to DISK-INVENTORY section 5 (Recycle Bin 27 GB, OpenASR 10.7 GB, AutoBackups 19 GB; nothing deleted). Books handed to session local_1ba97ba4. Nemotron 80 ms claim corrected in docs.",
+  "commands": [
+    "python -m app.music.line_ends --limit 100000"
+  ],
+  "files": [
+    "app/music/line_ends.py",
+    "tests/test_music_line_ends.py",
+    "docs/state/LYRICS-LINE-ENDS.md",
+    "docs/state/DISK-INVENTORY-20261209.md",
+    "docs/STATE.md",
+    "docs/state/SESSIONS.md"
+  ],
+  "planPath": "",
+  "contentHash": "0493f82221041f8b9506a6c9b32458494119ef31aa789a3075f5425f6ffa3703",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a638ffa",
+    "hasChanges": true
+  }
+}

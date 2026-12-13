@@ -1,0 +1,50 @@
+{
+  "id": "20261212-022012-386-general-tasks-92948cb4",
+  "createdAt": "2026-12-12T07:20:12.3868820Z",
+  "createdAtLocal": "2026-12-12 02:20",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "commands",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11, local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Bash, robocopy, git\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 02:20 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11, local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Bash",
+      "robocopy",
+      "git"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "D: back online. Copied F:\\D_backup -> new D: (272,884 files, 108.3 GB, 0 failures); merged files missing on D: from the old drive (now H:) with /XC /XN /XO (3D Reconstruction +72.6 GB, 3dgrut, ProtonBridge, panopticam trees); 3 CRC read failures in da3-gsplat .venv (numba, sklearn, pandas files). comfyUI left to operator; C-offload, mini-omni, Media Streaming not on H:. Recreated empty targets for .nuget/.unsloth/.cache\\crispasr (D:\\C-offload) and vault-cacophony mini-omni. Retargeted 7 junctions from F:\\D_backup to D:. Repointed defaults: vault-raggae app/config.py + media-records.yaml offline_drives [] (pushed), ColONEL-KFC paths.py (pushed), panopticam/vision-lab/tech-oracle (committed, not pushed; embeddinggemma-2 -> E:\\Models\\huggingface, run-spool -> F:\\AiHistory). F:\\D_backup not deleted yet.",
+  "commands": [
+    "robocopy F:\\D_backup D:\\ /E",
+    "robocopy H:\\<dir> D:\\<dir> /E /XC /XN /XO"
+  ],
+  "files": [
+    "vault-raggae/config/media-records.yaml",
+    "vault-raggae/app/config.py",
+    "ColONEL-KFC/face_organizer/paths.py"
+  ],
+  "planPath": "",
+  "contentHash": "92948cb4018b8a49cc00a9abbcc0c9f5d245d05cc37da7404da611f011575add",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a1d97e3",
+    "hasChanges": true
+  }
+}

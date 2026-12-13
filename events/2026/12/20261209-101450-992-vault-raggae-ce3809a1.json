@@ -1,0 +1,43 @@
+{
+  "id": "20261209-101450-992-vault-raggae-ce3809a1",
+  "createdAt": "2026-12-09T15:14:50.9924966Z",
+  "createdAtLocal": "2026-12-09 10:14",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: taste-build-waits\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 10:14 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "subagent",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Taste Pages Build profiled (203 s; New Releases 108 s/4.1 GB read, CLaMP3 cold start 25 s, hubness 15 s; 5 GB peak = CLaMP3 service child, build 0.81 GB). Fixed in v0.59.3 PR #224 (recent_releases in SQL + batched, _spread linear, TrackCache, refit reuse, bank cache, phase logs): 31.8 s. Disk inventory written to side-session notes (nothing moved). Noted: uv cache junction on failing D:; two accidental D: directory listings while measuring.",
+  "commands": [],
+  "files": [
+    "app/music/sections.py",
+    "app/music/taste.py",
+    "app/music/text_vectors.py",
+    "docs/state/TASTE-BUILD-20261209.md"
+  ],
+  "planPath": "",
+  "contentHash": "ce3809a1939bff2ac84c841a669414559639903e71f462ffc72ba919bb999a6a",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "taste-build-waits",
+    "head": "887a172",
+    "hasChanges": true
+  }
+}

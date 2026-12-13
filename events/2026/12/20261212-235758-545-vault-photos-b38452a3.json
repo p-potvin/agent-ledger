@@ -1,0 +1,46 @@
+{
+  "id": "20261212-235758-545-vault-photos-b38452a3",
+  "createdAt": "2026-12-13T04:57:58.5457272Z",
+  "createdAtLocal": "2026-12-12 23:57",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-photos",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: auto (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): PowerShell, Write, Edit, Read\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 23:57 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "auto",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "PowerShell",
+      "Write",
+      "Edit",
+      "Read"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "summary": "SFW now read from vw tag-images sidecars instead of a folder list. vault-raggae#239 (v0.66.0): photo_meta.nsfw + sidecar_mtime, read once per sidecar by app.photos exif (hourly Media Watch); sfw=1 replaces skip in gateway + raggae-read. vault-commander#43: tagger reads HEIC/GIF (pillow-heif). vault-photos#7 (0.4.0): sfw=1, offline scan reads sidecars, no folder dialog, galleries renamed People/Performers. All three merged at the operator's request and pulled (raggae with autostash; other session's diff backed up to E:\\build). photo_meta migrated; raggae-read built from clean main and restarted with the gateway via the runner API (Restart-Read/Restart-Gateway scripts are stale). New runnable 90 Photos Tag (daily 03:17, -SkipDedupe) started; first pass about 1 h.",
+  "commands": [
+    "gh pr merge 43/239/7 --merge",
+    "python -m app.photos exif --execute",
+    "POST /api/runnables/{31,21}/restart"
+  ],
+  "files": [
+    "app/photos.py",
+    "src/sfw.js",
+    "main.js",
+    "cli/utils/image_tagger/tagger_engine.py"
+  ],
+  "planPath": "",
+  "contentHash": "b38452a3827d5c4fb37e6ba14a0910d73b34d840a819f5e1090300a040dba2a6",
+  "git": null
+}

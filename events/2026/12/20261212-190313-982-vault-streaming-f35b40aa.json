@@ -1,0 +1,43 @@
+{
+  "id": "20261212-190313-982-vault-streaming-f35b40aa",
+  "createdAt": "2026-12-13T00:03:13.9828848Z",
+  "createdAtLocal": "2026-12-12 19:03",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local + vps-ovhcloud ssh)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 19:03 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local + vps-ovhcloud ssh",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+  "summary": "Checked AllDebrid key 'streaming' last use (104.28.195.192, NO, client stremthru, 6:00 PM EST). Comet on OVH logged AllDebrid checks from 23:39 to 23:51 UTC (6:39-6:51 PM EST, our probes) and none 22:40-23:39 UTC. None of the 11 Privado gluetun exits match (all NL). Comet has no STREMTHRU_URL set, so it uses its default public StremThru (stremthru.13377001.xyz, behind Cloudflare) and sends '<service>:<apikey>' tokens for RD and AD there; 104.28.x.x is Cloudflare egress. Read-only; nothing changed.",
+  "commands": [
+    "ssh ubuntu@100.67.25.118 docker logs/inspect comet, gluetun logs"
+  ],
+  "files": [],
+  "planPath": "",
+  "contentHash": "f35b40aaaf7d20237811c029bd4d9362b8d84af7afb132e618f9e4d0e677b0c1",
+  "git": {
+    "repo": "vault-streaming",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+    "branch": "main",
+    "head": "d103ec4",
+    "hasChanges": true
+  }
+}

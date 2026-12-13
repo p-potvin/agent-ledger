@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261211-065200-425-shared-tube-bd793bbc",
+    "createdAt":  "2026-12-11T11:52:00.4258935Z",
+    "createdAtLocal":  "2026-12-11 06:52",
+    "timezone":  "Eastern Standard Time",
+    "project":  "shared-tube",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-11 06:52 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube",
+    "summary":  "Verified remote exemplar collectors running on vps-ovhcloud (15 zips) and greencloud-vps (16 zips) and noted qa-automation Docker containers already include patchright for future runs/cleanup.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "bd793bbc9def172dcc8e18ee0cbce851c180c80619b739bc6367778958188a0a",
+    "git":  {
+                "repo":  "shared-tube",
+                "root":  "C:/Users/Administrator/Desktop/Prom-King/shared-tube",
+                "branch":  "main",
+                "head":  "33a6309",
+                "hasChanges":  false
+            }
+}

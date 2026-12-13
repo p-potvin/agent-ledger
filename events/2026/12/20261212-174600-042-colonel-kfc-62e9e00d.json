@@ -1,0 +1,40 @@
+{
+  "id": "20261212-174600-042-colonel-kfc-62e9e00d",
+  "createdAt": "2026-12-12T22:46:00.0426324Z",
+  "createdAtLocal": "2026-12-12 17:46",
+  "timezone": "Eastern Standard Time",
+  "project": "ColONEL-KFC",
+  "kind": "handoff",
+  "actor": "Claude (cloud session)",
+  "agentHeader": "Agent: Claude (cloud session) (role: main)\r\nModel: claude (cloud)\r\nThinking: unknown\r\nMode: code\r\nPermissions: unknown (network: cloud)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 17:46 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude (cloud)",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "unknown",
+    "network": "cloud",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger",
+  "summary": "Sat, 12 Dec 2026: cloud session opened PR #20 'STATE.md: add Owner line (agents)'; open, waiting for Phil's review.",
+  "commands": [],
+  "files": [
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "62e9e00d4a166c2c90aee28c7585542b48e8ecf84b8714b161ab7ce0b519a002",
+  "git": {
+    "repo": "agent-ledger",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/agent-ledger",
+    "branch": "main",
+    "head": "7760fd68",
+    "hasChanges": true
+  }
+}

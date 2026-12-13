@@ -1,0 +1,50 @@
+{
+  "id": "20261212-195527-049-vault-streaming-4481ae40",
+  "createdAt": "2026-12-13T00:55:27.0499931Z",
+  "createdAtLocal": "2026-12-12 19:55",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "code-change,commands,verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming  Branch: rd-cache-flag-ignored\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 19:55 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-streaming",
+  "summary": "Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid's cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD⚡] shown as [RD], strict probe); AllDebrid's still counts. Tests 19/19. #56 merge blocked by permission check, awaiting user. Restarted VaultStreaming Server runnable (38) from branch rd-cache-flag-ignored (includes #56) with the other session's uncommitted changes (user-state-sync, checked it loads). Verified through the live server: tt8404614 search -> 131 candidates, AllDebrid ARK01 1080p cached first, every entry has an alt link.",
+  "commands": [
+    "gh pr merge 55",
+    "POST /api/runnables/38/restart",
+    "search-torrents via /api/invoke"
+  ],
+  "files": [
+    "src/realdebrid/candidates.js",
+    "src/realdebrid/search.js",
+    "tests/test_stream_picker.js",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "4481ae40979ed64ccec1e03d1b47d90c0e6b553b882f13efb6cb5055a2226259",
+  "git": {
+    "repo": "vault-streaming",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-streaming",
+    "branch": "rd-cache-flag-ignored",
+    "head": "5ab1f0e",
+    "hasChanges": true
+  }
+}

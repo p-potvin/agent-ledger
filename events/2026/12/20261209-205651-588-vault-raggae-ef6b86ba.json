@@ -1,0 +1,45 @@
+{
+  "id": "20261209-205651-588-vault-raggae-ef6b86ba",
+  "createdAt": "2026-12-10T01:56:51.5880979Z",
+  "createdAtLocal": "2026-12-09 20:56",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 20:56 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "subagent",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Books: registered read-only store 'books' (config.BOOKS_DB, app/stores.py, split_books uses it; tests/test_stores.py 8 passed, live read checked, writes refused); gateway not restarted (line-ends run active). Started OpenLibrary editions dump download (12.74 GB, archive.org, ~4 h) to F:\\VaultWares\\raggae-work\\books-sources. Rewrote docs/PLAN-20261209-BOOKS.md for the operator's full program: top-1M popularity cutoff, Goodreads/Wikidata/banned/best-seller enrichment, intent-specific indexes, search routing, qBittorrent :8083 + vault-qbit, PWA, Android (Readium), catalog app + vault-viewer. Nothing committed.",
+  "commands": [
+    "curl -L -C - archive.org/.../ol_dump_editions_2026-11-30.txt.gz"
+  ],
+  "files": [
+    "app/config.py",
+    "app/stores.py",
+    "app/catalog/split_books.py",
+    "docs/PLAN-20261209-BOOKS.md"
+  ],
+  "planPath": "",
+  "contentHash": "ef6b86badc7801e1121eba30eb5776da0ac295e390e404f654577c4e80f52bc4",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a638ffa",
+    "hasChanges": true
+  }
+}

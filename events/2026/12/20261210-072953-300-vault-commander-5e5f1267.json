@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261210-072953-300-vault-commander-5e5f1267",
+    "createdAt":  "2026-12-10T12:29:53.3005480Z",
+    "createdAtLocal":  "2026-12-10 07:29",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-commander",
+    "kind":  "verification",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-10 07:29 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "subagent",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+    "summary":  "Investigated slow parakeet in vw better-subtitles. No server on 8123 (speech watchdog killed idle PID 27828 at 06:56). Binary build-cuda unchanged since 28 Nov, no NEMO_* env overrides, ffmpeg unchanged. Reproduced on the 859 s wav left from the run: resident server path without VAD gives 254x warm (normal), CLI 90 s cap faster and more words than 900 s. Separator none is a plain ffmpeg extract (1096x on a song). VAD model symlink silero-v6.2.0.gguf points to D: (failing drive), loaded with --vad-masking since the VAD was added: prime suspect, untested since D: is off limits. No code changed.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "5e5f12670849162f47cba5a20a9d40c88fd002936d4d314fe130f0b34901fd58",
+    "git":  {
+                "repo":  "vault-raggae",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+                "branch":  "main",
+                "head":  "df8b428",
+                "hasChanges":  true
+            }
+}

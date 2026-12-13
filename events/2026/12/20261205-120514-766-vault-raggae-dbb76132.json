@@ -1,0 +1,43 @@
+{
+  "id": "20261205-120514-766-vault-raggae-dbb76132",
+  "createdAt": "2026-12-05T17:05:14.7665186Z",
+  "createdAtLocal": "2026-12-05 12:05",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "commands",
+  "actor": "AI Agent",
+  "agentHeader": "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: local Windows 11)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-05 12:05 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "local Windows 11",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "TMDB overview backfill 1-249 votes finished: 437,934 asked, 263,100 overviews written, 173,192 missed. Started Catalog Embed (runnable 14, run 747) to re-embed the ~263k titles that lost their vector (V2 text) and sync the index.",
+  "commands": [
+    "POST /api/runnables/14/start"
+  ],
+  "files": [],
+  "planPath": "",
+  "contentHash": "dbb76132abd1076691df5468708f328002ae078a563cb85fe3b9b79fea91e689",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "f10d530",
+    "hasChanges": false
+  }
+}

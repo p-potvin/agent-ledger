@@ -1,0 +1,44 @@
+{
+  "id": "20261212-013452-940-general-tasks-afa09166",
+  "createdAt": "2026-12-12T06:34:52.9406624Z",
+  "createdAtLocal": "2026-12-12 01:34",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "commands",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11, local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): PowerShell, Bash, rg\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-12 01:34 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11, local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "PowerShell",
+      "Bash",
+      "rg"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "D: replaced by a healthy 233 GB SSD. Started robocopy F:\\D_backup -> D:\\ (copy, not move; source kept until cutover). Inventoried everything pointing at F:\\D_backup (16 files: vault-raggae config + media-records.yaml, ColONEL-KFC paths.py, Prom-King panopticam/vision-lab/tech-oracle; 8 junctions) and at D: (C-offload junctions, comfyD symlink, studio/KFC/cacophony junctions, Prom-King D: refs). Found: old failing D: is mounted as H: (not I:), and I: (FDrive gallery, mega) is absent; raggae media index still lists I:\\ as a root and D: as offline; 11,165 media rows live under F:\\D_backup. Nothing repointed yet.",
+  "commands": [
+    "robocopy F:\\D_backup D:\\ /E /COPY:DAT /DCOPY:DAT /XJ /MT:8"
+  ],
+  "files": [],
+  "planPath": "",
+  "contentHash": "afa09166813d85700ce56b8367d5417cb541c8b1688a51cd4e8b59ab3a2b566a",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "bca33b8",
+    "hasChanges": true
+  }
+}

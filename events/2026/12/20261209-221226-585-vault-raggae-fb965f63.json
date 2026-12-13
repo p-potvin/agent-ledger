@@ -1,0 +1,49 @@
+{
+  "id": "20261209-221226-585-vault-raggae-fb965f63",
+  "createdAt": "2026-12-10T03:12:26.5850979Z",
+  "createdAtLocal": "2026-12-09 22:12",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: subagent)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local; greencloud ssh)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-09 22:12 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "subagent",
+    "model": "claude-opus-5-5",
+    "thinking": "unknown",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local; greencloud ssh",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae",
+  "summary": "Books/Goodreads: list crawling (seed-list, parse_list, gr_list_entry keyed list+book, max 100 pages) - 9,700 of Best Books Ever. Started greencloud PrivadoVPN workers 0-9 (/opt/vw-privado-vpn-fleet docker-compose up --no-recreate). New app/books/goodreads_shards.py (plan/export/deploy/pull; 24 distinct egress IPs over PC/OVH/greencloud/panopticam) + seed-keys/dump in goodreads.py, config BOOKS_GR_PROXIES; tests 17 pass. Crawl (runnable 84) stopped itself at 22:11: Goodreads challenged 6 exits within 5 s (HTTP 202). Shards parked, nothing deployed; asking operator. Nothing committed.",
+  "commands": [
+    "docker-compose up -d --no-recreate vpn0..9 proxy0..9 (greencloud)",
+    "python -m app.books.goodreads_shards plan",
+    "python -m app.books.goodreads seed-list 1.Best_Books_Ever --pages 805"
+  ],
+  "files": [
+    "app/books/goodreads.py",
+    "app/books/goodreads_shards.py",
+    "app/config.py",
+    "tests/test_books_goodreads.py",
+    "tests/test_books_goodreads_shards.py",
+    "docs/PLAN-20261209-BOOKS.md"
+  ],
+  "planPath": "",
+  "contentHash": "fb965f63ee3066746446a1e1e3dfe608126fb4537c3005a7fb8ff3e47dd5cff6",
+  "git": {
+    "repo": "vault-raggae",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae",
+    "branch": "main",
+    "head": "a638ffa",
+    "hasChanges": true
+  }
+}
