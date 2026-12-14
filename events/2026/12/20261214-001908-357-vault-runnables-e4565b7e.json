@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261214-001908-357-vault-runnables-e4565b7e",
+    "createdAt":  "2026-12-14T05:19:08.3576333Z",
+    "createdAtLocal":  "2026-12-14 00:19",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-runnables",
+    "kind":  "documentation",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: Gemini 4 Neon\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-14 00:19 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "Gemini 4 Neon",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-runnables",
+    "summary":  "Revised cross-repo playback embedding design: active-tab whitelisted scanning, continuous single-livestream room gating, VOD ETA finish-vs-pause with Low/Below-Normal priorities, batched 10-min Patchright refresh, and manual retry",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "e4565b7e2632c70761d4119ae120341bc551397dddf64d35b32505017d2ac921",
+    "git":  {
+                "repo":  "vault-runnables",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/vault-runnables",
+                "branch":  "main",
+                "head":  "809627b",
+                "hasChanges":  false
+            }
+}
