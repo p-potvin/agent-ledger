@@ -1,6 +1,102 @@
-# Agent Ledger
+﻿# Agent Ledger
 
 Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scripts/record-agent-change.ps1`.
+
+<details>
+<summary><strong>2026-12-14 13:39 - vault-photos</strong> <code>code-change</code> - PR p-potvin/vault-photos#9 (claude/places-map, 0.5.0, plan phase 3, left for michael to merge): Gateway.places -&gt; /v1/photos/places, SFW-scoped in main.js (sfw=1 in SFW, tested)...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop (Windows 11, local))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-photos  Branch: claude/places-map
+  Tools used (this reply): Bash, PowerShell, Read, Write, gh
+  MCP servers accessed (this reply): ccd_pr
+  Time: 2026-12-14 13:39 (TZ: Eastern Standard Time)
+  ```
+- Summary: PR p-potvin/vault-photos#9 (claude/places-map, 0.5.0, plan phase 3, left for michael to merge): Gateway.places -> /v1/photos/places, SFW-scoped in main.js (sfw=1 in SFW, tested); Places view grouped by country with counts and covers; offline SVG world map from bundled Natural Earth 1:110m outline (52 KB, scripts/build-world.js), equirectangular, sqrt-sized dots merged on a 36px screen grid; place/country filter chips; Info panel shows place name not coordinates; Places hidden when the gateway is down. npm test 14 pass incl. axe; checked on the real F:\Photos library in SFW (44 places, 9 countries) and NSFW (50, 10). STATE.md and README updated.
+- Commands:
+  - `npm test`
+  - `node scripts/build-world.js`
+  - `gh pr create --draft`
+  - `gh pr ready 9`
+- Files:
+  - `renderer/places.js`
+  - `renderer/world-110m.js`
+  - `renderer/photos-library.js`
+  - `src/gateway.js`
+  - `main.js`
+  - `docs/STATE.md`
+- Git: repo=vault-photos, branch=claude/places-map, head=5285acf
+
+</details>
+
+<details>
+<summary><strong>2026-12-14 13:39 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <code>code-change</code> - PR p-potvin/vault-raggae#243 (claude/places-round-1km, v0.67.1, waits for michael): /v1/photos/places mean lat/lon rounded to 2 decimals (~1 km) in app/photos.py and rust/raggae...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop (Windows 11, local))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae-places  Branch: claude/places-round-1km
+  Tools used (this reply): Bash, PowerShell, Read, Write, gh
+  MCP servers accessed (this reply): ccd_pr
+  Time: 2026-12-14 13:39 (TZ: Eastern Standard Time)
+  ```
+- Summary: PR p-potvin/vault-raggae#243 (claude/places-round-1km, v0.67.1, waits for michael): /v1/photos/places mean lat/lon rounded to 2 decimals (~1 km) in app/photos.py and rust/raggae-core/src/photos.rs, docstrings updated; per-photo coordinates unchanged. Tests: new Python and Rust tests, test_photos 11 passed, test_rust_read 9 passed. STATE.md: In flight line and the owed places steps recorded as done. Work done in a sibling clone so the dirty main checkout stayed untouched.
+- Commands:
+  - `pytest tests/test_photos.py`
+  - `cargo test -p raggae-core photos`
+  - `pytest tests/test_rust_read.py`
+  - `gh pr create`
+- Files:
+  - `app/photos.py`
+  - `rust/raggae-core/src/photos.rs`
+  - `tests/test_photos.py`
+  - `docs/STATE.md`
+- Git: repo=vault-raggae-places, branch=claude/places-round-1km, head=79953b0
+
+</details>
+
+<details>
+<summary><strong>2026-12-14 13:39 - vault-raggae</strong> <code>commands</code> - Owed #241 places steps on Clopeux-Desktop: main already up to date (0.67.0); GeoNames files already in G:\Catalogs\geonames (no download); app.places check OK (172,394 towns); r...</summary>
+
+- Kind: commands
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop (Windows 11, local))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main
+  Tools used (this reply): Bash, PowerShell, Read, Write, gh
+  MCP servers accessed (this reply): ccd_pr
+  Time: 2026-12-14 13:39 (TZ: Eastern Standard Time)
+  ```
+- Summary: Owed #241 places steps on Clopeux-Desktop: main already up to date (0.67.0); GeoNames files already in G:\Catalogs\geonames (no download); app.places check OK (172,394 towns); raggae-read built and restarted (runnable 31), gateway restarted (runnable 21); app.photos exif --execute (0 new, places already filled). GET /v1/photos/places 200 on 8754 and 8750: 50 places, 10 countries, 562 named, 324 unnamed, 40,399 no position; sfw=1: 44 places, 9 countries, 0 unnamed, 13,428 no position. Note: main checkout holds uncommitted playback rework (Gemini) that the servers already ran since 05:01. vault-photos main pulled (#7, #8).
+- Commands:
+  - `python -m app.places check`
+  - `cargo build --release -p raggae-read`
+  - `scripts\Restart-Read.ps1`
+  - `scripts\Restart-Gateway.ps1`
+  - `python -m app.photos exif --execute`
+- Files:
+  - `G:\Catalogs\geonames`
+- Git: repo=vault-raggae, branch=main, head=1a3cdee
+
+</details>
 
 <details>
 <summary><strong>2026-12-14 05:06 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <code>code-change</code> - Restored Dec 11 vault-raggae UI/backend changes from stash@{0}, added Build-Anything.ps1 and cascading Rebuild-All.ps1 orchestrator (plus -NoLaunch on Build-Catalog.ps1), ran fu...</summary>
@@ -69,7 +165,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-12-14 00:58 - General Tasks (formerly VaultWares SSOT, VaultWares SSOT (20 repos), VaultWares Infrastructure, VaultWares Project File Sync, VaultWares — Post-Refactoring Cleanup &amp; Infrastructure Verification, VaultWares — Project Rename Refactoring (Phase 5), VaultWares — Project Rename Refactoring (Phase 5 PR Workflow), VaultWares — System Verification &amp; Maintenance Complete, vaultwares-themes, vaultwares-adk, vaultwares-realtime, vaultwares-media-processing, deploy-flow-unification)</strong> <code>code-change</code> - vision-lab: reviewed michael&#39;s keep list, built vocab-437 (+49 labels), added grouped K-fold mode to probes_vocab.py (PR 7), trained #v437-cv5 (63 usable labels), dry-run of the...</summary>
+<summary><strong>2026-12-14 00:58 - General Tasks (formerly VaultWares SSOT, VaultWares SSOT (20 repos), VaultWares Infrastructure, VaultWares Project File Sync, VaultWares &#226; Post-Refactoring Cleanup &amp; Infrastructure Verification, VaultWares &#226; Project Rename Refactoring (Phase 5), VaultWares &#226; Project Rename Refactoring (Phase 5 PR Workflow), VaultWares &#226; System Verification &amp; Maintenance Complete, vaultwares-themes, vaultwares-adk, vaultwares-realtime, vaultwares-media-processing, deploy-flow-unification)</strong> <code>code-change</code> - vision-lab: reviewed michael&#39;s keep list, built vocab-437 (+49 labels), added grouped K-fold mode to probes_vocab.py (PR 7), trained #v437-cv5 (63 usable labels), dry-run of the...</summary>
 
 - Kind: code-change
 - Actor: AI Agent
@@ -608,7 +704,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-12-12 19:55 - vault-streaming</strong> <code>code-change,commands,verification</code> - Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid&#39;s cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD⚡] shown as [RD], ...</summary>
+<summary><strong>2026-12-12 19:55 - vault-streaming</strong> <code>code-change,commands,verification</code> - Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid&#39;s cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD&#226;š&#161;] shown as [RD]...</summary>
 
 - Kind: code-change,commands,verification
 - Actor: claude-code
@@ -624,7 +720,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   MCP servers accessed (this reply): none
   Time: 2026-12-12 19:55 (TZ: Eastern Standard Time)
   ```
-- Summary: Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid's cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD⚡] shown as [RD], strict probe); AllDebrid's still counts. Tests 19/19. #56 merge blocked by permission check, awaiting user. Restarted VaultStreaming Server runnable (38) from branch rd-cache-flag-ignored (includes #56) with the other session's uncommitted changes (user-state-sync, checked it loads). Verified through the live server: tt8404614 search -> 131 candidates, AllDebrid ARK01 1080p cached first, every entry has an alt link.
+- Summary: Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid's cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RDâš¡] shown as [RD], strict probe); AllDebrid's still counts. Tests 19/19. #56 merge blocked by permission check, awaiting user. Restarted VaultStreaming Server runnable (38) from branch rd-cache-flag-ignored (includes #56) with the other session's uncommitted changes (user-state-sync, checked it loads). Verified through the live server: tt8404614 search -> 131 candidates, AllDebrid ARK01 1080p cached first, every entry has an alt link.
 - Commands:
   - `gh pr merge 55`
   - `POST /api/runnables/38/restart`
@@ -743,7 +839,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-12-12 18:56 - vault-streaming</strong> <code>code-change</code> - PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet&#39;s &#39;[❌] &lt;service&gt;&#39; entry instead of a hardcoded list (AllDebrid was...</summary>
+<summary><strong>2026-12-12 18:56 - vault-streaming</strong> <code>code-change</code> - PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet&#39;s &#39;[&#226;Œ] &lt;service&gt;&#39; entry instead of a hardcoded list (AllDebrid w...</summary>
 
 - Kind: code-change
 - Actor: claude-code
@@ -759,7 +855,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   MCP servers accessed (this reply): none
   Time: 2026-12-12 18:56 (TZ: Eastern Standard Time)
   ```
-- Summary: PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet's '[❌] <service>' entry instead of a hardcoded list (AllDebrid was hardcoded off; TorBox stays off); each torrent offered by two services keeps the other's link as alt; rd-flow tries alt after a failed source within the same budget. Tests 18/18. STATE.md: operator ask to renew AllDebrid. Not merged (auto-merge after wait was denied); web server not restarted. Unrelated uncommitted changes from another session left untouched on main.
+- Summary: PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet's '[âŒ] <service>' entry instead of a hardcoded list (AllDebrid was hardcoded off; TorBox stays off); each torrent offered by two services keeps the other's link as alt; rd-flow tries alt after a failed source within the same budget. Tests 18/18. STATE.md: operator ask to renew AllDebrid. Not merged (auto-merge after wait was denied); web server not restarted. Unrelated uncommitted changes from another session left untouched on main.
 - Commands:
   - `node tests/test_stream_picker.js`
   - `node scripts/sync-version.js 2.21.1`
@@ -804,7 +900,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-12-12 18:09 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <code>code-change</code> - Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS &#167;3/&#167;4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived, ...</summary>
+<summary><strong>2026-12-12 18:09 - vault-raggae</strong> <code>code-change</code> - Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS &#194;&#167;3/&#194;&#167;4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived...</summary>
 
 - Kind: code-change
 - Actor: Claude Code
@@ -820,7 +916,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   MCP servers accessed (this reply): none
   Time: 2026-12-12 18:09 (TZ: Eastern Standard Time)
   ```
-- Summary: Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS §3/§4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived, read-only build, swapped in): book + facets, book_isbn, title/about/pop FTS, authors. Built on the real vw-books.db with the gateway idle: 1,000,000 works, 1,293,397 ISBNs, 365,872 authors, 1.40 GB, 2.8 min. Routes GET /v1/books/search (ISBN/title/author/pop/about routing, filters) and /v1/books/authors/{id}; /top?q= uses the title index. About ranking tuned on real data (5,000-match pool, then x popularity). Tests 6 passing. Worked in a temporary sibling clone because local main holds someone's uncommitted WIP; clone deleted. Branch claude/project-thread-upjye0 checked: it is merged PR #233, no books work.
+- Summary: Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS Â§3/Â§4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived, read-only build, swapped in): book + facets, book_isbn, title/about/pop FTS, authors. Built on the real vw-books.db with the gateway idle: 1,000,000 works, 1,293,397 ISBNs, 365,872 authors, 1.40 GB, 2.8 min. Routes GET /v1/books/search (ISBN/title/author/pop/about routing, filters) and /v1/books/authors/{id}; /top?q= uses the title index. About ranking tuned on real data (5,000-match pool, then x popularity). Tests 6 passing. Worked in a temporary sibling clone because local main holds someone's uncommitted WIP; clone deleted. Branch claude/project-thread-upjye0 checked: it is merged PR #233, no books work.
 - Commands:
   - `python -m app.books.search build`
   - `gh pr create --draft`
@@ -5020,7 +5116,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   MCP servers accessed (this reply): none
   Time: 2026-12-06 10:30 (TZ: Eastern Standard Time)
   ```
-- Summary: Mega + taggers: library app is gone, so vision-lab v0.1.4 (7384984) adds tools/mega_local.py (149 new library videos, 241 local-catalog oshash matches, moments running as runnable 79), keyframes.py (60 videos, 11,825 frames), frame_taggers.py (JoyTag, wd-eva02-large v3, OppaiOracle v1.1, porntech -> ONNX; models on F:\models\hf; 5 GB arena cap on the 3060), frame_eval.py. vw tag-images -SkipDedupe on the keyframes (NudeNet). Results: mean AP 0.41–0.45 per tagger; finish ~0.7 min before end, oral ~6 min, penetration ~40 % in 20–45 min videos. scene catalog A has no markers. Popularity walk done (11,382 pages). shared-tube v0.3.82 (8b44e94): plan doc §12–§13, TODO cards + row arrows. Memory: mega junction, library app removed.
+- Summary: Mega + taggers: library app is gone, so vision-lab v0.1.4 (7384984) adds tools/mega_local.py (149 new library videos, 241 local-catalog oshash matches, moments running as runnable 79), keyframes.py (60 videos, 11,825 frames), frame_taggers.py (JoyTag, wd-eva02-large v3, OppaiOracle v1.1, porntech -> ONNX; models on F:\models\hf; 5 GB arena cap on the 3060), frame_eval.py. vw tag-images -SkipDedupe on the keyframes (NudeNet). Results: mean AP 0.41â€“0.45 per tagger; finish ~0.7 min before end, oral ~6 min, penetration ~40 % in 20â€“45 min videos. scene catalog A has no markers. Popularity walk done (11,382 pages). shared-tube v0.3.82 (8b44e94): plan doc Â§12â€“Â§13, TODO cards + row arrows. Memory: mega junction, library app removed.
 - Git: repo=shared-tube, branch=main, head=8b44e94
 
 </details>
@@ -8974,7 +9070,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   MCP servers accessed (this reply): none
   Time: 2026-08-09 09:44 (TZ: Eastern Standard Time)
   ```
-- Summary: tech-oracle: found and fixed article date-stuck-on-June bug. Root cause: prompts.py rule #10 hardcoded jun2026/jul2026 slug examples, Llama 8B copied them literally every run regardless of now_utc. Fix (PR #4): (1) rewrote prompt rule #10 to derive slug suffix from now_utc + added rule #11 for headline date correctness, (2) updated schemas.py prediction_id example, (3) added _normalize_slug_month() safety net in pipeline.py that runs after synthesis before dedup, rewrites stale month suffixes to current month. Verified with 6 test cases. Also clarified to user: the timer IS on greencloud (not desktop PC) — verified via SSH, systemd timer active and firing every 30min, no tech-oracle task exists in Windows Task Scheduler on desktop.
+- Summary: tech-oracle: found and fixed article date-stuck-on-June bug. Root cause: prompts.py rule #10 hardcoded jun2026/jul2026 slug examples, Llama 8B copied them literally every run regardless of now_utc. Fix (PR #4): (1) rewrote prompt rule #10 to derive slug suffix from now_utc + added rule #11 for headline date correctness, (2) updated schemas.py prediction_id example, (3) added _normalize_slug_month() safety net in pipeline.py that runs after synthesis before dedup, rewrites stale month suffixes to current month. Verified with 6 test cases. Also clarified to user: the timer IS on greencloud (not desktop PC) â€” verified via SSH, systemd timer active and firing every 30min, no tech-oracle task exists in Windows Task Scheduler on desktop.
 - Git: repo=tech-oracle, branch=main, head=5f5e6b4
 
 </details>

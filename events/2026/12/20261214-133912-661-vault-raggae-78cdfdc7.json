@@ -1,0 +1,54 @@
+{
+  "id": "20261214-133912-661-vault-raggae-78cdfdc7",
+  "createdAt": "2026-12-14T18:39:12.6610059Z",
+  "createdAtLocal": "2026-12-14 13:39",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop (Windows 11, local))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae-places  Branch: claude/places-round-1km\r\nTools used (this reply): Bash, PowerShell, Read, Write, gh\r\nMCP servers accessed (this reply): ccd_pr\r\nTime: 2026-12-14 13:39 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop (Windows 11, local)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Write",
+      "gh"
+    ],
+    "mcpServersAccessed": "ccd_pr"
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-raggae-places",
+  "summary": "PR p-potvin/vault-raggae#243 (claude/places-round-1km, v0.67.1, waits for michael): /v1/photos/places mean lat/lon rounded to 2 decimals (~1 km) in app/photos.py and rust/raggae-core/src/photos.rs, docstrings updated; per-photo coordinates unchanged. Tests: new Python and Rust tests, test_photos 11 passed, test_rust_read 9 passed. STATE.md: In flight line and the owed places steps recorded as done. Work done in a sibling clone so the dirty main checkout stayed untouched.",
+  "commands": [
+    "pytest tests/test_photos.py",
+    "cargo test -p raggae-core photos",
+    "pytest tests/test_rust_read.py",
+    "gh pr create"
+  ],
+  "files": [
+    "app/photos.py",
+    "rust/raggae-core/src/photos.rs",
+    "tests/test_photos.py",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "78cdfdc7c09592cc4e72534a23491943f81fc575203ccbdbcc5bd8690b3f92fa",
+  "git": {
+    "repo": "vault-raggae-places",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-raggae-places",
+    "branch": "claude/places-round-1km",
+    "head": "79953b0",
+    "hasChanges": false
+  }
+}

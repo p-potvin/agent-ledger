@@ -1,0 +1,56 @@
+{
+  "id": "20261214-133915-788-vault-photos-d4b9c1cd",
+  "createdAt": "2026-12-14T18:39:15.7885180Z",
+  "createdAtLocal": "2026-12-14 13:39",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-photos",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop (Windows 11, local))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-photos  Branch: claude/places-map\r\nTools used (this reply): Bash, PowerShell, Read, Write, gh\r\nMCP servers accessed (this reply): ccd_pr\r\nTime: 2026-12-14 13:39 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop (Windows 11, local)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Write",
+      "gh"
+    ],
+    "mcpServersAccessed": "ccd_pr"
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-photos",
+  "summary": "PR p-potvin/vault-photos#9 (claude/places-map, 0.5.0, plan phase 3, left for michael to merge): Gateway.places -> /v1/photos/places, SFW-scoped in main.js (sfw=1 in SFW, tested); Places view grouped by country with counts and covers; offline SVG world map from bundled Natural Earth 1:110m outline (52 KB, scripts/build-world.js), equirectangular, sqrt-sized dots merged on a 36px screen grid; place/country filter chips; Info panel shows place name not coordinates; Places hidden when the gateway is down. npm test 14 pass incl. axe; checked on the real F:\\Photos library in SFW (44 places, 9 countries) and NSFW (50, 10). STATE.md and README updated.",
+  "commands": [
+    "npm test",
+    "node scripts/build-world.js",
+    "gh pr create --draft",
+    "gh pr ready 9"
+  ],
+  "files": [
+    "renderer/places.js",
+    "renderer/world-110m.js",
+    "renderer/photos-library.js",
+    "src/gateway.js",
+    "main.js",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "d4b9c1cde83f18ebc6e3cc08a60e55457a146ebd91ac90e9908c43e3ba509b6c",
+  "git": {
+    "repo": "vault-photos",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-photos",
+    "branch": "claude/places-map",
+    "head": "5285acf",
+    "hasChanges": false
+  }
+}

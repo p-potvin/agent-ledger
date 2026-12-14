@@ -1,9 +1,9 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Agent Ledger — VaultWares</title>
+  <title>Agent Ledger â€” VaultWares</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -48,6 +48,81 @@
   <h1>Agent Ledger</h1>
   <p class="meta">Generated from <code>agent-ledger/events</code>. Open a row to see commands, files, and details.</p>
   <details>
+    <summary><strong>2026-12-14 13:39 - vault-photos</strong> <span class="kind">code-change</span> - PR p-potvin/vault-photos#9 (claude/places-map, 0.5.0, plan phase 3, left for michael to merge): Gateway.places -&gt; /v1/photos/places, SFW-scoped in main.js (sfw=1 in SFW, tested)...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Clopeux-Desktop (Windows 11, local)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-photos  Branch: claude/places-map Tools used (this reply): Bash, PowerShell, Read, Write, gh MCP servers accessed (this reply): ccd_pr Time: 2026-12-14 13:39 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR p-potvin/vault-photos#9 (claude/places-map, 0.5.0, plan phase 3, left for michael to merge): Gateway.places -&gt; /v1/photos/places, SFW-scoped in main.js (sfw=1 in SFW, tested); Places view grouped by country with counts and covers; offline SVG world map from bundled Natural Earth 1:110m outline (52 KB, scripts/build-world.js), equirectangular, sqrt-sized dots merged on a 36px screen grid; place/country filter chips; Info panel shows place name not coordinates; Places hidden when the gateway is down. npm test 14 pass incl. axe; checked on the real F:\Photos library in SFW (44 places, 9 countries) and NSFW (50, 10). STATE.md and README updated.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>npm test</code></li>
+        <li><code>node scripts/build-world.js</code></li>
+        <li><code>gh pr create --draft</code></li>
+        <li><code>gh pr ready 9</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>renderer/places.js</code></li>
+        <li><code>renderer/world-110m.js</code></li>
+        <li><code>renderer/photos-library.js</code></li>
+        <li><code>src/gateway.js</code></li>
+        <li><code>main.js</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-photos, branch=claude/places-map, head=5285acf</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-14 13:39 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <span class="kind">code-change</span> - PR p-potvin/vault-raggae#243 (claude/places-round-1km, v0.67.1, waits for michael): /v1/photos/places mean lat/lon rounded to 2 decimals (~1 km) in app/photos.py and rust/raggae...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> code-change</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Clopeux-Desktop (Windows 11, local)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae-places  Branch: claude/places-round-1km Tools used (this reply): Bash, PowerShell, Read, Write, gh MCP servers accessed (this reply): ccd_pr Time: 2026-12-14 13:39 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> PR p-potvin/vault-raggae#243 (claude/places-round-1km, v0.67.1, waits for michael): /v1/photos/places mean lat/lon rounded to 2 decimals (~1 km) in app/photos.py and rust/raggae-core/src/photos.rs, docstrings updated; per-photo coordinates unchanged. Tests: new Python and Rust tests, test_photos 11 passed, test_rust_read 9 passed. STATE.md: In flight line and the owed places steps recorded as done. Work done in a sibling clone so the dirty main checkout stayed untouched.</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>pytest tests/test_photos.py</code></li>
+        <li><code>cargo test -p raggae-core photos</code></li>
+        <li><code>pytest tests/test_rust_read.py</code></li>
+        <li><code>gh pr create</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>app/photos.py</code></li>
+        <li><code>rust/raggae-core/src/photos.rs</code></li>
+        <li><code>tests/test_photos.py</code></li>
+        <li><code>docs/STATE.md</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae-places, branch=claude/places-round-1km, head=79953b0</p>
+    </div>
+  </details>
+  <details>
+    <summary><strong>2026-12-14 13:39 - vault-raggae</strong> <span class="kind">commands</span> - Owed #241 places steps on Clopeux-Desktop: main already up to date (0.67.0); GeoNames files already in G:\Catalogs\geonames (no download); app.places check OK (172,394 towns); r...</summary>
+    <div class="entry-body">
+      <p><strong>Kind:</strong> commands</p>
+      <p><strong>Actor:</strong> claude-code</p>
+      <p><strong>Agent Header:</strong></p>
+      <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Clopeux-Desktop (Windows 11, local)) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: main Tools used (this reply): Bash, PowerShell, Read, Write, gh MCP servers accessed (this reply): ccd_pr Time: 2026-12-14 13:39 (TZ: Eastern Standard Time)</code></pre>
+      <p class="summary"><strong>Summary:</strong> Owed #241 places steps on Clopeux-Desktop: main already up to date (0.67.0); GeoNames files already in G:\Catalogs\geonames (no download); app.places check OK (172,394 towns); raggae-read built and restarted (runnable 31), gateway restarted (runnable 21); app.photos exif --execute (0 new, places already filled). GET /v1/photos/places 200 on 8754 and 8750: 50 places, 10 countries, 562 named, 324 unnamed, 40,399 no position; sfw=1: 44 places, 9 countries, 0 unnamed, 13,428 no position. Note: main checkout holds uncommitted playback rework (Gemini) that the servers already ran since 05:01. vault-photos main pulled (#7, #8).</p>
+      <p><strong>Commands:</strong></p>
+      <ul>
+        <li><code>python -m app.places check</code></li>
+        <li><code>cargo build --release -p raggae-read</code></li>
+        <li><code>scripts\Restart-Read.ps1</code></li>
+        <li><code>scripts\Restart-Gateway.ps1</code></li>
+        <li><code>python -m app.photos exif --execute</code></li>
+      </ul>
+      <p><strong>Files:</strong></p>
+      <ul>
+        <li><code>G:\Catalogs\geonames</code></li>
+      </ul>
+      <p><strong>Git:</strong> repo=vault-raggae, branch=main, head=1a3cdee</p>
+    </div>
+  </details>
+  <details>
     <summary><strong>2026-12-14 05:06 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <span class="kind">code-change</span> - Restored Dec 11 vault-raggae UI/backend changes from stash@{0}, added Build-Anything.ps1 and cascading Rebuild-All.ps1 orchestrator (plus -NoLaunch on Build-Catalog.ps1), ran fu...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
@@ -81,7 +156,7 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-12-14 00:58 - General Tasks (formerly VaultWares SSOT, VaultWares SSOT (20 repos), VaultWares Infrastructure, VaultWares Project File Sync, VaultWares — Post-Refactoring Cleanup &amp; Infrastructure Verification, VaultWares — Project Rename Refactoring (Phase 5), VaultWares — Project Rename Refactoring (Phase 5 PR Workflow), VaultWares — System Verification &amp; Maintenance Complete, vaultwares-themes, vaultwares-adk, vaultwares-realtime, vaultwares-media-processing, deploy-flow-unification)</strong> <span class="kind">code-change</span> - vision-lab: reviewed michael&#39;s keep list, built vocab-437 (+49 labels), added grouped K-fold mode to probes_vocab.py (PR 7), trained #v437-cv5 (63 usable labels), dry-run of the...</summary>
+    <summary><strong>2026-12-14 00:58 - General Tasks (formerly VaultWares SSOT, VaultWares SSOT (20 repos), VaultWares Infrastructure, VaultWares Project File Sync, VaultWares &#226; Post-Refactoring Cleanup &amp; Infrastructure Verification, VaultWares &#226; Project Rename Refactoring (Phase 5), VaultWares &#226; Project Rename Refactoring (Phase 5 PR Workflow), VaultWares &#226; System Verification &amp; Maintenance Complete, vaultwares-themes, vaultwares-adk, vaultwares-realtime, vaultwares-media-processing, deploy-flow-unification)</strong> <span class="kind">code-change</span> - vision-lab: reviewed michael&#39;s keep list, built vocab-437 (+49 labels), added grouped K-fold mode to probes_vocab.py (PR 7), trained #v437-cv5 (63 usable labels), dry-run of the...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> AI Agent</p>
@@ -421,13 +496,13 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-12-12 19:55 - vault-streaming</strong> <span class="kind">code-change,commands,verification</span> - Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid&#39;s cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD⚡] shown as [RD], ...</summary>
+    <summary><strong>2026-12-12 19:55 - vault-streaming</strong> <span class="kind">code-change,commands,verification</span> - Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid&#39;s cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD&#226;š&#161;] shown as [RD]...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change,commands,verification</p>
       <p><strong>Actor:</strong> claude-code</p>
       <p><strong>Agent Header:</strong></p>
       <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Clopeux-Desktop local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: rd-cache-flag-ignored Tools used (this reply): Bash, PowerShell MCP servers accessed (this reply): none Time: 2026-12-12 19:55 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid&#39;s cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD⚡] shown as [RD], strict probe); AllDebrid&#39;s still counts. Tests 19/19. #56 merge blocked by permission check, awaiting user. Restarted VaultStreaming Server runnable (38) from branch rd-cache-flag-ignored (includes #56) with the other session&#39;s uncommitted changes (user-state-sync, checked it loads). Verified through the live server: tt8404614 search -&gt; 131 candidates, AllDebrid ARK01 1080p cached first, every entry has an alt link.</p>
+      <p class="summary"><strong>Summary:</strong> Merged PR #55 (egress proxy, 2.21.2). PR #56 (2.21.3): Real-Debrid&#39;s cached flag ignored (cacheFlagMeaningful in candidates.js, isCometCached in search.js; [RD&#226;š&#161;] shown as [RD], strict probe); AllDebrid&#39;s still counts. Tests 19/19. #56 merge blocked by permission check, awaiting user. Restarted VaultStreaming Server runnable (38) from branch rd-cache-flag-ignored (includes #56) with the other session&#39;s uncommitted changes (user-state-sync, checked it loads). Verified through the live server: tt8404614 search -&gt; 131 candidates, AllDebrid ARK01 1080p cached first, every entry has an alt link.</p>
       <p><strong>Commands:</strong></p>
       <ul>
         <li><code>gh pr merge 55</code></li>
@@ -515,13 +590,13 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-12-12 18:56 - vault-streaming</strong> <span class="kind">code-change</span> - PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet&#39;s &#39;[❌] &lt;service&gt;&#39; entry instead of a hardcoded list (AllDebrid was...</summary>
+    <summary><strong>2026-12-12 18:56 - vault-streaming</strong> <span class="kind">code-change</span> - PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet&#39;s &#39;[&#226;Œ] &lt;service&gt;&#39; entry instead of a hardcoded list (AllDebrid w...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> claude-code</p>
       <p><strong>Agent Header:</strong></p>
       <pre><code>Agent: claude-code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: ask (network: Clopeux-Desktop local) CWD: C:\Users\Administrator\Desktop\Github Repos\vault-streaming  Branch: main Tools used (this reply): Bash, Edit, PowerShell MCP servers accessed (this reply): none Time: 2026-12-12 18:56 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet&#39;s &#39;[❌] &lt;service&gt;&#39; entry instead of a hardcoded list (AllDebrid was hardcoded off; TorBox stays off); each torrent offered by two services keeps the other&#39;s link as alt; rd-flow tries alt after a failed source within the same budget. Tests 18/18. STATE.md: operator ask to renew AllDebrid. Not merged (auto-merge after wait was denied); web server not restarted. Unrelated uncommitted changes from another session left untouched on main.</p>
+      <p class="summary"><strong>Summary:</strong> PR p-potvin/vault-streaming#54 (branch alldebrid-fallback, 2.21.1): lapsed debrid services now read from Comet&#39;s &#39;[&#226;Œ] &lt;service&gt;&#39; entry instead of a hardcoded list (AllDebrid was hardcoded off; TorBox stays off); each torrent offered by two services keeps the other&#39;s link as alt; rd-flow tries alt after a failed source within the same budget. Tests 18/18. STATE.md: operator ask to renew AllDebrid. Not merged (auto-merge after wait was denied); web server not restarted. Unrelated uncommitted changes from another session left untouched on main.</p>
       <p><strong>Commands:</strong></p>
       <ul>
         <li><code>node tests/test_stream_picker.js</code></li>
@@ -562,13 +637,13 @@
     </div>
   </details>
   <details>
-    <summary><strong>2026-12-12 18:09 - vault-raggae (formerly nvidia-rag, NVIDIA RAG, NVIDIA RAG Ingestion, NVIDIA RAG Blueprint)</strong> <span class="kind">code-change</span> - Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS &#167;3/&#167;4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived, ...</summary>
+    <summary><strong>2026-12-12 18:09 - vault-raggae</strong> <span class="kind">code-change</span> - Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS &#194;&#167;3/&#194;&#167;4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived...</summary>
     <div class="entry-body">
       <p><strong>Kind:</strong> code-change</p>
       <p><strong>Actor:</strong> Claude Code</p>
       <p><strong>Agent Header:</strong></p>
       <pre><code>Agent: Claude Code (role: main) Model: claude-opus-5-5 Thinking: low Mode: code Permissions: auto (network: Clopeux-Desktop (local, Windows 11)) CWD: C:\Users\Administrator\Desktop\Github Repos\agent-ledger  Branch: main Tools used (this reply): PowerShell, Edit, Write, gh MCP servers accessed (this reply): none Time: 2026-12-12 18:09 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS &#167;3/&#167;4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived, read-only build, swapped in): book + facets, book_isbn, title/about/pop FTS, authors. Built on the real vw-books.db with the gateway idle: 1,000,000 works, 1,293,397 ISBNs, 365,872 authors, 1.40 GB, 2.8 min. Routes GET /v1/books/search (ISBN/title/author/pop/about routing, filters) and /v1/books/authors/{id}; /top?q= uses the title index. About ranking tuned on real data (5,000-match pool, then x popularity). Tests 6 passing. Worked in a temporary sibling clone because local main holds someone&#39;s uncommitted WIP; clone deleted. Branch claude/project-thread-upjye0 checked: it is merged PR #233, no books work.</p>
+      <p class="summary"><strong>Summary:</strong> Sat, 12 Dec 2026: books search (PLAN-20261209-BOOKS &#194;&#167;3/&#194;&#167;4), draft PR #235 for michael (not merged), v0.64.0. app/books/search.py builds G:\Catalogs\vw-books-search.db (derived, read-only build, swapped in): book + facets, book_isbn, title/about/pop FTS, authors. Built on the real vw-books.db with the gateway idle: 1,000,000 works, 1,293,397 ISBNs, 365,872 authors, 1.40 GB, 2.8 min. Routes GET /v1/books/search (ISBN/title/author/pop/about routing, filters) and /v1/books/authors/{id}; /top?q= uses the title index. About ranking tuned on real data (5,000-match pool, then x popularity). Tests 6 passing. Worked in a temporary sibling clone because local main holds someone&#39;s uncommitted WIP; clone deleted. Branch claude/project-thread-upjye0 checked: it is merged PR #233, no books work.</p>
       <p><strong>Commands:</strong></p>
       <ul>
         <li><code>python -m app.books.search build</code></li>
@@ -3038,7 +3113,7 @@
       <p><strong>Actor:</strong> AI Agent</p>
       <p><strong>Agent Header:</strong></p>
       <pre><code>Agent: AI Agent (role: main) Model: Claude Opus 5.5 Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Clopeux\Desktop\Github Repos\prom-king\shared-tube  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-12-06 10:30 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> Mega + taggers: library app is gone, so vision-lab v0.1.4 (7384984) adds tools/mega_local.py (149 new library videos, 241 local-catalog oshash matches, moments running as runnable 79), keyframes.py (60 videos, 11,825 frames), frame_taggers.py (JoyTag, wd-eva02-large v3, OppaiOracle v1.1, porntech -&gt; ONNX; models on F:\models\hf; 5 GB arena cap on the 3060), frame_eval.py. vw tag-images -SkipDedupe on the keyframes (NudeNet). Results: mean AP 0.41–0.45 per tagger; finish ~0.7 min before end, oral ~6 min, penetration ~40 % in 20–45 min videos. scene catalog A has no markers. Popularity walk done (11,382 pages). shared-tube v0.3.82 (8b44e94): plan doc &#167;12–&#167;13, TODO cards + row arrows. Memory: mega junction, library app removed.</p>
+      <p class="summary"><strong>Summary:</strong> Mega + taggers: library app is gone, so vision-lab v0.1.4 (7384984) adds tools/mega_local.py (149 new library videos, 241 local-catalog oshash matches, moments running as runnable 79), keyframes.py (60 videos, 11,825 frames), frame_taggers.py (JoyTag, wd-eva02-large v3, OppaiOracle v1.1, porntech -&gt; ONNX; models on F:\models\hf; 5 GB arena cap on the 3060), frame_eval.py. vw tag-images -SkipDedupe on the keyframes (NudeNet). Results: mean AP 0.41&#226;€“0.45 per tagger; finish ~0.7 min before end, oral ~6 min, penetration ~40 % in 20&#226;€“45 min videos. scene catalog A has no markers. Popularity walk done (11,382 pages). shared-tube v0.3.82 (8b44e94): plan doc &#194;&#167;12&#226;€“&#194;&#167;13, TODO cards + row arrows. Memory: mega junction, library app removed.</p>
       <p><strong>Git:</strong> repo=shared-tube, branch=main, head=8b44e94</p>
     </div>
   </details>
@@ -5540,7 +5615,7 @@
       <p><strong>Actor:</strong> AI Agent</p>
       <p><strong>Agent Header:</strong></p>
       <pre><code>Agent: AI Agent (role: main) Model: unknown Thinking: unknown Mode: unknown Permissions: unknown (network: unknown) CWD: C:\Users\Clopeux\Desktop\Prom-King\tech-oracle  Branch: main Tools used (this reply): none MCP servers accessed (this reply): none Time: 2026-08-09 09:44 (TZ: Eastern Standard Time)</code></pre>
-      <p class="summary"><strong>Summary:</strong> tech-oracle: found and fixed article date-stuck-on-June bug. Root cause: prompts.py rule #10 hardcoded jun2026/jul2026 slug examples, Llama 8B copied them literally every run regardless of now_utc. Fix (PR #4): (1) rewrote prompt rule #10 to derive slug suffix from now_utc + added rule #11 for headline date correctness, (2) updated schemas.py prediction_id example, (3) added _normalize_slug_month() safety net in pipeline.py that runs after synthesis before dedup, rewrites stale month suffixes to current month. Verified with 6 test cases. Also clarified to user: the timer IS on greencloud (not desktop PC) — verified via SSH, systemd timer active and firing every 30min, no tech-oracle task exists in Windows Task Scheduler on desktop.</p>
+      <p class="summary"><strong>Summary:</strong> tech-oracle: found and fixed article date-stuck-on-June bug. Root cause: prompts.py rule #10 hardcoded jun2026/jul2026 slug examples, Llama 8B copied them literally every run regardless of now_utc. Fix (PR #4): (1) rewrote prompt rule #10 to derive slug suffix from now_utc + added rule #11 for headline date correctness, (2) updated schemas.py prediction_id example, (3) added _normalize_slug_month() safety net in pipeline.py that runs after synthesis before dedup, rewrites stale month suffixes to current month. Verified with 6 test cases. Also clarified to user: the timer IS on greencloud (not desktop PC) &#226;€” verified via SSH, systemd timer active and firing every 30min, no tech-oracle task exists in Windows Task Scheduler on desktop.</p>
       <p><strong>Git:</strong> repo=tech-oracle, branch=main, head=5f5e6b4</p>
     </div>
   </details>
