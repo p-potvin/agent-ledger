@@ -1,0 +1,51 @@
+{
+  "id": "20261215-000129-895-vault-tv-29d35c4e",
+  "createdAt": "2026-12-15T05:01:29.8957451Z",
+  "createdAtLocal": "2026-12-15 00:01",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "verification",
+  "actor": "Claude",
+  "agentHeader": "Agent: Claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv  Branch: main\r\nTools used (this reply): Bash, PowerShell, Claude_Browser\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-15 00:01 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Claude_Browser"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Built v0.14.0 debug APK in streaming mode (env passed from commented .env.local lines, file untouched; bundle checked: no Comet URL or TMDB token). vitest 365/365, tsc clean, Gradle assembleDebug OK. Box at 192.168.200.137 (LAN mDNS) is adb-unauthorized; tailnet living-room-tv offline 49d. Mock test in browser pane with D-pad keys: Home/details/player/search render, but focus bugs: pushed screens (details) leave focus on body; rail->Search lands on .tv-main and arrows are dead; pairing screen same. Mock mode also fetches unsplash, kinocheck. Env fixes: ~/.gradle and ~/.android symlink to missing G:\\Android (real data on E:\\Android); local.properties set to E:/Android/Sdk; pnpm corepack broken. No commits.",
+  "commands": [
+    "node node_modules/vitest/vitest.mjs run",
+    "vite build",
+    "gradlew assembleDebug",
+    "adb connect 192.168.200.137:5555"
+  ],
+  "files": [
+    "android/local.properties",
+    ".claude/launch.json",
+    "android/app/build/outputs/apk/debug/app-debug.apk"
+  ],
+  "planPath": "",
+  "contentHash": "29d35c4ead2da79c14139916f3378acd968b19dad47841bcfd3056f17f97784a",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-tv",
+    "branch": "main",
+    "head": "3e362b0",
+    "hasChanges": true
+  }
+}

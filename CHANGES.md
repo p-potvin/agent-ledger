@@ -3,6 +3,37 @@
 Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scripts/record-agent-change.ps1`.
 
 <details>
+<summary><strong>2026-12-15 00:01 - vault-tv</strong> <code>verification</code> - Built v0.14.0 debug APK in streaming mode (env passed from commented .env.local lines, file untouched; bundle checked: no Comet URL or TMDB token). vitest 365/365, tsc clean, Gr...</summary>
+
+- Kind: verification
+- Actor: Claude
+- Agent Header:
+  ```text
+  Agent: Claude (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop, Windows, local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-tv  Branch: main
+  Tools used (this reply): Bash, PowerShell, Claude_Browser
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 00:01 (TZ: Eastern Standard Time)
+  ```
+- Summary: Built v0.14.0 debug APK in streaming mode (env passed from commented .env.local lines, file untouched; bundle checked: no Comet URL or TMDB token). vitest 365/365, tsc clean, Gradle assembleDebug OK. Box at 192.168.200.137 (LAN mDNS) is adb-unauthorized; tailnet living-room-tv offline 49d. Mock test in browser pane with D-pad keys: Home/details/player/search render, but focus bugs: pushed screens (details) leave focus on body; rail->Search lands on .tv-main and arrows are dead; pairing screen same. Mock mode also fetches unsplash, kinocheck. Env fixes: ~/.gradle and ~/.android symlink to missing G:\Android (real data on E:\Android); local.properties set to E:/Android/Sdk; pnpm corepack broken. No commits.
+- Commands:
+  - `node node_modules/vitest/vitest.mjs run`
+  - `vite build`
+  - `gradlew assembleDebug`
+  - `adb connect 192.168.200.137:5555`
+- Files:
+  - `android/local.properties`
+  - `.claude/launch.json`
+  - `android/app/build/outputs/apk/debug/app-debug.apk`
+- Git: repo=vault-tv, branch=main, head=3e362b0
+
+</details>
+
+<details>
 <summary><strong>2026-12-14 13:39 - vault-photos</strong> <code>code-change</code> - PR p-potvin/vault-photos#9 (claude/places-map, 0.5.0, plan phase 3, left for michael to merge): Gateway.places -&gt; /v1/photos/places, SFW-scoped in main.js (sfw=1 in SFW, tested)...</summary>
 
 - Kind: code-change
@@ -8504,87 +8535,6 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   - `CLAUDE.md`
   - `docs/conventions.md`
 - Git: repo=agent-ledger, branch=main, head=7d3ffb43
-
-</details>
-
-<details>
-<summary><strong>2026-11-29 12:34 - shared-tube</strong> <code>code-change,handoff,verification</code> - Added shared ad/promo element rejection guards to FullVideos and NotFans fetchers, added ad guard tests, added a preview-gaps reconciliation script mode, and hot-applied the fet...</summary>
-
-- Kind: code-change,handoff,verification
-- Actor: Copilot
-- Agent Header:
-  ```text
-  Agent: Copilot (role: main)
-  Model: Copilot
-  Thinking: medium
-  Mode: agent
-  Permissions: autopilot (network: Windows local, OVH Tailscale, fullxxx.video API)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): PowerShell, SSH, Live Prom-King API, Vitest
-  MCP servers accessed (this reply): none
-  Time: 2026-11-29 12:34 (TZ: Eastern Standard Time)
-  ```
-- Summary: Added shared ad/promo element rejection guards to FullVideos and NotFans fetchers, added ad guard tests, added a preview-gaps reconciliation script mode, and hot-applied the fetcher guards to OVH. Disabled the two existing ad records. Reconciled 986 November external-preview candidates on OVH: 951 swapped to cache, 33 jobs queued, 35 missing clips, 33 queued, no errors. Preview worker remains active with 48 pending/5 processing. Verified 162 production tests on OVH; 22 test files passed.
-- Commands:
-  - `ssh ubuntu@100.67.25.118 preview reconciliation`
-  - `pnpm --filter @promking/shared-tube test`
-  - `POST /api/promking/videos/batch/disable`
-- Files:
-  - `shared/src/fetcher/sources/_filters.ts`
-  - `shared/src/fetcher/sources/fullvideos.ts`
-  - `shared/src/fetcher/sources/notfans.ts`
-  - `shared/src/fetcher/fetcher.test.ts`
-  - `scripts/backfill-reconcile-previews.ts`
-- Git: repo=shared-tube, branch=main, head=0a67f7a
-
-</details>
-
-<details>
-<summary><strong>2026-11-29 12:19 - shared-tube</strong> <code>handoff</code> - Audited November 2026 catalog videos through the live Prom-King API and identified 1,027 preview gaps: 1,025 source/external previews not generated locally and 2 without any pre...</summary>
-
-- Kind: handoff
-- Actor: Copilot
-- Agent Header:
-  ```text
-  Agent: Copilot (role: main)
-  Model: Copilot
-  Thinking: medium
-  Mode: chat
-  Permissions: autopilot (network: Windows local + fullxxx.video HTTPS API)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): PowerShell, Live Prom-King API, publish_chat_update
-  MCP servers accessed (this reply): none
-  Time: 2026-11-29 12:19 (TZ: Eastern Standard Time)
-  ```
-- Summary: Audited November 2026 catalog videos through the live Prom-King API and identified 1,027 preview gaps: 1,025 source/external previews not generated locally and 2 without any preview. Exported the complete CSV report to the session artifact.
-- Commands:
-  - `Invoke-RestMethod live /api/promking/videos for November catalog pagination`
-  - `Export-Csv november-preview-gaps.csv`
-- Files:
-  - `C:\Users\Administrator\.copilot\session-state\7fbe1e1b-eb5f-4a59-afed-a0fe2f0bde4a\files\november-preview-gaps.csv`
-- Git: repo=shared-tube, branch=main, head=0a67f7a
-
-</details>
-
-<details>
-<summary><strong>2026-11-29 12:04 - vault-streaming</strong> <code>code-change</code> - Front Page runnable failures: wrapper ran node under ErrorActionPreference Stop with 2&gt;&amp;1 (first stderr warning = terminating error, exit 1) + 6 s gateway timeouts/breaker under...</summary>
-
-- Kind: code-change
-- Actor: claude-code
-- Agent Header:
-  ```text
-  Agent: claude-code (role: main)
-  Model: claude-opus-5-5
-  Thinking: low
-  Mode: code
-  Permissions: autopilot (network: Windows 11 local (Clopeux-Desktop))
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-29 12:04 (TZ: Eastern Standard Time)
-  ```
-- Summary: Front Page runnable failures: wrapper ran node under ErrorActionPreference Stop with 2>&1 (first stderr warning = terminating error, exit 1) + 6 s gateway timeouts/breaker under Media Sync + Scenes Sync load. Fix branch fix/front-page-gateway-timeouts: Continue + exit code, 120 s non-tripping timeouts, write retries, 6-way parallel xref lookups. Live: run 99 21/21 lists 1436 s, run 102 21/21 551 s, both exit 0 under load. Also: vault-qbit registered as runnable 68 (port 8092, login, depends on gateway) + PR vault-qbit#3 (start script) and #4 (catalog connect, test, themes; embed loop left out); vaultwares-docs#40 operations/runnables page + automation policy; vault-music#13 import-downloads script; Music Drop runnable re-indexed G:\music (ok).
-- Git: repo=vault-music, branch=main, head=34accc3
 
 </details>
 
