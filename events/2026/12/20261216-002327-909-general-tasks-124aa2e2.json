@@ -1,0 +1,57 @@
+{
+  "id": "20261216-002327-909-general-tasks-124aa2e2",
+  "createdAt": "2026-12-16T05:23:27.9090291Z",
+  "createdAtLocal": "2026-12-16 00:23",
+  "timezone": "Eastern Standard Time",
+  "project": "General Tasks",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Windows local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts  Branch: main\r\nTools used (this reply): Bash, PowerShell, Read, Write, Claude_Browser\r\nMCP servers accessed (this reply): Claude_Browser\r\nTime: 2026-12-16 00:23 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Windows local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Write",
+      "Claude_Browser"
+    ],
+    "mcpServersAccessed": "Claude_Browser"
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts",
+  "summary": "December THOUGHTS items, one PR per repo: vault-photos#11 (map dots show photo counts, 0.6.1); vault-raggae#245 (Desktop out of media watch/exclude_paths, built from origin/main via temp index, local dirty tree untouched, 0.67.2); vault-explorer#80 (clip dialogs readable on dark shell, MP4 default + remembered format/quality, Exported Clips folder setting D:\\VaultExplorer-Clips, Rename in player menu, context-menu virtual-folder add caches items, per-file actions refresh only their cards; built in a temp sibling clone, deleted; 3 e2e tests fail identically on main); vault-runnables#15 (ECONNRESET: GET retry + runner keepAliveTimeout 65s; Recent tab filter/sort/row menu; dist rebuilt from main; RAM analysis: taste build plateaus 5.2GB, music drop single spike); ColONEL-KFC#22 (watcher skips identities already in gallery, skip_tagged, error tail; real failure was access violation, not path space). vault-music delete 500 already fixed in 1.37.0. Pending user decision: vault-streaming proxies/IPs, tube email system. THOUGHTS.md annotated.",
+  "commands": [
+    "gh pr create",
+    "npm test",
+    "pytest tests/test_exemplar_zip_watcher.py",
+    "git commit-tree (vault-raggae)"
+  ],
+  "files": [
+    "C:\\Users\\Administrator\\Desktop\\Github Repos\\THOUGHTS.md",
+    "vault-photos/renderer/places.js",
+    "vault-raggae/config/media-records.yaml",
+    "vault-explorer/js/player/clip.js",
+    "vault-runnables/ui/src/pages/Recent.tsx",
+    "vault-runnables/app/src/net.ts",
+    "ColONEL-KFC/face_organizer/exemplar_zip_watcher.py"
+  ],
+  "planPath": "",
+  "contentHash": "124aa2e2c9796cfc608c93ba034004a5a62a7ea69b4067459660ce18ba90b58a",
+  "git": {
+    "repo": "thoughts",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/thoughts",
+    "branch": "main",
+    "head": "d1f6693",
+    "hasChanges": false
+  }
+}

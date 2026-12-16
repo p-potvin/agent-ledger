@@ -1,0 +1,51 @@
+{
+  "id": "20261216-000618-504-panopticam-c65df68f",
+  "createdAt": "2026-12-16T05:06:18.5046131Z",
+  "createdAtLocal": "2026-12-16 00:06",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell, Write, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-16 00:06 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "v0.78.6: whisper language ID moved to a shared crispasr server on the RTX 2060. New runnable 93 'Shared Whisper LID' (server, port 8797, login trigger, created via runner API, operator OK) runs vision/Start-WhisperLid.ps1 -> E:\\builds\\CrispASR-lid side build with E:\\models\\whisper-ggml\\ggml-small-q8_0.bin. New vision/lid_server.py (LidServer: asks POST /v1/audio/language, falls back to local OnDemand CPU whisper, retries after 60 s) + test_lid_server.py; worker wires it (PANOPTICAM_LID_URL, empty = off). Verified: 'lid: ... answering' in vision.log, no fallback, CPU whisper never loaded; worker 539 MB private; server ws 431 MB / commit 2.5 GB / ~1.1 GB VRAM. Docs STATE + HANDOFF.",
+  "commands": [
+    "POST /api/runnables (id 93)",
+    "Restart-VisionWorker.ps1"
+  ],
+  "files": [
+    "vision/lid_server.py",
+    "vision/Start-WhisperLid.ps1",
+    "vision/worker.py",
+    "vision/test_lid_server.py"
+  ],
+  "planPath": "",
+  "contentHash": "c65df68f223ea47a57275da17b33f8e6c5a63743a46659c344b88f228e933120",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "0b49da0",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "20261215-231127-729-panopticam-a1629a9f",
+  "createdAt": "2026-12-16T04:11:27.7297627Z",
+  "createdAtLocal": "2026-12-15 23:11",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-15 23:11 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "v0.78.5: the 4 GB was ingest helpers (tag_host 3.0 + gallery_host 2.6 GB, each torch+CUDA ~1.4 GB before models) plus memguard stop/restart churn at 50/58 GB PC commit. gallery_host now takes the tag op (TaggerEngine in KFC venv); PANOPTICAM_TAG_HOSTS default 0 and vision.env changed 2->0 (backup vision.env.bak-20261215); memguard holds helpers 10 min after a commit stop. Verified live: tagger on cuda in gallery host, hold logged. crispasr side build at E:\\builds\\CrispASR-lid (not in git): LID result gains top-3 langs + no_speech prob, new POST /v1/audio/language, CUDA arch 75;86, built with MSVC 14.50 (VS update to 14.52 crashes cudafe++ in CUDA 13.3; main build's cache points at removed 14.51). Untested: needs a ggml whisper model download (crispasr cache on D: is empty).",
+  "commands": [
+    "Restart-VisionWorker.ps1",
+    "cmake --build build --target crispasr-cli"
+  ],
+  "files": [
+    "vision/gallery_host.py",
+    "vision/ingest.py",
+    "vision/memguard.py",
+    "E:\\builds\\CrispASR-lid\\src\\crispasr_lid.cpp",
+    "E:\\builds\\CrispASR-lid\\examples\\cli\\crispasr_server.cpp"
+  ],
+  "planPath": "",
+  "contentHash": "a1629a9f4b615792986a351c19ac36d2bb048203cab055768b46f1d6ff851ddc",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "fcc9897",
+    "hasChanges": false
+  }
+}

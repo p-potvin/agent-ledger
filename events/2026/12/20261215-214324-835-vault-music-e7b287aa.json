@@ -1,0 +1,49 @@
+{
+  "id": "20261215-214324-835-vault-music-e7b287aa",
+  "createdAt": "2026-12-16T02:43:24.8356498Z",
+  "createdAtLocal": "2026-12-15 21:43",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-music",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: high\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music  Branch: main\r\nTools used (this reply): PowerShell, Edit, Claude_Browser\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-15 21:43 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "high",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "PowerShell",
+      "Edit",
+      "Claude_Browser"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-music",
+  "summary": "vault-music 1.38.0 (667a021): Clean up torrents folders part (.downloads/.staging/.torrents/.finished), runnable 92 Download Folders Clean-up 05:30/17:30. vault-music 1.39.0 / desktop 0.29.0: taste rows render release/album/playlist squares mixed, playlists open as song lists with Save as Playlist; Single songs carousel and isSingle removed. vault-raggae 0.68.0 on branch claude/taste-albums-playlists (PR #244, sibling clone vault-raggae-taste): albums and 30-song playlists, taste_items kept forever with reuse by score and path recheck, popularity/recency weights, rotating yearly recaps, 40 album + 100 track request caps. Tests: vault-music 40/40, raggae taste tests 39 passed.",
+  "commands": [
+    "npm test",
+    "gh pr create"
+  ],
+  "files": [
+    "desktop/renderer/js/views.js",
+    "src/services/torrent-cleanup.js",
+    "app/music/sections.py"
+  ],
+  "planPath": "vault-raggae docs/PLAN-20261215-ALBUMS-AND-PLAYLISTS.md",
+  "contentHash": "e7b287aa43e44bcc6db411f0833d9c29dd0221d2e2c62c68baf411c059ec3ec9",
+  "git": {
+    "repo": "vault-music",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-music",
+    "branch": "main",
+    "head": "7affb00",
+    "hasChanges": true
+  }
+}

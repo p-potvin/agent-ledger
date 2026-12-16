@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261215-192921-702-panopticam-2786f516",
+    "createdAt":  "2026-12-16T00:29:21.7026665Z",
+    "createdAtLocal":  "2026-12-15 19:29",
+    "timezone":  "Eastern Standard Time",
+    "project":  "panopticam",
+    "kind":  "code-change",
+    "actor":  "docs/STATE.md",
+    "agentHeader":  "Agent: docs/STATE.md (role: main)\r\nModel: claude-opus-5-5\r\nThinking: docs/HANDOFF.md\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-15 19:29 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "docs/HANDOFF.md",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+    "summary":  "Found the PC worker\u0027s extra ~2 GB: toy_detector_bridge imported face_organizer.toy_detector, whose package __init__ imports torch (CUDA): 4.3 GB DLLs, ~1.5 GB commit. Now loads the file by path; worker 1.25 GB steady (was 2.5-3.1). torch_watch logs future torch imports. Restart-VisionWorker defaults to runnable id 4. Measured whisper LID on the 2060 via ORT: slower (1.66 s) and 2.2 GB commit, not done; crispasr route needs top-3 + no-speech in its server. v0.78.4 pushed, worker restarted. Left E:\\panopticam-memtest (650 MB test copy) for the operator to delete.",
+    "commands":  [
+                     "vision/worker.py"
+                 ],
+    "files":  [
+                  "vision/toy_detector_bridge.py"
+              ],
+    "planPath":  "vision/Restart-VisionWorker.ps1",
+    "contentHash":  "2786f51664ca231658f582d284dca9400a603e9eac777167e0204240c31d423a",
+    "git":  {
+                "repo":  "panopticam",
+                "root":  "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+                "branch":  "main",
+                "head":  "f5146a6",
+                "hasChanges":  false
+            }
+}

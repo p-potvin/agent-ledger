@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261216-003253-072-vault-streaming-92d9e998",
+    "createdAt":  "2026-12-16T05:32:53.0720305Z",
+    "createdAtLocal":  "2026-12-16 00:32",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "commands",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-16 00:32 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts",
+    "summary":  "OVH /opt/vw-comet/.env.comet: PROXY_DEBRID_STREAM True -\u003e False (backup .env.comet.bak-20261216-053156, revert comment in file); comet recreated, healthy, env confirmed False. Streams now go debrid CDN -\u003e PC directly. Not verified: a real play.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "92d9e99879bd7370c98978b4cb401d68a0636a9e0d6964ddf5f3cc13c9b522b6",
+    "git":  {
+                "repo":  "thoughts",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/thoughts",
+                "branch":  "main",
+                "head":  "d1f6693",
+                "hasChanges":  false
+            }
+}

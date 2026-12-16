@@ -1,0 +1,43 @@
+{
+  "id": "20261215-231727-134-panopticam-bf746924",
+  "createdAt": "2026-12-16T04:17:27.1349007Z",
+  "createdAtLocal": "2026-12-15 23:17",
+  "timezone": "Eastern Standard Time",
+  "project": "panopticam",
+  "kind": "verification",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Clopeux-Desktop local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-15 23:17 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Clopeux-Desktop local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\panopticam",
+  "summary": "Downloaded ggml-small-q8_0.bin (264 MB, HF ggerganov/whisper.cpp, operator OK) to E:\\models\\whisper-ggml. Ran the crispasr side build (E:\\builds\\CrispASR-lid) as a server on the RTX 2060, port 8797: POST /v1/audio/language matches Panopticam's ONNX whisper-small LID on 8 clips (same top language, no-speech within 0.04), 0.12-0.55 s a clip vs 1.2 s CPU. Server: working set 431 MB, private commit 2.5 GB, ~1.1 GB VRAM (main + LID contexts). Test server stopped. Notes in E:\\builds\\CrispASR-lid\\SIDE-BUILD.md. Worker not wired to it yet; needs operator decision (runnable for the server).",
+  "commands": [],
+  "files": [
+    "E:\\builds\\CrispASR-lid\\SIDE-BUILD.md"
+  ],
+  "planPath": "",
+  "contentHash": "bf746924289e4830c167fbe5f893eda66136f8fec63dbfa0f1d85028be684f3e",
+  "git": {
+    "repo": "panopticam",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/panopticam",
+    "branch": "main",
+    "head": "fcc9897",
+    "hasChanges": false
+  }
+}

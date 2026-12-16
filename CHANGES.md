@@ -3,6 +3,1071 @@
 Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scripts/record-agent-change.ps1`.
 
 <details>
+<summary><strong>2026-12-16 01:10 - automation-suite</strong> <code>commands</code> - Committed and pushed automation-suite v0.1.0 operational UI (Patchright + Camoufox, light VaultNoir theme, local PrivadoVPN fleet) to origin/main</summary>
+
+- Kind: commands
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 01:10 (TZ: Eastern Standard Time)
+  ```
+- Summary: Committed and pushed automation-suite v0.1.0 operational UI (Patchright + Camoufox, light VaultNoir theme, local PrivadoVPN fleet) to origin/main
+- Git: repo=automation-suite, branch=main, head=95f1927
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:57 - automation-suite</strong> <code>verification</code> - Orchestrated Teamwork multi-agent build and verified modular Patchright + Camoufox operational UI in automation-suite (light-flipped VaultNoir theme, local PrivadoVPN Docker fle...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:57 (TZ: Eastern Standard Time)
+  ```
+- Summary: Orchestrated Teamwork multi-agent build and verified modular Patchright + Camoufox operational UI in automation-suite (light-flipped VaultNoir theme, local PrivadoVPN Docker fleet integration, CDP/WS & capture, scripts/codegen, profiles/cookies, KPI metrics, tailnet-only port gating; run_ui.py --check healthy, 74/74 pytest passing, uncommitted on main)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:56 - automation-suite</strong> <code>verification</code> - Sentinel verified teamwork_orchestrator Gate 1/Gate 2 completion for automation-suite operational UI &amp; backend</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus 4.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:56 (TZ: Eastern Standard Time)
+  ```
+- Summary: Sentinel verified teamwork_orchestrator Gate 1/Gate 2 completion for automation-suite operational UI & backend
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:55 - automation-suite</strong> <code>verification</code> - Orchestrated full SWE team build &amp; Gate 1/Gate 2 verification of automation-suite operational UI and backend (Patchright + Camoufox + local PrivadoVPN Docker fleet + light-flipp...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus 4.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:55 (TZ: Eastern Standard Time)
+  ```
+- Summary: Orchestrated full SWE team build & Gate 1/Gate 2 verification of automation-suite operational UI and backend (Patchright + Camoufox + local PrivadoVPN Docker fleet + light-flipped VaultNoir theme); 74/74 pytest passing, 0 commits on main.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:55 - automation-suite</strong> <code>verification</code> - Gate 2 final M3 fix empirical probe PASS (6/6 checks: _is_port_free + 3x Camoufox WS teardown)</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.6 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:55 (TZ: Eastern Standard Time)
+  ```
+- Summary: Gate 2 final M3 fix empirical probe PASS (6/6 checks: _is_port_free + 3x Camoufox WS teardown)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:54 - automation-suite</strong> <code>verification</code> - Final Gate 1 Canonical Verification PASS on automation-suite: compileall (0), run_ui --check (0 / 0.0.0.0 exit 2), pytest tests/ (74/74 passed), psutil 0 orphaned launch-server ...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:54 (TZ: Eastern Standard Time)
+  ```
+- Summary: Final Gate 1 Canonical Verification PASS on automation-suite: compileall (0), run_ui --check (0 / 0.0.0.0 exit 2), pytest tests/ (74/74 passed), psutil 0 orphaned launch-server node.exe, legacy imports OK, junctions/hygiene/git clean; updated GATE_RESULT.md.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:52 - automation-suite</strong> <code>code-change</code> - Fixed Windows launch-server process tree reaping and SO_EXCLUSIVEADDRUSE port probing in browser_camoufox.py and browser_patchright.py; verified 8/8 pytest tests pass with 0 orp...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.1 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:52 (TZ: Eastern Standard Time)
+  ```
+- Summary: Fixed Windows launch-server process tree reaping and SO_EXCLUSIVEADDRUSE port probing in browser_camoufox.py and browser_patchright.py; verified 8/8 pytest tests pass with 0 orphaned node.exe processes.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:50 - automation-suite</strong> <code>verification</code> - Final Gate 1 run surfaced 1 failure (73/74 passed) in test_camoufox_headless_direct_ws_and_headful_capture caused by orphaned node.exe processes from browser_camoufox.py:_termin...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:50 (TZ: Eastern Standard Time)
+  ```
+- Summary: Final Gate 1 run surfaced 1 failure (73/74 passed) in test_camoufox_headless_direct_ws_and_headful_capture caused by orphaned node.exe processes from browser_camoufox.py:_terminate_process and Windows SO_REUSEADDR false-positive in browser_patchright.py:_is_port_free; updated GATE_RESULT.md.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:50 - automation-suite</strong> <code>verification</code> - Gate 2 post-fix re-verification PASS (24/24 empirical probes + 74/74 pytest)</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.6 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:50 (TZ: Eastern Standard Time)
+  ```
+- Summary: Gate 2 post-fix re-verification PASS (24/24 empirical probes + 74/74 pytest)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:48 - automation-suite</strong> <code>verification</code> - Added permanent Gate 2 regression tests across test_browsers_and_capture.py, test_profiles_cookies_scripts.py, test_metrics_and_api.py, and test_ui_playwright.py; full suite 74/...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:48 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added permanent Gate 2 regression tests across test_browsers_and_capture.py, test_profiles_cookies_scripts.py, test_metrics_and_api.py, and test_ui_playwright.py; full suite 74/74 passed in 69.33s.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:43 - automation-suite</strong> <code>code-change</code> - Applied Gate 2 Shard 1 surgical repairs to app/services/session_manager.py (probe missing egress_ip, wire on_rotation_applied idempotently, implement _on_recycle_context) and ve...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.1 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:43 (TZ: Eastern Standard Time)
+  ```
+- Summary: Applied Gate 2 Shard 1 surgical repairs to app/services/session_manager.py (probe missing egress_ip, wire on_rotation_applied idempotently, implement _on_recycle_context) and verified with pytest & compileall.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:43 - automation-suite</strong> <code>code-change</code> - Applied Gate 2 fixes to app/api/config_routes.py (preset bind-host validation and secret stripping) and verified app/server.py lifespan</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude 4.6 Sonnet
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:43 (TZ: Eastern Standard Time)
+  ```
+- Summary: Applied Gate 2 fixes to app/api/config_routes.py (preset bind-host validation and secret stripping) and verified app/server.py lifespan
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:42 - automation-suite</strong> <code>code-change</code> - Applied all 4 Gate 2 fixes across M4 (script_service, cookie_service, codegen_service, profile_service, profile_routes) and verified with pytest.</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:42 (TZ: Eastern Standard Time)
+  ```
+- Summary: Applied all 4 Gate 2 fixes across M4 (script_service, cookie_service, codegen_service, profile_service, profile_routes) and verified with pytest.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:42 - automation-suite</strong> <code>code-change</code> - Fixed 3 Gate 2 Shard 1 defects in RotationEngine (on-demand egress_ip probing/fallback, recycle_context close_active_tunnels, and on_rotation_applied callback)</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus 4.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:42 (TZ: Eastern Standard Time)
+  ```
+- Summary: Fixed 3 Gate 2 Shard 1 defects in RotationEngine (on-demand egress_ip probing/fallback, recycle_context close_active_tunnels, and on_rotation_applied callback)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:41 - automation-suite</strong> <code>code-change</code> - Gate 2 M1 repair: added Pydantic field_validators for bind_host/cdp_bind_host in app/models.py and fixed keep_existing=True secret preservation in app/config.py.</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:41 (TZ: Eastern Standard Time)
+  ```
+- Summary: Gate 2 M1 repair: added Pydantic field_validators for bind_host/cdp_bind_host in app/models.py and fixed keep_existing=True secret preservation in app/config.py.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:40 - automation-suite</strong> <code>verification</code> - Gate 2 empirical challenge probes on automation-suite (security/port-gating, ProxyRouter stress, Patchright/Camoufox capture, API/UI edges)</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.6 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:40 (TZ: Eastern Standard Time)
+  ```
+- Summary: Gate 2 empirical challenge probes on automation-suite (security/port-gating, ProxyRouter stress, Patchright/Camoufox capture, API/UI edges)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:37 - automation-suite</strong> <code>verification</code> - Completed Gate 1 canonical verification on automation-suite: compileall (0), run_ui --check (0 / 0.0.0.0 rejected exit 2), pytest tests/ (72/72 passed), legacy imports OK, junct...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:37 (TZ: Eastern Standard Time)
+  ```
+- Summary: Completed Gate 1 canonical verification on automation-suite: compileall (0), run_ui --check (0 / 0.0.0.0 rejected exit 2), pytest tests/ (72/72 passed), legacy imports OK, junctions verified on E:, hygiene/git clean; wrote GATE_RESULT.md.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:33 - automation-suite</strong> <code>verification</code> - Added Stage 2 Part 6 Playwright GUI verification tests (tests/test_ui_playwright.py) covering all 6 VaultNoir light-theme SPA views, G+key shortcuts, interactive CRUD, 4 canvas ...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:33 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added Stage 2 Part 6 Playwright GUI verification tests (tests/test_ui_playwright.py) covering all 6 VaultNoir light-theme SPA views, G+key shortcuts, interactive CRUD, 4 canvas charts, and 127.0.0.1 binding; 2/2 passed in 9.21s.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:32 - vault-streaming</strong> <code>commands</code> - OVH /opt/vw-comet/.env.comet: PROXY_DEBRID_STREAM True -&gt; False (backup .env.comet.bak-20261216-053156, revert comment in file); comet recreated, healthy, env confirmed False. S...</summary>
+
+- Kind: commands
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\thoughts  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:32 (TZ: Eastern Standard Time)
+  ```
+- Summary: OVH /opt/vw-comet/.env.comet: PROXY_DEBRID_STREAM True -> False (backup .env.comet.bak-20261216-053156, revert comment in file); comet recreated, healthy, env confirmed False. Streams now go debrid CDN -> PC directly. Not verified: a real play.
+- Git: repo=thoughts, branch=main, head=d1f6693
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:31 - vault-streaming</strong> <code>plan</code> - THOUGHTS 15-Dec vault-streaming tunnels: app debridProxyEnable already false; real tunnel is Comet PROXY_DEBRID_STREAM=True on OVH (/opt/vw-comet/.env.comet). User chose: turn i...</summary>
+
+- Kind: plan
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: claude-opus-5-5
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos  Branch: n/a
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:31 (TZ: Eastern Standard Time)
+  ```
+- Summary: THOUGHTS 15-Dec vault-streaming tunnels: app debridProxyEnable already false; real tunnel is Comet PROXY_DEBRID_STREAM=True on OVH (/opt/vw-comet/.env.comet). User chose: turn it off, keep for revert. Change to False + comet restart prepared (backup .env.comet first); awaiting the user's approval of the blocked SSH call. THOUGHTS.md annotated.
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:27 - automation-suite</strong> <code>verification</code> - Added Stage 2 Part 5 tests (tests/test_metrics_and_api.py) for M5 MetricsService, WsHub/WS, config_routes, server lifespan, and run_ui --check CLI; 7/7 passed in 3.33s.</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:27 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added Stage 2 Part 5 tests (tests/test_metrics_and_api.py) for M5 MetricsService, WsHub/WS, config_routes, server lifespan, and run_ui --check CLI; 7/7 passed in 3.33s.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:26 - automation-suite</strong> <code>code-change</code> - Implemented Milestone M5 for automation-suite (WsHub, MetricsService, config/metrics API routes, FastAPI server lifespan, CLI entrypoints)</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude 4.6 Sonnet
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:26 (TZ: Eastern Standard Time)
+  ```
+- Summary: Implemented Milestone M5 for automation-suite (WsHub, MetricsService, config/metrics API routes, FastAPI server lifespan, CLI entrypoints)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:25 - automation-suite</strong> <code>verification</code> - Added Stage 2 Part 4 tests (tests/test_browsers_and_capture.py) verifying real Patchright &amp; Camoufox headless/headful/CDP/WS launches, capture collector, and SessionManager; 6/6...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:25 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added Stage 2 Part 4 tests (tests/test_browsers_and_capture.py) verifying real Patchright & Camoufox headless/headful/CDP/WS launches, capture collector, and SessionManager; 6/6 passed in 27.94s.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:23 - General Tasks (formerly VaultWares SSOT, VaultWares SSOT (20 repos), VaultWares Infrastructure, VaultWares Project File Sync, VaultWares &#226; Post-Refactoring Cleanup &amp; Infrastructure Verification, VaultWares &#226; Project Rename Refactoring (Phase 5), VaultWares &#226; Project Rename Refactoring (Phase 5 PR Workflow), VaultWares &#226; System Verification &amp; Maintenance Complete, vaultwares-themes, vaultwares-adk, vaultwares-realtime, vaultwares-media-processing, deploy-flow-unification)</strong> <code>code-change</code> - December THOUGHTS items, one PR per repo: vault-photos#11 (map dots show photo counts, 0.6.1); vault-raggae#245 (Desktop out of media watch/exclude_paths, built from origin/main...</summary>
+
+- Kind: code-change
+- Actor: Claude Code
+- Agent Header:
+  ```text
+  Agent: Claude Code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Windows local (Clopeux-Desktop))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\thoughts  Branch: main
+  Tools used (this reply): Bash, PowerShell, Read, Write, Claude_Browser
+  MCP servers accessed (this reply): Claude_Browser
+  Time: 2026-12-16 00:23 (TZ: Eastern Standard Time)
+  ```
+- Summary: December THOUGHTS items, one PR per repo: vault-photos#11 (map dots show photo counts, 0.6.1); vault-raggae#245 (Desktop out of media watch/exclude_paths, built from origin/main via temp index, local dirty tree untouched, 0.67.2); vault-explorer#80 (clip dialogs readable on dark shell, MP4 default + remembered format/quality, Exported Clips folder setting D:\VaultExplorer-Clips, Rename in player menu, context-menu virtual-folder add caches items, per-file actions refresh only their cards; built in a temp sibling clone, deleted; 3 e2e tests fail identically on main); vault-runnables#15 (ECONNRESET: GET retry + runner keepAliveTimeout 65s; Recent tab filter/sort/row menu; dist rebuilt from main; RAM analysis: taste build plateaus 5.2GB, music drop single spike); ColONEL-KFC#22 (watcher skips identities already in gallery, skip_tagged, error tail; real failure was access violation, not path space). vault-music delete 500 already fixed in 1.37.0. Pending user decision: vault-streaming proxies/IPs, tube email system. THOUGHTS.md annotated.
+- Commands:
+  - `gh pr create`
+  - `npm test`
+  - `pytest tests/test_exemplar_zip_watcher.py`
+  - `git commit-tree (vault-raggae)`
+- Files:
+  - `C:\Users\Administrator\Desktop\Github Repos\THOUGHTS.md`
+  - `vault-photos/renderer/places.js`
+  - `vault-raggae/config/media-records.yaml`
+  - `vault-explorer/js/player/clip.js`
+  - `vault-runnables/ui/src/pages/Recent.tsx`
+  - `vault-runnables/app/src/net.ts`
+  - `ColONEL-KFC/face_organizer/exemplar_zip_watcher.py`
+- Git: repo=thoughts, branch=main, head=d1f6693
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:23 - automation-suite</strong> <code>code-change</code> - Implemented Milestone M3 (browser_patchright.py, browser_camoufox.py, capture_collector.py, session_manager.py, session_routes.py) and verified real Patchright/Camoufox headless...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.1 Pro
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:23 (TZ: Eastern Standard Time)
+  ```
+- Summary: Implemented Milestone M3 (browser_patchright.py, browser_camoufox.py, capture_collector.py, session_manager.py, session_routes.py) and verified real Patchright/Camoufox headless/headful launches, capture, and FastAPI session routes.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:10 - automation-suite</strong> <code>verification</code> - Added Stage 2 Part 3 tests (tests/test_vpn_and_proxy_router.py) for M2 catalog/fleet/ProxyRouter/RotationEngine and verified firefox_profile.py fix; 57/57 passed.</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:10 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added Stage 2 Part 3 tests (tests/test_vpn_and_proxy_router.py) for M2 catalog/fleet/ProxyRouter/RotationEngine and verified firefox_profile.py fix; 57/57 passed.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:09 - automation-suite</strong> <code>code-change</code> - Fixed falsy dict bug in firefox_profile.py parse_profiles_ini (if current is not None / if current is None).</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:09 (TZ: Eastern Standard Time)
+  ```
+- Summary: Fixed falsy dict bug in firefox_profile.py parse_profiles_ini (if current is not None / if current is None).
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:08 - automation-suite</strong> <code>verification</code> - Added Stage 2 Part 2 tests (tests/test_profiles_cookies_scripts.py) for M4 profiles/cookies/scripts/codegen; 50 passed, 1 failed due to bug in firefox_profile.py:parse_profiles_...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:08 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added Stage 2 Part 2 tests (tests/test_profiles_cookies_scripts.py) for M4 profiles/cookies/scripts/codegen; 50 passed, 1 failed due to bug in firefox_profile.py:parse_profiles_ini (if current: on empty dict).
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:07 - automation-suite</strong> <code>code-change</code> - Implemented M2 PrivadoVPN Fleet, Catalog, ProxyRouter, RotationEngine, and /api/vpn routes in automation-suite</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus 4.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:07 (TZ: Eastern Standard Time)
+  ```
+- Summary: Implemented M2 PrivadoVPN Fleet, Catalog, ProxyRouter, RotationEngine, and /api/vpn routes in automation-suite
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:07 - automation-suite</strong> <code>code-change</code> - Implemented Milestone M4 (profile_service, cookie_service, script_service, codegen_service, profile_routes, script_routes, scripts/.gitkeep) in automation-suite.</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:07 (TZ: Eastern Standard Time)
+  ```
+- Summary: Implemented Milestone M4 (profile_service, cookie_service, script_service, codegen_service, profile_routes, script_routes, scripts/.gitkeep) in automation-suite.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:06 - panopticam</strong> <code>code-change</code> - v0.78.6: whisper language ID moved to a shared crispasr server on the RTX 2060. New runnable 93 &#39;Shared Whisper LID&#39; (server, port 8797, login trigger, created via runner API, o...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: Clopeux-Desktop local)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\panopticam  Branch: main
+  Tools used (this reply): Bash, PowerShell, Write, Edit
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:06 (TZ: Eastern Standard Time)
+  ```
+- Summary: v0.78.6: whisper language ID moved to a shared crispasr server on the RTX 2060. New runnable 93 'Shared Whisper LID' (server, port 8797, login trigger, created via runner API, operator OK) runs vision/Start-WhisperLid.ps1 -> E:\builds\CrispASR-lid side build with E:\models\whisper-ggml\ggml-small-q8_0.bin. New vision/lid_server.py (LidServer: asks POST /v1/audio/language, falls back to local OnDemand CPU whisper, retries after 60 s) + test_lid_server.py; worker wires it (PANOPTICAM_LID_URL, empty = off). Verified: 'lid: ... answering' in vision.log, no fallback, CPU whisper never loaded; worker 539 MB private; server ws 431 MB / commit 2.5 GB / ~1.1 GB VRAM. Docs STATE + HANDOFF.
+- Commands:
+  - `POST /api/runnables (id 93)`
+  - `Restart-VisionWorker.ps1`
+- Files:
+  - `vision/lid_server.py`
+  - `vision/Start-WhisperLid.ps1`
+  - `vision/worker.py`
+  - `vision/test_lid_server.py`
+- Git: repo=panopticam, branch=main, head=0b49da0
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:05 - automation-suite</strong> <code>verification</code> - Added Stage 2 Part 1 tests (tests/conftest.py, tests/test_security_and_config.py) covering M1 foundation, security, config, storage, DB, VaultNoir theme, and legacy imports; 44 ...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: GPT-5.4
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:05 (TZ: Eastern Standard Time)
+  ```
+- Summary: Added Stage 2 Part 1 tests (tests/conftest.py, tests/test_security_and_config.py) covering M1 foundation, security, config, storage, DB, VaultNoir theme, and legacy imports; 44 passed.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:04 - General Tasks</strong> <code>plan</code> - Reorganized THOUGHTS.md into 5 sections (Open-December by project, Open-older, Ideas, Pretty much done, Done archive), text kept verbatim; backup at Github Repos\THOUGHTS.backup...</summary>
+
+- Kind: plan
+- Actor: Claude Code
+- Agent Header:
+  ```text
+  Agent: Claude Code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Windows local (Clopeux-Desktop))
+  CWD: C:\Users\Administrator\Desktop\Github Repos\thoughts  Branch: main
+  Tools used (this reply): Bash, Read, Write, PowerShell
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:04 (TZ: Eastern Standard Time)
+  ```
+- Summary: Reorganized THOUGHTS.md into 5 sections (Open-December by project, Open-older, Ideas, Pretty much done, Done archive), text kept verbatim; backup at Github Repos\THOUGHTS.backup-Wed-16-Dec-2026.md. Checked GitHub/local state for December open notes: vault-music delete-song 500 already fixed on main (1.37.0), marked done. ColONEL-KFC PR #21 open (wrappers off Invoke-Expression) may fix exemplar-watcher space-in-path; skip/sidecar parts still open. Uncommitted local changes exist in vault-raggae (34 files), colonel-kfc, vault-explorer, vault-music, vault-streaming. Open December items (~15) span vault-streaming, vault-explorer, vault-photos, vault-runnables, ColONEL-KFC, vault-raggae, tube sites. LONG_RUNNING_TASKS interview gate: asked user for order/scope before implementing. VW_STATE: routerCategories=[SOURCE_OF_TRUTH,FILE_CHANGES,GIT_BRANCH_POLICY,PR_POLICY,HANDLING_BUGS,VERIFICATION,LONG_RUNNING_TASKS]; estimate=60000 tokens; interview.askedQuestion=true
+- Commands:
+  - `gh pr list`
+  - `git fetch --prune`
+  - `git for-each-ref --no-merged origin/main`
+- Files:
+  - `C:\Users\Administrator\Desktop\Github Repos\THOUGHTS.md`
+- Git: repo=thoughts, branch=main, head=d1f6693
+
+</details>
+
+<details>
+<summary><strong>2026-12-16 00:03 - automation-suite</strong> <code>code-change</code> - Implemented automation-suite Milestone M1: storage junctions on E:, requirements/camoufox fetch, app/config.py, app/storage.py, app/db.py, app/models.py, VaultNoir theme assets,...</summary>
+
+- Kind: code-change
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Gemini 3.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-16 00:03 (TZ: Eastern Standard Time)
+  ```
+- Summary: Implemented automation-suite Milestone M1: storage junctions on E:, requirements/camoufox fetch, app/config.py, app/storage.py, app/db.py, app/models.py, VaultNoir theme assets, and .env.example.
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 23:58 - automation-suite</strong> <code>documentation</code> - Revised SPEC.md to resolve all 8 Stage-1 audit findings (interfaces, callback decoupling, Camoufox WS/GeoIP, E: junctions, ProxyRouter transports, PrivadoVPN async/fail-closed, ...</summary>
+
+- Kind: documentation
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus 4.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 23:58 (TZ: Eastern Standard Time)
+  ```
+- Summary: Revised SPEC.md to resolve all 8 Stage-1 audit findings (interfaces, callback decoupling, Camoufox WS/GeoIP, E: junctions, ProxyRouter transports, PrivadoVPN async/fail-closed, script/codegen, edge cases)
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 23:54 - automation-suite</strong> <code>documentation</code> - Explored automation-suite, local PrivadoVPN fleet, VaultNoir light tokens, and wrote SPEC.md for milestones M1-M6</summary>
+
+- Kind: documentation
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: subagent)
+  Model: Claude Opus 4.6
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\automation-suite  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 23:54 (TZ: Eastern Standard Time)
+  ```
+- Summary: Explored automation-suite, local PrivadoVPN fleet, VaultNoir light tokens, and wrote SPEC.md for milestones M1-M6
+- Git: repo=automation-suite, branch=main, head=188e7c1
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 23:17 - panopticam</strong> <code>verification</code> - Downloaded ggml-small-q8_0.bin (264 MB, HF ggerganov/whisper.cpp, operator OK) to E:\models\whisper-ggml. Ran the crispasr side build (E:\builds\CrispASR-lid) as a server on the...</summary>
+
+- Kind: verification
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: Clopeux-Desktop local)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\panopticam  Branch: main
+  Tools used (this reply): Bash, PowerShell
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 23:17 (TZ: Eastern Standard Time)
+  ```
+- Summary: Downloaded ggml-small-q8_0.bin (264 MB, HF ggerganov/whisper.cpp, operator OK) to E:\models\whisper-ggml. Ran the crispasr side build (E:\builds\CrispASR-lid) as a server on the RTX 2060, port 8797: POST /v1/audio/language matches Panopticam's ONNX whisper-small LID on 8 clips (same top language, no-speech within 0.04), 0.12-0.55 s a clip vs 1.2 s CPU. Server: working set 431 MB, private commit 2.5 GB, ~1.1 GB VRAM (main + LID contexts). Test server stopped. Notes in E:\builds\CrispASR-lid\SIDE-BUILD.md. Worker not wired to it yet; needs operator decision (runnable for the server).
+- Files:
+  - `E:\builds\CrispASR-lid\SIDE-BUILD.md`
+- Git: repo=panopticam, branch=main, head=fcc9897
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 23:11 - panopticam</strong> <code>code-change</code> - v0.78.5: the 4 GB was ingest helpers (tag_host 3.0 + gallery_host 2.6 GB, each torch+CUDA ~1.4 GB before models) plus memguard stop/restart churn at 50/58 GB PC commit. gallery_...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: bypass (network: Clopeux-Desktop local)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\panopticam  Branch: main
+  Tools used (this reply): Bash, PowerShell, Edit
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 23:11 (TZ: Eastern Standard Time)
+  ```
+- Summary: v0.78.5: the 4 GB was ingest helpers (tag_host 3.0 + gallery_host 2.6 GB, each torch+CUDA ~1.4 GB before models) plus memguard stop/restart churn at 50/58 GB PC commit. gallery_host now takes the tag op (TaggerEngine in KFC venv); PANOPTICAM_TAG_HOSTS default 0 and vision.env changed 2->0 (backup vision.env.bak-20261215); memguard holds helpers 10 min after a commit stop. Verified live: tagger on cuda in gallery host, hold logged. crispasr side build at E:\builds\CrispASR-lid (not in git): LID result gains top-3 langs + no_speech prob, new POST /v1/audio/language, CUDA arch 75;86, built with MSVC 14.50 (VS update to 14.52 crashes cudafe++ in CUDA 13.3; main build's cache points at removed 14.51). Untested: needs a ggml whisper model download (crispasr cache on D: is empty).
+- Commands:
+  - `Restart-VisionWorker.ps1`
+  - `cmake --build build --target crispasr-cli`
+- Files:
+  - `vision/gallery_host.py`
+  - `vision/ingest.py`
+  - `vision/memguard.py`
+  - `E:\builds\CrispASR-lid\src\crispasr_lid.cpp`
+  - `E:\builds\CrispASR-lid\examples\cli\crispasr_server.cpp`
+- Git: repo=panopticam, branch=main, head=fcc9897
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 21:43 - vault-music</strong> <code>code-change</code> - vault-music 1.38.0 (667a021): Clean up torrents folders part (.downloads/.staging/.torrents/.finished), runnable 92 Download Folders Clean-up 05:30/17:30. vault-music 1.39.0 / d...</summary>
+
+- Kind: code-change
+- Actor: claude-code
+- Agent Header:
+  ```text
+  Agent: claude-code (role: main)
+  Model: claude-opus-5-5
+  Thinking: high
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main
+  Tools used (this reply): PowerShell, Edit, Claude_Browser
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 21:43 (TZ: Eastern Standard Time)
+  ```
+- Summary: vault-music 1.38.0 (667a021): Clean up torrents folders part (.downloads/.staging/.torrents/.finished), runnable 92 Download Folders Clean-up 05:30/17:30. vault-music 1.39.0 / desktop 0.29.0: taste rows render release/album/playlist squares mixed, playlists open as song lists with Save as Playlist; Single songs carousel and isSingle removed. vault-raggae 0.68.0 on branch claude/taste-albums-playlists (PR #244, sibling clone vault-raggae-taste): albums and 30-song playlists, taste_items kept forever with reuse by score and path recheck, popularity/recency weights, rotating yearly recaps, 40 album + 100 track request caps. Tests: vault-music 40/40, raggae taste tests 39 passed.
+- Commands:
+  - `npm test`
+  - `gh pr create`
+- Files:
+  - `desktop/renderer/js/views.js`
+  - `src/services/torrent-cleanup.js`
+  - `app/music/sections.py`
+- Plan: `vault-raggae docs/PLAN-20261215-ALBUMS-AND-PLAYLISTS.md`
+- Git: repo=vault-music, branch=main, head=7affb00
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 19:29 - panopticam</strong> <code>code-change</code> - Found the PC worker&#39;s extra ~2 GB: toy_detector_bridge imported face_organizer.toy_detector, whose package __init__ imports torch (CUDA): 4.3 GB DLLs, ~1.5 GB commit. Now loads ...</summary>
+
+- Kind: code-change
+- Actor: docs/STATE.md
+- Agent Header:
+  ```text
+  Agent: docs/STATE.md (role: main)
+  Model: claude-opus-5-5
+  Thinking: docs/HANDOFF.md
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\panopticam  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 19:29 (TZ: Eastern Standard Time)
+  ```
+- Summary: Found the PC worker's extra ~2 GB: toy_detector_bridge imported face_organizer.toy_detector, whose package __init__ imports torch (CUDA): 4.3 GB DLLs, ~1.5 GB commit. Now loads the file by path; worker 1.25 GB steady (was 2.5-3.1). torch_watch logs future torch imports. Restart-VisionWorker defaults to runnable id 4. Measured whisper LID on the 2060 via ORT: slower (1.66 s) and 2.2 GB commit, not done; crispasr route needs top-3 + no-speech in its server. v0.78.4 pushed, worker restarted. Left E:\panopticam-memtest (650 MB test copy) for the operator to delete.
+- Commands:
+  - `vision/worker.py`
+- Files:
+  - `vision/toy_detector_bridge.py`
+- Plan: `vision/Restart-VisionWorker.ps1`
+- Git: repo=panopticam, branch=main, head=f5146a6
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 19:05 - vault-music</strong> <code>code-change</code> - Applied taste-origins backfill (666 songs, 2159 taste songs total). Fixed DELETE /api/v1/tracks 500 (read t.path, tracks carry filePath; test stand-ins fixed). Album/artist card...</summary>
+
+- Kind: code-change
+- Actor: Claude Code
+- Agent Header:
+  ```text
+  Agent: Claude Code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop, Windows, local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main
+  Tools used (this reply): Bash, Edit, Claude_Browser, PowerShell
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 19:05 (TZ: Eastern Standard Time)
+  ```
+- Summary: Applied taste-origins backfill (666 songs, 2159 taste songs total). Fixed DELETE /api/v1/tracks 500 (read t.path, tracks carry filePath; test stand-ins fixed). Album/artist card menus = song menu for all songs (Tracks.showGroupMenu). Lyrics credits footer: 'With the help of MusicBrainz & LRCLIB' + 'A VaultWares Presentation'. Taste pages: album squares only (mouse click opens album), singles detected by release named after song, other songs in a Single songs carousel (24/30 songs, 60/20/20 pages, 2nd/3rd row), thin rows filled with songs' albums. Row ends replace horizontal scrollbars: dominant-colour tinted fades, click scrolls, arrows/glow setting. Verified in web app; service restarted; npm test 40/40. Not committed.
+- Commands:
+  - `node scripts/backfill-taste-origins.js --apply`
+  - `service/restart.ps1`
+  - `npm test`
+- Files:
+  - `src/routes/library.js`
+  - `desktop/renderer/js/views.js`
+  - `desktop/renderer/js/tracks.js`
+  - `desktop/renderer/js/lyrics.js`
+  - `desktop/renderer/style.css`
+  - `desktop/renderer/touch.css`
+  - `desktop/renderer/js/app.js`
+  - `AGENTS.md`
+- Git: repo=vault-music, branch=main, head=4dc4d1b
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 18:01 - panopticam</strong> <code>code-change</code> - PC worker memory: measured each model alone; ONNX CPU arena off in worker/hosts/nudity/sound/voice (models 1364-&gt;827 MB, same speed). Persona matrix 242 MB resident. Opt-in memr...</summary>
+
+- Kind: code-change
+- Actor: vision/sound.py
+- Agent Header:
+  ```text
+  Agent: vision/sound.py (role: main)
+  Model: claude-opus-5-5
+  Thinking: vision/voice.py
+  Mode: vision/Restart-VisionWorker.ps1
+  Permissions: docs/STATE.md (network: docs/HANDOFF.md)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\panopticam  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 18:01 (TZ: Eastern Standard Time)
+  ```
+- Summary: PC worker memory: measured each model alone; ONNX CPU arena off in worker/hosts/nudity/sound/voice (models 1364->827 MB, same speed). Persona matrix 242 MB resident. Opt-in memreport (tracemalloc + peak) ran on PC: Python ~0.44 GB, the ~2 GB growth 5 min after start is native, unpinned. Restart-VisionWorker matches runnable by name prefix. v0.78.1-v0.78.3 pushed; worker restarted via runnable 4.
+- Commands:
+  - `vision/gallery_host.py`
+- Files:
+  - `vision/worker.py`
+- Plan: `vision/nudity.py`
+- Git: repo=panopticam, branch=main, head=656759c
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 17:35 - vault-music</strong> <code>code-change</code> - Taste-pages songs (origin tastes_build_requested) are greyed out like extras in the desktop/web renderer, with a sparkle mark and &#39;Keep this song&#39; (promotes to user_requested, n...</summary>
+
+- Kind: code-change
+- Actor: Claude Code
+- Agent Header:
+  ```text
+  Agent: Claude Code (role: main)
+  Model: claude-opus-5-5
+  Thinking: low
+  Mode: code
+  Permissions: ask (network: Clopeux-Desktop, Windows, local)
+  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-music  Branch: main
+  Tools used (this reply): Bash, Edit, Write, Grep
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 17:35 (TZ: Eastern Standard Time)
+  ```
+- Summary: Taste-pages songs (origin tastes_build_requested) are greyed out like extras in the desktop/web renderer, with a sparkle mark and 'Keep this song' (promotes to user_requested, no download). New scripts/backfill-taste-origins.js (dry run / --apply) marks pre-origin taste-pages imports: dry run found 666 songs in 287 albums, not applied. Test added to request_origins_test; npm test 40/40. Versions 1.37.0 / desktop 0.28.0, AGENTS.md updated. Not committed.
+- Commands:
+  - `npm test`
+  - `node scripts/backfill-taste-origins.js`
+- Files:
+  - `desktop/renderer/js/tracks.js`
+  - `scripts/backfill-taste-origins.js`
+  - `tests/request_origins_test.js`
+  - `AGENTS.md`
+- Git: repo=vault-music, branch=main, head=4dc4d1b
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 16:10 - General Tasks</strong> <code>verification</code> - Investigated 3 running skyvern python.exe MCP processes and traced them to 3 active Claude Code sessions inside Claude Desktop configured via ~/.claude.json</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\AppData\Local\Programs\antigravity  Branch: n/a
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 16:10 (TZ: Eastern Standard Time)
+  ```
+- Summary: Investigated 3 running skyvern python.exe MCP processes and traced them to 3 active Claude Code sessions inside Claude Desktop configured via ~/.claude.json
+
+</details>
+
+<details>
+<summary><strong>2026-12-15 02:12 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <code>verification</code> - Benchmarked InsightFace (antelopev2 genderage) and NudeNet v3 on 100 known Prom-King pornstars (50 female, 50 male) to determine gender classification confidence thresholds befo...</summary>
+
+- Kind: verification
+- Actor: AI Agent
+- Agent Header:
+  ```text
+  Agent: AI Agent (role: main)
+  Model: Gemini 4 Neon
+  Thinking: unknown
+  Mode: unknown
+  Permissions: unknown (network: unknown)
+  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
+  Tools used (this reply): none
+  MCP servers accessed (this reply): none
+  Time: 2026-12-15 02:12 (TZ: Eastern Standard Time)
+  ```
+- Summary: Benchmarked InsightFace (antelopev2 genderage) and NudeNet v3 on 100 known Prom-King pornstars (50 female, 50 male) to determine gender classification confidence thresholds before running on unknown-gender pornstars.
+- Git: repo=shared-tube, branch=main, head=36ec78f
+
+</details>
+
+<details>
 <summary><strong>2026-12-15 00:01 - vault-tv</strong> <code>verification</code> - Built v0.14.0 debug APK in streaming mode (env passed from commented .env.local lines, file untouched; bundle checked: no Comet URL or TMDB token). vitest 365/365, tsc clean, Gr...</summary>
 
 - Kind: verification
@@ -130,7 +1195,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-12-14 05:06 - shared-tube (formerly Prom-King/shared-tube, Prom-King/shared-tube + vaultwares-pipelines, Prom-King/shared-tube + vaultwares-api, Prom-King/shared-tube + vaultwares-mcp, Prom-King/shared-tube + vaultwares-docs, Prom-King/shared-tube + VaultWares/vaultwares-mcp + vaultwares-docs, shared-tube + brume2, tube-sites, tube-site, promking-tube, Prom-King\tube-sites, Prom-King/tube-sites, Prom-King tube-sites, Prom-King\\tube-sites, prom-king.xyz, fullxxx.video, prom-king/fullxxx-video-and-qa-automation, prom-king/fullxxx-webhook-deploy-qa, Prom-King Keep2Share &amp; ShareVerge Pipeline, Prom-King &amp; VaultWares API, Monitoring and Prom-King tube operations)</strong> <code>code-change</code> - Restored Dec 11 vault-raggae UI/backend changes from stash@{0}, added Build-Anything.ps1 and cascading Rebuild-All.ps1 orchestrator (plus -NoLaunch on Build-Catalog.ps1), ran fu...</summary>
+<summary><strong>2026-12-14 05:06 - shared-tube</strong> <code>code-change</code> - Restored Dec 11 vault-raggae UI/backend changes from stash@{0}, added Build-Anything.ps1 and cascading Rebuild-All.ps1 orchestrator (plus -NoLaunch on Build-Catalog.ps1), ran fu...</summary>
 
 - Kind: code-change
 - Actor: AI Agent
@@ -196,7 +1261,7 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
 </details>
 
 <details>
-<summary><strong>2026-12-14 00:58 - General Tasks (formerly VaultWares SSOT, VaultWares SSOT (20 repos), VaultWares Infrastructure, VaultWares Project File Sync, VaultWares &#226; Post-Refactoring Cleanup &amp; Infrastructure Verification, VaultWares &#226; Project Rename Refactoring (Phase 5), VaultWares &#226; Project Rename Refactoring (Phase 5 PR Workflow), VaultWares &#226; System Verification &amp; Maintenance Complete, vaultwares-themes, vaultwares-adk, vaultwares-realtime, vaultwares-media-processing, deploy-flow-unification)</strong> <code>code-change</code> - vision-lab: reviewed michael&#39;s keep list, built vocab-437 (+49 labels), added grouped K-fold mode to probes_vocab.py (PR 7), trained #v437-cv5 (63 usable labels), dry-run of the...</summary>
+<summary><strong>2026-12-14 00:58 - General Tasks</strong> <code>code-change</code> - vision-lab: reviewed michael&#39;s keep list, built vocab-437 (+49 labels), added grouped K-fold mode to probes_vocab.py (PR 7), trained #v437-cv5 (63 usable labels), dry-run of the...</summary>
 
 - Kind: code-change
 - Actor: AI Agent
@@ -8374,167 +9439,6 @@ Generated from `agent-ledger/events`. Do not edit by hand; use `agent-ledger/scr
   - `ColONEL-KFC/relink_paths.py`
   - `docs/STATE.md`
 - Git: repo=vault-raggae, branch=main, head=c43259d
-
-</details>
-
-<details>
-<summary><strong>2026-11-30 05:51 - vault-raggae</strong> <code>code-change,commands,verification</code> - Operator session: merged #165 (v0.44.13). Media Sync checkpoints saved on all 5 volumes for the first time since 13 Nov: raised runnable timeout to 4h for one hand pass (251,986...</summary>
-
-- Kind: code-change,commands,verification
-- Actor: claude-code
-- Agent Header:
-  ```text
-  Agent: claude-code (role: main)
-  Model: claude-opus-5-5
-  Thinking: low
-  Mode: agent
-  Permissions: bypass (network: Windows 11 local (Clopeux-Desktop))
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-sync-unblock-checkpoint
-  Tools used (this reply): PowerShell, Edit, Monitor, gh
-  MCP servers accessed (this reply): none
-  Time: 2026-11-30 05:51 (TZ: Eastern Standard Time)
-  ```
-- Summary: Operator session: merged #165 (v0.44.13). Media Sync checkpoints saved on all 5 volumes for the first time since 13 Nov: raised runnable timeout to 4h for one hand pass (251,986 masters indexed), found recycled-file and no-sidecar moves blocking every checkpoint -> PR #166 (v0.44.14); 10:00Z pass saved them; timeout restored to 3000s. People gallery relink stuck on full-table NOCASE scan per move -> ColONEL-KFC PR #17 (covering index read); queue of 7,780 cleared. Listed ~46-51 GB of G: deletion candidates (nothing deleted). Checked all runnables. Checkouts on fix branches until merge.
-- Commands:
-  - `runnables API PUT /api/runnables/24 timeout`
-  - `python -m pytest tests`
-  - `fsutil usn queryjournal`
-- Files:
-  - `app/files/records/sync.py`
-  - `ColONEL-KFC/relink_paths.py`
-  - `docs/STATE.md`
-- Git: repo=vault-raggae, branch=vw-raggae-sync-unblock-checkpoint, head=25e7113
-
-</details>
-
-<details>
-<summary><strong>2026-11-30 00:58 - vault-raggae</strong> <code>code-change,verification</code> - Runnables failures: Scenes Sync TPDB per_page 25 (vault-raggae main dc49f00, v0.44.12); vault-runnables v0.3.1 (main 205855d) takes the API port before any DB write so a second ...</summary>
-
-- Kind: code-change,verification
-- Actor: Claude Code
-- Agent Header:
-  ```text
-  Agent: Claude Code (role: main)
-  Model: claude-opus-5-5
-  Thinking: unknown
-  Mode: code
-  Permissions: bypass (network: Windows 11 local (Clopeux-Desktop))
-  CWD: C:\Users\Administrator\Desktop\Github Repos  Branch: n/a
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-30 00:58 (TZ: Eastern Standard Time)
-  ```
-- Summary: Runnables failures: Scenes Sync TPDB per_page 25 (vault-raggae main dc49f00, v0.44.12); vault-runnables v0.3.1 (main 205855d) takes the API port before any DB write so a second runner exits 3 without closing live runs or starting duplicate servers (verified against a scratch data folder); runnables.db run rows corrected (16 live runs revived, 17 phantom duplicates closed, snapshot in LOCALAPPDATA). Front Page already fixed by another session; Media Sync timeouts are #165 (other session); Panopticam Vision stopped since Sun 16:31Z asked as A28. STATE/SESSIONS on main 2465e65.
-- Commands:
-  - `vault-raggae/app/scenes/ingest.py`
-- Files:
-  - `vault-raggae/app/scenes/sources.py`
-- Plan: `vault-runnables/runner/src/main.ts`
-
-</details>
-
-<details>
-<summary><strong>2026-11-30 00:45 - vault-raggae</strong> <code>code-change,verification</code> - Scheduled run: Media Sync failed every hour after #160 (UNIQUE media.path in index_newcomers). Read-only plan: 2,250 newcomers on held paths (Celebrities photos/songs rewritten ...</summary>
-
-- Kind: code-change,verification
-- Actor: claude-code
-- Agent Header:
-  ```text
-  Agent: claude-code (role: main)
-  Model: claude-opus-5-5
-  Thinking: low
-  Mode: agent
-  Permissions: bypass (network: Windows 11 local (Clopeux-Desktop))
-  CWD: C:\Users\Administrator\Desktop\Github Repos\vault-raggae  Branch: vw-raggae-newcomer-path-taken
-  Tools used (this reply): PowerShell, Edit, Read, Monitor
-  MCP servers accessed (this reply): none
-  Time: 2026-11-30 00:45 (TZ: Eastern Standard Time)
-  ```
-- Summary: Scheduled run: Media Sync failed every hour after #160 (UNIQUE media.path in index_newcomers). Read-only plan: 2,250 newcomers on held paths (Celebrities photos/songs rewritten in place); 46 with no id + 11 orphan ids from crashed passes caused it. PR #165 (v0.44.12): rewritten-in-place file keeps its path's row; other file on path left in media_pending as path_taken. Checkout on branch vw-raggae-newcomer-path-taken. No checkpoint saved since 13 Nov; G: USN margin ~0.75 GB (~4 days). KFC checkout back to main. STATE/SESSIONS updated. Suite 498 passed.
-- Commands:
-  - `python -m app.files.records.sync --json`
-  - `fsutil usn queryjournal`
-  - `pytest tests`
-- Files:
-  - `app/files/records/index.py`
-  - `app/files/records/sync.py`
-  - `tests/test_media_sync_collisions.py`
-  - `docs/STATE.md`
-- Git: repo=vault-raggae, branch=vw-raggae-newcomer-path-taken, head=a6450cd
-
-</details>
-
-<details>
-<summary><strong>2026-11-29 15:19 - shared-tube</strong> <code>general</code> - Queued all 220 audited videos through existing preview worker and preserved old preview fallbacks using the API; verified 15 generated and 205 pending/processing; six generated ...</summary>
-
-- Kind: general
-- Actor: copilot
-- Agent Header:
-  ```text
-  Agent: copilot (role: main)
-  Model: unknown
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-29 15:19 (TZ: Eastern Standard Time)
-  ```
-- Summary: Queued all 220 audited videos through existing preview worker and preserved old preview fallbacks using the API; verified 15 generated and 205 pending/processing; six generated clips have no audio because fallback drops audio.
-- Files:
-  - `november-upstream-previews.csv`
-- Git: repo=shared-tube, branch=main, head=b172379
-
-</details>
-
-<details>
-<summary><strong>2026-11-29 15:01 - shared-tube</strong> <code>general</code> - Read-only audit of November preview provenance: exported 220 upstream previews including 219 cached copies and one direct URL; identified three external still images.</summary>
-
-- Kind: general
-- Actor: copilot
-- Agent Header:
-  ```text
-  Agent: copilot (role: main)
-  Model: unknown
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Prom-King\shared-tube  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-29 15:01 (TZ: Eastern Standard Time)
-  ```
-- Summary: Read-only audit of November preview provenance: exported 220 upstream previews including 219 cached copies and one direct URL; identified three external still images.
-- Files:
-  - `november-upstream-previews.csv`
-- Git: repo=shared-tube, branch=main, head=b172379
-
-</details>
-
-<details>
-<summary><strong>2026-11-29 14:22 - shared-tube</strong> <code>general</code> - Pushed ad-guard + preview-gaps backfill + no-hot-patch rule to main (b172379, deployed); verified preview queue empty; diagnosed panopticam-&gt;PC reachability (ACL limits to 8750/...</summary>
-
-- Kind: general
-- Actor: copilot
-- Agent Header:
-  ```text
-  Agent: copilot (role: main)
-  Model: unknown
-  Thinking: unknown
-  Mode: unknown
-  Permissions: unknown (network: unknown)
-  CWD: C:\Users\Administrator\Desktop\Github Repos\agent-ledger\scripts  Branch: main
-  Tools used (this reply): none
-  MCP servers accessed (this reply): none
-  Time: 2026-11-29 14:22 (TZ: Eastern Standard Time)
-  ```
-- Summary: Pushed ad-guard + preview-gaps backfill + no-hot-patch rule to main (b172379, deployed); verified preview queue empty; diagnosed panopticam->PC reachability (ACL limits to 8750/8790).
-- Files:
-  - `AGENTS.md`
-  - `CLAUDE.md`
-  - `docs/conventions.md`
-- Git: repo=agent-ledger, branch=main, head=7d3ffb43
 
 </details>
 
