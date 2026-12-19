@@ -201,12 +201,9 @@ if (-not $Project) {
 
 $Project = Resolve-ProjectAlias -Project $Project -AliasMapPath $aliasMapPath
 
-if ($Project -eq 'health-ledger') {
-    $eventsRoot = Join-Path $WorkspaceRoot 'health-ledger\events'
-}
-else {
-    $eventsRoot = Join-Path $ledgerRoot 'events'
-}
+# Every agent event goes to this ledger, whatever the project: health-ledger holds only its probes' results,
+# so work done on the health-ledger repo is recorded here too.
+$eventsRoot = Join-Path $ledgerRoot 'events'
 New-Item -ItemType Directory -Path $eventsRoot -Force | Out-Null
 
 # Multi-kind normalization: split, dedupe, sort for stable hash; keep unknown values verbatim
