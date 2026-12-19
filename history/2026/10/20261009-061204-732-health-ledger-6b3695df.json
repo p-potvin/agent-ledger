@@ -1,0 +1,49 @@
+{
+  "id": "20261009-061204-732-health-ledger-6b3695df",
+  "createdAt": "2026-10-09T10:12:04.7321662Z",
+  "createdAtLocal": "2026-10-09 06:12",
+  "timezone": "Eastern Standard Time",
+  "project": "health-ledger",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: bypass (network: Windows 11 workstation (local))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube  Branch: feat/vision-lab\r\nTools used (this reply): Bash, PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-10-09 06:12 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "bypass",
+    "network": "Windows 11 workstation (local)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Prom-King\\shared-tube",
+  "summary": "Addressed Devin review on p-potvin/health-ledger#13 (565468e): refresh probes new token before replacing (old kept on rejection), token file 0600, probe redirect:manual, re-mint only on 401/403 or bad/expired file, out-of-range exp handled, failed refresh flags refresh_failed at medium immediately. Tests 7/7, live pass ok, HealthLedgerTokenJoker restarted. Replied + resolved 6 threads.",
+  "commands": [
+    "node --test scripts/token-joker.test.mjs",
+    "gh api replies + resolveReviewThread"
+  ],
+  "files": [
+    "scripts/token-joker.mjs",
+    "scripts/token-joker.test.mjs",
+    "runbooks/refresh-promking-admin-token.md"
+  ],
+  "planPath": "",
+  "contentHash": "6b3695dfaf4e140a9ca71f84e6343433b1d9cfdd3f0ba915eee71109ffee72df",
+  "git": {
+    "repo": "shared-tube",
+    "root": "C:/Users/Administrator/Desktop/Prom-King/shared-tube",
+    "branch": "feat/vision-lab",
+    "head": "271facb",
+    "hasChanges": false
+  }
+}

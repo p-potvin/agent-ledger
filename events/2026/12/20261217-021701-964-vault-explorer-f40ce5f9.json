@@ -1,0 +1,57 @@
+{
+  "id": "20261217-021701-964-vault-explorer-f40ce5f9",
+  "createdAt": "2026-12-17T07:17:01.9647612Z",
+  "createdAtLocal": "2026-12-17 02:17",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-explorer",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: auto (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer  Branch: main\r\nTools used (this reply): Bash, PowerShell, Write, playwright\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-17 02:17 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "auto",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "playwright"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer",
+  "summary": "Scene markers: new shared sidecar root key 'markers' [{id,seconds,end,title,tags,source,created,updated}] via src/scene-markers.js + sidecarRecord.modify (re-read-at-write, keeps other apps' markers/keys); IPC scene-markers-list/add/edit/remove, preload sceneMarkers; player ticks on seek bar, M add / [ ] jump, editor popover (title, tags, move here, delete), player context menu entries. Context-menu Delete fixed: real vault folder loads as navPath root/<Name> and was treated as a virtual folder (asked 'remove from folder', did nothing); now keyed on currentFolderId in card-events + keybindings, error shown in toast. Clip export: dialogs scoped to vw-console-shell (dark text on dark card fixed, contrast 21:1), hover colours theme-based; MP4/source defaults, remembered choice and D:\\VaultExplorer-Clips setting already present. Tests: scene_markers_test, scene_markers_e2e_test, context_delete_e2e_test (fails on old code, passes now). Uncommitted; vision-lab and catalog app not touched.",
+  "commands": [
+    "node tests/scene_markers_test.js",
+    "node tests/scene_markers_e2e_test.js",
+    "node tests/context_delete_e2e_test.js"
+  ],
+  "files": [
+    "src/scene-markers.js",
+    "src/sidecar-record.js",
+    "js/player/scene-markers.js",
+    "js/player/clip.js",
+    "js/navigation/card-events.js",
+    "js/navigation/keybindings.js",
+    "src/ipc/system.ipc.js",
+    "src/ipc/media.ipc.js",
+    "preload.js"
+  ],
+  "planPath": "",
+  "contentHash": "f40ce5f9e8142d19b78b795f4e782b34219aeb65f42f2604374bd7d7de28e592",
+  "git": {
+    "repo": "vault-explorer",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-explorer",
+    "branch": "main",
+    "head": "b406431",
+    "hasChanges": true
+  }
+}

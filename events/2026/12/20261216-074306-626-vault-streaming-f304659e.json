@@ -1,0 +1,42 @@
+﻿{
+    "id":  "20261216-074306-626-vault-streaming-f304659e",
+    "createdAt":  "2026-12-16T12:43:06.6262316Z",
+    "createdAtLocal":  "2026-12-16 07:43",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-16 07:43 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "summary":  "vault-music#75 (1.40.0): REMOVE_AFTER_IMPORT default off so imported torrents keep seeding; cleanup sweeps leftovers when qBittorrent 8082 removes a torrent at its share limit (imported outcomes, inside DOWNLOADS_DIR only); 41/41 suites. vault-streaming#66 (2.24.0): French AI subtitles from the Moments transcript, translated via HF openai/gpt-oss-120b:cheapest (python-scripts/translate_cues.py), per-line cache, no own ffmpeg; 4/4 offline + one live run. iOS no-transcode left for the user\u0027s decision: Comet answers carry no MP4 sources, AVPlayer cannot play MKV, HLS route forces NVENC encode for fixed segments.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "f304659e310c31bcb3491de65711510e70355188e8c79a6046cb5549bad3450d",
+    "git":  null
+}

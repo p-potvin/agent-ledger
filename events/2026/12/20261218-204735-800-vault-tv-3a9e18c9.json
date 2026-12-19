@@ -1,0 +1,51 @@
+{
+  "id": "20261218-204735-800-vault-tv-3a9e18c9",
+  "createdAt": "2026-12-19T01:47:35.8003783Z",
+  "createdAtLocal": "2026-12-18 20:47",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "Claude",
+  "agentHeader": "Agent: Claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv  Branch: claude/logo-and-voice\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-18 20:47 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Merged PR #36 (v0.17.0 keyboard). Opened PR #37 (v0.18.0): hand-drawn logo in tab bar (ringless mark), TV banner per density, launcher icons (legacy/round/adaptive), favicon; voice typing via RecognizerIntent (VoiceInput.kt, VaultNative.voiceAvailable/startVoiceInput, voiceResult; src/api/voiceInput.ts; mic key in TvKeyboard; Search fills and runs/asks). 368 tests pass; assembleDebug OK; checked on Android TV emulator (logo, banner, mic prompt, cancel). Corrected STATE note: ~/.gradle links to E: since 16 Dec, ~/.android is a plain folder. Box untouched.",
+  "commands": [
+    "gh pr merge 36 --merge",
+    "gradlew assembleDebug",
+    "gh pr create"
+  ],
+  "files": [
+    "android/app/src/main/java/app/vaultwares/tv/bridge/VoiceInput.kt",
+    "src/api/voiceInput.ts",
+    "src/components/TvKeyboard.tsx",
+    "src/features/search/SearchScreen.tsx",
+    "src/assets/icon.png"
+  ],
+  "planPath": "",
+  "contentHash": "3a9e18c9b1549f92e7229e5a0a07e6419a6f35a9273b206e2f0d461e076ea9f0",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-tv",
+    "branch": "claude/logo-and-voice",
+    "head": "48fa1ca",
+    "hasChanges": true
+  }
+}

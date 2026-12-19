@@ -1,0 +1,56 @@
+{
+  "id": "20261217-034908-739-vault-explorer-4465903b",
+  "createdAt": "2026-12-17T08:49:08.7390447Z",
+  "createdAtLocal": "2026-12-17 03:49",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-explorer",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer  Branch: main\r\nTools used (this reply): Bash, PowerShell, Write, Claude_Browser\r\nMCP servers accessed (this reply): Claude_Browser\r\nTime: 2026-12-17 03:49 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "Claude_Browser"
+    ],
+    "mcpServersAccessed": "Claude_Browser"
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer",
+  "summary": "Turn 2 (Thu, 17 Dec 2026 03:58), nothing committed. vault-explorer: clip edit modal readable in both themes (removed index.css rule forcing dark --vault-text in clip dialogs); bulk scene-marker bar (M, Enter, frame step, Ctrl+Z, time field, vocab autocomplete + Create label to G:\\TubeLab\\vocab\\custom-labels.json); Clips sub-tab next to Favorites; new title-bar logo. vault-raggae (additive only, someone else's playback rework also uncommitted there): app/markers.py, /v1/markers routes (writes loopback), catalog allowlist, MarkerBar.tsx in Moments, sync_client targets. vision-lab: vendored markers.py + sidecar_names.py, marker routes + bar on video page, STATE.md, TubeLab restarted (healthy). browser-browser: TODO.md note. Tests pass; old video_double_click E2E fails only when run against the real user-data folder (passes isolated).",
+  "commands": [
+    "node tests/scene_markers_e2e_test.js",
+    "pytest tests/test_markers.py",
+    "npx tsc --noEmit",
+    "tools\\Restart-TubeLab.ps1"
+  ],
+  "files": [
+    "js/player/scene-markers.js",
+    "js/favorites.js",
+    "index.css",
+    "vault-raggae/app/markers.py",
+    "raggae-catalog/ui/src/components/MarkerBar.tsx",
+    "vision-lab/src/tubevision/lab.html",
+    "browser-browser/TODO.md"
+  ],
+  "planPath": "",
+  "contentHash": "4465903bf99843462757db41a1a3c2480bb1d48c5cbfb5e2967b2cef3889d9c5",
+  "git": {
+    "repo": "vault-explorer",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-explorer",
+    "branch": "main",
+    "head": "b406431",
+    "hasChanges": true
+  }
+}

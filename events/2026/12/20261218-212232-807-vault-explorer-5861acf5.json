@@ -1,0 +1,51 @@
+{
+  "id": "20261218-212232-807-vault-explorer-5861acf5",
+  "createdAt": "2026-12-19T02:22:32.8072425Z",
+  "createdAtLocal": "2026-12-18 21:22",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-explorer",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer  Branch: claude/perf-languages\r\nTools used (this reply): Bash, PowerShell, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-18 21:22 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer",
+  "summary": "Fri, 18 Dec 2026: PR #81 was already squash-merged; old commit only survives in refs/pull/81/head (GitHub-managed, cannot force-push). vault-explorer (branch claude/perf-languages, 94f8f00, not pushed): benchmark script; card animation fill-mode backwards + no thumbnail filter + async decode + duration probe only when missing (sort 1.5s->55ms, no paging long tasks); overflow-x clip on grids (second scrollbar gone); per-folder scan cache replacing 163MB vault-cache.json (open 1.8-6.5s -> 0.55s); subtitles use sidecar mainLanguage. vault-raggae (branch claude/scene-markers-languages, e51b246, only my hunks; others' uncommitted work left): markers + tools/backfill_languages.py, wrote languages/mainLanguage to 1920 sidecars, 4500 videos have no language. vision-lab (branch claude/scene-markers, 5b99956). browser-browser TODO already committed by user.",
+  "commands": [
+    "node scripts/bench-folder-load.js",
+    "python tools/backfill_languages.py --write",
+    "git apply --cached --unidiff-zero"
+  ],
+  "files": [
+    "index.css",
+    "src/scanner.js",
+    "src/ipc/subtitles.ipc.js",
+    "vault-raggae/tools/backfill_languages.py"
+  ],
+  "planPath": "",
+  "contentHash": "5861acf5b231186535aa6a26bb059ece578d2827eef7c2eddb0a5059d551cd04",
+  "git": {
+    "repo": "vault-explorer",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-explorer",
+    "branch": "claude/perf-languages",
+    "head": "94f8f00",
+    "hasChanges": false
+  }
+}

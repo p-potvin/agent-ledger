@@ -1,0 +1,50 @@
+{
+  "id": "20261216-143833-945-vault-streaming-41afa5b4",
+  "createdAt": "2026-12-16T19:38:33.9458074Z",
+  "createdAtLocal": "2026-12-16 14:38",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-streaming",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: medium\r\nMode: code\r\nPermissions: ask (network: Windows 11 local (Clopeux-Desktop))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-16 14:38 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "medium",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Windows 11 local (Clopeux-Desktop)",
+    "toolsUsed": null,
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts",
+  "summary": "PR #68 commit c7a95c7 (2.27.0, iOS 2.13.0): player subtitle Menu replaced by a sheet grouped by language (Menu rebuilt on every position tick, scroll jumped to top); iOS now keeps Wyzie tracks (text file id was dropped) and downloads them via server; server caps OpenSubtitles results per language (20 each, not 20 overall) and tops up any language with fewer than 3 results from Wyzie; Search gets Titles/Describe it toggle using raggae-ask with new sentence param (desktop Ask parser, films+series interleaved, Read as chips); JustWatch/Apple TV buttons removed. Tests: wyzie 6/6, ask_sentence 3/3 (new), ask, subtitles_picker, raggae_integration, version passed. Not built (no Actions run, minutes scarce); Swift not compiled locally. PR body updated.",
+  "commands": [
+    "node tests/test_wyzie_subtitles.js",
+    "node tests/test_ask_sentence.js",
+    "node scripts/sync-version.js 2.27.0",
+    "gh pr edit 68"
+  ],
+  "files": [
+    "src/ipc/subtitles.ipc.js",
+    "src/ipc/media.ipc.js",
+    "ios/VaultStreaming/NativePlayerView.swift",
+    "ios/VaultStreaming/SearchView.swift",
+    "ios/VaultStreaming/StreamingBackend.swift",
+    "tests/test_ask_sentence.js"
+  ],
+  "planPath": "",
+  "contentHash": "41afa5b4f021dd202f6c6f4169145326a7166d5a83e545a71f1b415f41c4eaeb",
+  "git": {
+    "repo": "thoughts",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/thoughts",
+    "branch": "main",
+    "head": "d1f6693",
+    "hasChanges": false
+  }
+}

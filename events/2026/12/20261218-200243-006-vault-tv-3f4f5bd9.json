@@ -1,0 +1,55 @@
+{
+  "id": "20261218-200243-006-vault-tv-3f4f5bd9",
+  "createdAt": "2026-12-19T01:02:43.0060493Z",
+  "createdAtLocal": "2026-12-18 20:02",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "Claude",
+  "agentHeader": "Agent: Claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv  Branch: claude/keyboard-cursor\r\nTools used (this reply): Bash, PowerShell, Claude_Browser, WebSearch\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-18 20:02 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Claude_Browser",
+      "WebSearch"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv",
+  "summary": "v0.17.0 PR #36: search keyboard rows 1-0/a-m/n-z/functions with cursor-left/right keys; cursor editing in TvKeyboard; focus engine data-nav-anchor keeps the keyboard text field on screen; caret zero-width. Confirmed the three v0.14.0 focus faults were already fixed by v0.16.0 (browser + Android TV emulator, remote keys only). Installed system-images;android-36;android-tv;x86 on E:, fixed Vault_TV_1080p.ini path to E:. First Kotlin compile of ServerProxy.kt OK. Box not touched (in use). Tests 359 pass.",
+  "commands": [
+    "node node_modules/vitest/vitest.mjs run",
+    "gradlew assembleDebug",
+    "sdkmanager system-images;android-36;android-tv;x86",
+    "emulator -avd Vault_TV_1080p",
+    "gh pr create"
+  ],
+  "files": [
+    "src/components/TvKeyboard.tsx",
+    "src/app/focusEngine.ts",
+    "src/styles/tv.css",
+    "tests/tv-keyboard.test.tsx",
+    "docs/STATE.md"
+  ],
+  "planPath": "",
+  "contentHash": "3f4f5bd976ab15a43b10f84b8b927f926ac6ed3b19f5b527fac072b6656fedb8",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-tv",
+    "branch": "claude/keyboard-cursor",
+    "head": "0aadc92",
+    "hasChanges": true
+  }
+}

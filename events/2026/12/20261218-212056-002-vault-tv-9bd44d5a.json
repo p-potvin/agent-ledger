@@ -1,0 +1,50 @@
+{
+  "id": "20261218-212056-002-vault-tv-9bd44d5a",
+  "createdAt": "2026-12-19T02:20:56.0020573Z",
+  "createdAtLocal": "2026-12-18 21:20",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-tv",
+  "kind": "code-change",
+  "actor": "Claude",
+  "agentHeader": "Agent: Claude (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv  Branch: main\r\nTools used (this reply): Bash, PowerShell\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-18 21:20 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-tv",
+  "summary": "Merged PR #37 (v0.18.0 logo + voice typing) and PR #38 (v0.19.0): remote mic button -> app voice search. MainActivity.dispatchKeyEvent takes KEYCODE_SEARCH (+VOICE_ASSIST/ASSIST if delivered) when a recognizer exists, emits 'voice'; App navigates to Search, SearchScreen listens once. Emulator: SEARCH works; VOICE_ASSIST/ASSIST intercepted by system (assistant setup). Unknown which key the onn remote sends; logcat VaultTV-Voice names it. Fixed native event router missing emit when __vaultNative pre-exists. 370 tests pass. Box untouched.",
+  "commands": [
+    "gh pr merge 37",
+    "gh pr merge 38",
+    "adb -s emulator-5554 shell input keyevent 84/231/219"
+  ],
+  "files": [
+    "android/app/src/main/java/app/vaultwares/tv/MainActivity.kt",
+    "src/app/App.tsx",
+    "src/features/search/SearchScreen.tsx",
+    "src/player/androidPlaybackAdapter.ts"
+  ],
+  "planPath": "",
+  "contentHash": "9bd44d5af4708055bfd3fe70406ef21df05cbe73a56c1214b8aadac0295bcc78",
+  "git": {
+    "repo": "vault-tv",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-tv",
+    "branch": "main",
+    "head": "60236dc",
+    "hasChanges": true
+  }
+}

@@ -1,0 +1,42 @@
+﻿{
+    "id":  "20261216-093733-013-vault-music-vault-streaming-19ef019b",
+    "createdAt":  "2026-12-16T14:37:33.0132948Z",
+    "createdAtLocal":  "2026-12-16 09:37",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-music, vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos  Branch: n/a\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-16 09:37 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "low",
+                    "mode":  "code",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "summary":  "vault-music#75 reworked: torrent-cleanup \u0027finished\u0027 part imports but leaves torrents still seeding (uploading/stalledUP/queuedUP/forcedUP/checkingUP), removes only stoppedUP/pausedUP with files kept; dropped FinishService.sweepLeftovers (clean-up folders part already deletes leftovers). npm test 41/41. vault-streaming#66: translate_cues.py now calls vault-commander cli/utils/hf_translate.py (same prompt as better-subtitles, ASR word fixes), vw_media Translator as fallback; one live HF run OK, 4/4 tests. Investigated iOS: Sep ef444ed copy-remux route dropped 21 Nov for AVPlayer on /api/hls (always H.264 re-encode). THOUGHTS.md updated.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "19ef019bed189973b5982abc356fb339ccdca931ac4b9ee8b133daef932e791c",
+    "git":  null
+}

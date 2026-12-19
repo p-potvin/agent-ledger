@@ -1,0 +1,45 @@
+{
+  "id": "20261218-224614-778-python-zipper-1e448b04",
+  "createdAt": "2026-12-19T03:46:14.7782565Z",
+  "createdAtLocal": "2026-12-18 22:46",
+  "timezone": "Eastern Standard Time",
+  "project": "python-zipper",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: auto (network: Clopeux-Desktop (local, Windows 11))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger  Branch: main\r\nTools used (this reply): PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-18 22:46 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "auto",
+    "network": "Clopeux-Desktop (local, Windows 11)",
+    "toolsUsed": [
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger",
+  "summary": "Fri, 18 Dec 2026: v1.89.0 adds a vault-raggae playback key field (Settings) sent as X-API-Key on /v1/playback calls. PR #27 merged; PC on main, dist built (reload in Firefox, enter the key).",
+  "commands": [],
+  "files": [
+    "extension/src/background/watched.ts",
+    "extension/src/common/settings.ts",
+    "extension/src/sidebar/settings.tsx"
+  ],
+  "planPath": "",
+  "contentHash": "1e448b040daa77b7d6a2b3dafa08e7c67d19b695d12f51410806ed9054326cd1",
+  "git": {
+    "repo": "agent-ledger",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/agent-ledger",
+    "branch": "main",
+    "head": "1d0571b4",
+    "hasChanges": true
+  }
+}

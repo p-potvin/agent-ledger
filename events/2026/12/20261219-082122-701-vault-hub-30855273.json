@@ -1,0 +1,51 @@
+{
+  "id": "20261219-082122-701-vault-hub-30855273",
+  "createdAt": "2026-12-19T13:21:22.7011626Z",
+  "createdAtLocal": "2026-12-19 08:21",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-hub",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: agent\r\nPermissions: autopilot (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer  Branch: claude/perf-languages\r\nTools used (this reply): Bash, PowerShell, Write, Edit\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-19 08:21 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "agent",
+    "permissions": "autopilot",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write",
+      "Edit"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer",
+  "summary": "Created vault-hub (local repo, not yet on GitHub: gh token invalid). Node service + web client + Electron shell: browses vault-raggae scene catalog; Jackett release search querying every indexer in parallel (the 'all' aggregate did not answer within 2 min) and streaming results over SSE (first matches 0.4 s); release-to-scene matcher (studio/date/cast/title); own debrid resolver for Real-Debrid, TorBox, AllDebrid, Premiumize, Deepbrid with play/queue. Verified: 14 unit tests, live scene lookup, one cached release played via Real-Debrid (1.7 s, ranges served), UI screenshot. Found: .access\\realdebrid_api.txt is a different free account; vault-streaming .env holds the premium token, so vault-hub reads that first. Branch claude/initial-scaffold, commit 3a0df17.",
+  "commands": [
+    "node --test tests/*.test.js",
+    "node server/index.js"
+  ],
+  "files": [
+    "vault-hub/server/match.js",
+    "vault-hub/server/debrid/index.js",
+    "vault-hub/server/sources.js",
+    "vault-hub/server/jackett.js"
+  ],
+  "planPath": "",
+  "contentHash": "30855273b573b0a40041a96de5cadc8a6d6ff47a2dbe266128415722d05c3dbd",
+  "git": {
+    "repo": "vault-explorer",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-explorer",
+    "branch": "claude/perf-languages",
+    "head": "94f8f00",
+    "hasChanges": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "20261218-224612-921-vault-raggae-063ff592",
+  "createdAt": "2026-12-19T03:46:12.9215184Z",
+  "createdAtLocal": "2026-12-18 22:46",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-raggae",
+  "kind": "code-change",
+  "actor": "Claude Code",
+  "agentHeader": "Agent: Claude Code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: auto (network: Clopeux-Desktop (local, Windows 11))\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger  Branch: main\r\nTools used (this reply): PowerShell, gh\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-18 22:46 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "auto",
+    "network": "Clopeux-Desktop (local, Windows 11)",
+    "toolsUsed": [
+      "PowerShell",
+      "gh"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\agent-ledger",
+  "summary": "Fri, 18 Dec 2026 22:50: playback routes need X-API-Key (playback.key; 503 without a key); failed VODs (any ffmpeg error incl 4xx/5xx, or a refresh with no stream) go to the bottom of the queue, wait 60 s, are refreshed before the next try and leave the queue after 3 tries, so neither the queue nor the 10-min refresher keeps dead links. Goodreads crawl switched to Patchright (lazy import, shards unaffected until redeploy; one smoke page got 403 on direct). Merged #250 #251 #252 (v0.72.0); markers commit from another session pushed as draft #253. PC checkout back on main, clean; leftovers stashed. Gateway not restarted (started 11:49 from the old dirty tree). Tests 743 passed.",
+  "commands": [],
+  "files": [
+    "app/playback/",
+    "app/books/goodreads.py",
+    "README.md"
+  ],
+  "planPath": "",
+  "contentHash": "063ff592011d4c897bd38d118ee269d967993b006dcf19788fadf41dcc18030e",
+  "git": {
+    "repo": "agent-ledger",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/agent-ledger",
+    "branch": "main",
+    "head": "1d0571b4",
+    "hasChanges": true
+  }
+}

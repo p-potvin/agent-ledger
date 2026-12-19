@@ -1,0 +1,48 @@
+﻿{
+    "id":  "20261216-071155-692-vault-streaming-5003d5e7",
+    "createdAt":  "2026-12-16T12:11:55.6920666Z",
+    "createdAtLocal":  "2026-12-16 07:11",
+    "timezone":  "Eastern Standard Time",
+    "project":  "vault-streaming",
+    "kind":  "code-change",
+    "actor":  "AI Agent",
+    "agentHeader":  "Agent: AI Agent (role: main)\r\nModel: claude-opus-5-5\r\nThinking: unknown\r\nMode: unknown\r\nPermissions: unknown (network: unknown)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts  Branch: main\r\nTools used (this reply): none\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-16 07:11 (TZ: Eastern Standard Time)",
+    "runtime":  {
+                    "role":  "main",
+                    "model":  "claude-opus-5-5",
+                    "thinking":  "unknown",
+                    "mode":  "unknown",
+                    "permissions":  "unknown",
+                    "network":  "unknown",
+                    "toolsUsed":  {
+
+                                  },
+                    "mcpServersAccessed":  {
+
+                                           }
+                },
+    "telemetry":  {
+                      "flags":  {
+
+                                },
+                      "metrics":  null
+                  },
+    "workspaceRoot":  "C:\\Users\\Administrator\\Desktop\\Github Repos",
+    "cwd":  "C:\\Users\\Administrator\\Desktop\\Github Repos\\thoughts",
+    "summary":  "vault-streaming#65 (2.23.0): rankTorrents size-ratio pass, a source \u003e5x the size of a \u003e=720p, equally cached, same-language copy goes after it; tests 23/23. Investigated: vault-music already queries Jackett per music-tagged indexer with Category=3000 (205 results live; limetorrents times out); double probe = Moments lighter-copy probe, not playback; AI French subs ffmpeg reads the whole played source; OpenSubtitles auto-download each new title with defaultSubLang=original. Reviewed ColONEL-KFC#21 merged with main in a temp sibling clone (deleted): 1 new test failure is a bad fixture (cos 0.17), 2 main failures fixed, no cross-repo breakage; vault-commander help text stale.",
+    "commands":  [
+
+                 ],
+    "files":  [
+
+              ],
+    "planPath":  "",
+    "contentHash":  "5003d5e7cd53b33781e75753df8e713717899a130b7984bf3cd33c866fb41de9",
+    "git":  {
+                "repo":  "thoughts",
+                "root":  "C:/Users/Administrator/Desktop/Github Repos/thoughts",
+                "branch":  "main",
+                "head":  "d1f6693",
+                "hasChanges":  false
+            }
+}

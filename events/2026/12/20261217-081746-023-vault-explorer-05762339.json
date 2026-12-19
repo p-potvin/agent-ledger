@@ -1,0 +1,53 @@
+{
+  "id": "20261217-081746-023-vault-explorer-05762339",
+  "createdAt": "2026-12-17T13:17:46.0233202Z",
+  "createdAtLocal": "2026-12-17 08:17",
+  "timezone": "Eastern Standard Time",
+  "project": "vault-explorer",
+  "kind": "code-change",
+  "actor": "claude-code",
+  "agentHeader": "Agent: claude-code (role: main)\r\nModel: claude-opus-5-5\r\nThinking: low\r\nMode: code\r\nPermissions: ask (network: Clopeux-Desktop, Windows 11, local)\r\nCWD: C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer  Branch: claude/scene-markers-clips-tab\r\nTools used (this reply): Bash, PowerShell, Write\r\nMCP servers accessed (this reply): none\r\nTime: 2026-12-17 08:17 (TZ: Eastern Standard Time)",
+  "runtime": {
+    "role": "main",
+    "model": "claude-opus-5-5",
+    "thinking": "low",
+    "mode": "code",
+    "permissions": "ask",
+    "network": "Clopeux-Desktop, Windows 11, local",
+    "toolsUsed": [
+      "Bash",
+      "PowerShell",
+      "Write"
+    ],
+    "mcpServersAccessed": null
+  },
+  "telemetry": {
+    "flags": {},
+    "metrics": null
+  },
+  "workspaceRoot": "C:\\Users\\Administrator\\Desktop\\Github Repos",
+  "cwd": "C:\\Users\\Administrator\\Desktop\\Github Repos\\vault-explorer",
+  "summary": "PR #81 review fixes (commit 7b63a10, pushed; 5 threads replied + resolved): fmtPrecise in whole ms, strict number parsing in cleanSeconds/cleanFps, edit recomputes frame on fps change, guarded clip pruning. Test labels made neutral per user (NSFW terms vague in public repos, tests included). Same fixes + neutral labels in vault-raggae app/markers.py, tests/test_markers.py (4 pass), MarkerBar.tsx (tsc ok); markers.py re-vendored to vision-lab, lab.html fmt fix, TubeLab restarted (health 200). Note: first PR commit ffc36c7 still has explicit test labels in branch history.",
+  "commands": [
+    "node tests/scene_markers_test.js",
+    "node tests/scene_markers_e2e_test.js",
+    "pytest tests/test_markers.py",
+    "git push"
+  ],
+  "files": [
+    "src/scene-markers.js",
+    "js/player/scene-markers.js",
+    "js/favorites.js",
+    "tests/scene_markers_e2e_test.js",
+    "vault-raggae/app/markers.py"
+  ],
+  "planPath": "",
+  "contentHash": "057623399655289d1b07200222567e9763a9573f0c6582dd190ca79723a0042c",
+  "git": {
+    "repo": "vault-explorer",
+    "root": "C:/Users/Administrator/Desktop/Github Repos/vault-explorer",
+    "branch": "claude/scene-markers-clips-tab",
+    "head": "7b63a10",
+    "hasChanges": false
+  }
+}
